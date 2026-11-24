@@ -23,52 +23,47 @@ ServerEvents.recipes(event => {
             prevTier: null,
             circuit: 'mekanism:basic_control_circuit',
             catalyst: 'twilightforest:naga_scale',           // Fáze 1A: Naga Scales
-            secondary: 'industrialforegoing:plastic',        // Fáze 0/1A: IF Plastic
-            coreItem: '#minecraft:planks'
+            secondary: 'industrialforegoing:plastic'         // Fáze 0/1A: IF Plastic
         },
         {
             name: 'advanced',
             prevTier: 'basic',
             circuit: 'mekanism:advanced_control_circuit',
             catalyst: 'allthemodium:allthemodium_ingot',     // Fáze 2: Allthemodium
-            secondary: 'mekanism:ingot_osmium',
-            coreItem: 'mekanism:basic_tier_installer'
+            secondary: 'mekanism:ingot_osmium'
         },
         {
             name: 'elite',
             prevTier: 'advanced',
             circuit: 'mekanism:elite_control_circuit',
             catalyst: 'allthemodium:vibranium_ingot',        // Fáze 4: Vibranium + Desh
-            secondary: 'ad_astra:desh_ingot',
-            coreItem: 'mekanism:advanced_tier_installer'
+            secondary: 'ad_astra:desh_ingot'
         },
         {
             name: 'ultimate',
             prevTier: 'elite',
             circuit: 'mekanism:ultimate_control_circuit',
             catalyst: 'iceandfire:dragonsteel_ice_ingot',    // Konec Fáze 4: Ice Dragonsteel + Calorite
-            secondary: 'ad_astra:calorite_ingot',
-            coreItem: 'mekanism:elite_tier_installer'
+            secondary: 'ad_astra:calorite_ingot'
         }
     ]
 
     baseTiers.forEach(tier => {
         const installerId = `mekanism:${tier.name}_tier_installer`
 
-        // A) Upravený recept na Tier Installer
+        // A) Upravený recept na Tier Installer (bez prostředního itemu)
         event.remove({ output: installerId })
         event.shaped(installerId, [
             'MCM',
-            'SPS',
+            'S S',
             'MCM'
         ], {
             M: tier.catalyst,
             C: tier.circuit,
-            S: tier.secondary,
-            P: tier.coreItem
+            S: tier.secondary
         })
 
-        // B) Upravený recept na všech 9 Factory bloků daného Tieru
+        // B) Upravený recept na všech 9 Factory bloků daného Tieru (nativní Mekanism přenos dat)
         Object.entries(factoryTypes).forEach(([typeKey, baseMachine]) => {
             const factoryId = `mekanism:${tier.name}_${typeKey}_factory`
             const coreMachine = tier.prevTier
@@ -76,15 +71,23 @@ ServerEvents.recipes(event => {
                 : baseMachine
 
             event.remove({ output: factoryId })
-            event.shaped(factoryId, [
-                'MCM',
-                'SIS',
-                'MCM'
-            ], {
-                M: tier.catalyst,
-                C: tier.circuit,
-                S: tier.secondary,
-                I: coreMachine
+            event.custom({
+                type: 'mekanism:mek_data',
+                pattern: [
+                    'MCM',
+                    'SIS',
+                    'MCM'
+                ],
+                key: {
+                    M: { item: tier.catalyst },
+                    C: { item: tier.circuit },
+                    S: { item: tier.secondary },
+                    I: { item: coreMachine }
+                },
+                result: {
+                    id: factoryId,
+                    count: 1
+                }
             })
         })
     })
@@ -100,8 +103,7 @@ ServerEvents.recipes(event => {
             circuit: 'mekanism_extras:absolute_control_circuit',
             catalyst: 'cataclysm:ancient_metal_ingot',
             secondary: 'ad_astra:calorite_ingot',
-            bossCore: 'cataclysm:monstrous_horn',
-            prevInstaller: 'mekanism:ultimate_tier_installer'
+            bossCore: 'cataclysm:monstrous_horn'
         },
         {
             name: 'supreme',  // 13 slotů (Fáze 6: Unobtainium + Ignis + Leviathan)
@@ -110,8 +112,7 @@ ServerEvents.recipes(event => {
             circuit: 'mekanism_extras:supreme_control_circuit',
             catalyst: 'allthemodium:unobtainium_ingot',
             secondary: 'cataclysm:ignitium_ingot',
-            bossCore: 'cataclysm:abyssal_egg',
-            prevInstaller: 'mekanism_extras:absolute_tier_installer'
+            bossCore: 'cataclysm:abyssal_egg'
         },
         {
             name: 'cosmic',   // 15 slotů (Fáze 6: Unobtainium + Ender Guardian + Maledictus)
@@ -120,8 +121,7 @@ ServerEvents.recipes(event => {
             circuit: 'mekanism_extras:cosmic_control_circuit',
             catalyst: 'allthemodium:unobtainium_ingot',
             secondary: 'cataclysm:cursium_ingot',
-            bossCore: 'cataclysm:void_core',
-            prevInstaller: 'mekanism_extras:supreme_tier_installer'
+            bossCore: 'cataclysm:void_core'
         },
         {
             name: 'infinite', // 17 slotů (Fáze 7: Antihmota + Harbinger + Masterchef Apple)
@@ -130,26 +130,24 @@ ServerEvents.recipes(event => {
             circuit: 'mekanism_extras:infinite_control_circuit',
             catalyst: 'mekanism:pellet_antimatter',
             secondary: 'cataclysm:witherite_ingot',
-            bossCore: 'allthemodium:allthemodium_apple',
-            prevInstaller: 'mekanism_extras:cosmic_tier_installer'
+            bossCore: 'allthemodium:allthemodium_apple'
         }
     ]
 
     extraTiers.forEach(tier => {
         const installerId = `mekanism_extras:${tier.name}_tier_installer`
 
-        // A) Upravený recept na Extras Tier Installer
+        // A) Upravený recept na Extras Tier Installer (bez prostředního itemu)
         event.remove({ output: installerId })
         event.shaped(installerId, [
             'MCM',
-            'BPB',
+            'B B',
             'MSM'
         ], {
             M: tier.catalyst,
             C: tier.circuit,
             B: tier.bossCore,
-            S: tier.secondary,
-            P: tier.prevInstaller
+            S: tier.secondary
         })
 
         // B) Upravený recept na všech 9 Extras Factory bloků daného Tieru
@@ -158,16 +156,24 @@ ServerEvents.recipes(event => {
             const coreMachine = `${tier.prevNamespace}:${tier.prevTier}_${typeKey}_factory`
 
             event.remove({ output: factoryId })
-            event.shaped(factoryId, [
-                'MCM',
-                'BIB',
-                'MSM'
-            ], {
-                M: tier.catalyst,
-                C: tier.circuit,
-                B: tier.bossCore,
-                S: tier.secondary,
-                I: coreMachine
+            event.custom({
+                type: 'mekanism:mek_data',
+                pattern: [
+                    'MCM',
+                    'BIB',
+                    'MSM'
+                ],
+                key: {
+                    M: { item: tier.catalyst },
+                    C: { item: tier.circuit },
+                    B: { item: tier.bossCore },
+                    S: { item: tier.secondary },
+                    I: { item: coreMachine }
+                },
+                result: {
+                    id: factoryId,
+                    count: 1
+                }
             })
         })
     })

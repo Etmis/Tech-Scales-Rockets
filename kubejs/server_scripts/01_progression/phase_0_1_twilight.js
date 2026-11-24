@@ -18,7 +18,7 @@ ServerEvents.recipes(event => {
         R: 'minecraft:redstone_block'
     })
 
-    // 2. Plast jako klíčový izolant pro AE2 Fluix kabely a Mekanism Advanced kabely
+    // 2. Plast jako klíčový izolant pro AE2 Fluix kabely
     event.remove({ id: 'ae2:network/cables/glass_fluix' })
     event.shaped('4x ae2:fluix_glass_cable', [
         'QFQ',
@@ -28,17 +28,6 @@ ServerEvents.recipes(event => {
         Q: 'ae2:quartz_fiber',
         F: 'ae2:fluix_crystal',
         P: 'industrialforegoing:plastic'
-    })
-
-    event.remove({ output: 'mekanism:advanced_universal_cable' })
-    event.shaped('8x mekanism:advanced_universal_cable', [
-        'CCC',
-        'PAP',
-        'CCC'
-    ], {
-        C: 'mekanism:basic_universal_cable',
-        P: 'industrialforegoing:plastic',
-        A: 'mekanism:alloy_infused'
     })
 
     // 3. Raná gastronomie & Bio-Generator: Slunečnicový olej -> Mekanism Bio-Fuel

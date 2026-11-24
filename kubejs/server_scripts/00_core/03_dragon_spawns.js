@@ -97,28 +97,3 @@ ServerEvents.generateData('after_mods', event => {
         }
     })
 })
-
-// ============================================================================
-// 3. 100% POJISTKA PROTI ŽIVÝM DRAKŮM MIMO JEJICH DIMENZE
-// ============================================================================
-/*EntityEvents.spawned(event => {
-    const { entity, level } = event
-    const type = entity.type
-    const dim = level.dimension.toString()
-
-    // Ohnivý a Bleskový drak smí existovat VÝHRADNĚ v The Other
-    if (type === 'iceandfire:fire_dragon' || type === 'iceandfire:lightning_dragon') {
-        if (dim !== 'allthemodium:the_other') {
-            entity.discard()
-            event.cancel()
-        }
-    }
-
-    // Ledový drak smí existovat VÝHRADNĚ na Glaciu
-    if (type === 'iceandfire:ice_dragon') {
-        if (dim !== 'ad_astra:glacio') {
-            entity.discard()
-            event.cancel()
-        }
-    }
-})*/
