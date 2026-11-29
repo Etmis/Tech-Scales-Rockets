@@ -183,6 +183,7 @@
 			],
 			x: 5.0, y: -4.5,
 			dependencies: ["C994C11CC324F7FD"],
+			optional: true,
 			tasks: [
 				{ id: "P0T0000000000006", type: "item", item: "storagedrawers:drawer_key", count: 1 },
 				{ id: "P0T0000000000007", type: "item", item: "storagedrawers:void_upgrade", count: 1 }
@@ -204,45 +205,12 @@
 			x: 7.5, y: -2.5,
 			shape: "rsquare",
 			dependencies: ["p0_iron_age"],
+			optional: true,
 			tasks: [ { id: "FE8F88E85EE3C9EE", type: "item", item: "sophisticatedbackpacks:backpack", count: 1 } ],
 			rewards: [
 				{ id: "26EE9B4A9D1EAAA1", type: "item", item: "minecraft:leather", count: 8 },
 				{ id: "BF5FD39939540E5B", type: "item", item: "sophisticatedbackpacks:upgrade_base", count: 2 },
 				{ id: "B705BCA0053E5A26", type: "xp", xp: 50 }
-			]
-		},
-		{
-			id: "P0Q0000000000007",
-			title: "&6Iron & Gold Backpack Tiers",
-			description: [
-				"&7Surround your Leather Backpack with Iron Ingots, then Gold Ingots in a Crafting Table to expand its storage capacity and upgrade slots!"
-			],
-			x: 7.5, y: -4.25,
-			dependencies: ["65EC9D0B0763CADC"],
-			tasks: [
-				{ id: "P0T0000000000008", type: "item", item: "sophisticatedbackpacks:iron_backpack", count: 1 },
-				{ id: "P0T0000000000009", type: "item", item: "sophisticatedbackpacks:gold_backpack", count: 1 }
-			],
-			rewards: [
-				{ id: "P0R0000000000013", type: "item", item: "minecraft:gold_ingot", count: 8 },
-				{ id: "P0R0000000000014", type: "xp", xp: 75 }
-			]
-		},
-		{
-			id: "CD1DDDF7F3A33844",
-			title: "&bDiamond Backpack & Modules",
-			description: [
-				"&7Upgrade your Gold Backpack to &bDiamond&7! Install utility upgrades like the &aPickup Upgrade&7, &eMagnet Upgrade&7, or &6Feeding Upgrade&7.",
-				"",
-				"&cNote: &7Remember that Raw Unobtainium in Phase 4+ is blacklisted from the Backpack Smelting Upgrade!"
-			],
-			x: 7.5, y: -6.0,
-			dependencies: ["P0Q0000000000007"],
-			tasks: [ { id: "62D20280A0AC2A8D", type: "item", item: "sophisticatedbackpacks:diamond_backpack", count: 1 } ],
-			rewards: [
-				{ id: "AE460023DE8292B6", type: "item", item: "sophisticatedbackpacks:pickup_upgrade" },
-				{ id: "4A0E58335A2FB692", type: "item", item: "sophisticatedbackpacks:stack_upgrade_tier_1" },
-				{ id: "0A8A515F1AB11213", type: "xp", xp: 125 }
 			]
 		},
 		{
