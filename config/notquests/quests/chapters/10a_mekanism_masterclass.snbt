@@ -13,10 +13,10 @@
 				"",
 				"&6&lCore Mekanism Rules in Tech, Scales & Rockets:",
 				"&8• &eFactory Growth (1 -> 17 Slots!): &7You start with 1-slot machines in Phase 0 and unlock all &a8 Tier Installers&7 across Phases 1A to 7—culminating in &d17-Slot Infinite Factories&7!",
-				"&8• &cSacred Armor & Battery Rule: &7The MekaSuit, Meka-Tool, and Alloy Paxel are &c&lremoved&7 to protect the Sacred Armor/Tool Line. Flux Networks batteries are also removed—your sole bulk energy storage is the &aMekanism Induction Matrix&7!",
-				"&8• &b5x Planetary Ores: &7Desh, Ostrum, and Calorite work in the full 2x–5x chemical line! (&cRaw Unobtainium is blocked from 2x–5x and requires Cataclysmic Flux in the Combiner!&7)",
+				"&8• &cSacred Armor & Battery Rule: &7The MekaSuit, Meka-Tool, Modification Station, and Alloy Paxel are &c&lremoved&7 to protect the Sacred Armor & Tool Line. Flux Networks batteries are also removed—your sole bulk energy storage is the &aMekanism Induction Matrix&7!",
+				"&8• &b5x Planetary Ores: &7Desh, Ostrum, and Calorite work in the full 2x–5x chemical line! (&cRaw Unobtainium is blocked from 2x–5x and must be fused with Cataclysmic Flux in the Combiner!&7)",
 				"",
-				"&eTip: &7With &bJust Enough Mekanism Multiblocks&7 installed, you can look up exact block counts and sizes for every Mekanism multiblock right inside JEI!"
+				"&ePro Tip: &7With &bJust Enough Mekanism Multiblocks&7 installed, you can inspect exact block counts and layouts for all 8 Mekanism Multiblocks right inside JEI!"
 			],
 			x: 0.0, y: 0.0,
 			size: 1.75,
@@ -24,8 +24,9 @@
 			dependencies: ["p0_osmium"],
 			tasks: [ { type: "item", item: "mekanism:ingot_osmium", count: 8 } ],
 			rewards: [
-				{ type: "item", item: "mekanism:ingot_osmium", count: 16 },
-				{ type: "xp", xp: 50 }
+				{ id: "7481B060596A4CC1", type: "item", item: "mekanism:ingot_steel", count: 4 },
+				{ id: "472CC028A3828EE0", type: "random", table_id: "tier_0_starter" },
+				{ id: "AAC2E0025D463FAC", type: "xp", xp: 50 }
 			]
 		},
 		{
@@ -33,8 +34,8 @@
 			title: "&b2. Essential Tools: Configurator & Dictionary",
 			description: [
 				"&7Every Mekanism engineer needs two handheld tools:",
-				"&8• &bConfigurator (&fmekanism:configurator&7): &7Hold &eShift + Scroll Wheel&7 to switch modes (&aConfigurate Items/Fluids/Gases/Energy&7, &eRotate&7, &cEmpty&7, or &bWrench&7). Shift + Right-Click any pipe connection with it to toggle between Normal, &aPULL&7, &cPUSH&7, and &8NONE&7!",
-				"&8• &eDictionary (&fmekanism:dictionary&7): &7Right-click any item or block to inspect all of its Item/Block Tags (essential for configuring Digital Miner & Tag Export Bus filters!)."
+				"&8• &bConfigurator: &7Hold &eShift + Scroll Wheel&7 to switch modes (&aConfigurate (Items/Fluids/Chemicals/Energy)&7, &eRotate&7, &cEmpty&7, or &bWrench&7). Shift + Right-Click any pipe connection with it to toggle between Normal, &aPULL&7, &cPUSH&7, and &8NONE&7!",
+				"&8• &eDictionary: &7Right-click any item or block to inspect all of its Item/Block Tags (essential for configuring Digital Miner & Tag Export Bus filters!)."
 			],
 			x: 2.5, y: 0.0,
 			dependencies: ["mek_001_welcome"],
@@ -87,8 +88,9 @@
 				{ type: "item", item: "mekanism:steel_casing", count: 4 }
 			],
 			rewards: [
-				{ type: "item", item: "mekanism:steel_casing", count: 4 },
-				{ type: "xp", xp: 100 }
+				{ id: "8123AF4F47D4B4B6", type: "item", item: "mekanism:alloy_infused", count: 4 },
+				{ id: "78510920D0404867", type: "item", item: "mekanism:basic_control_circuit", count: 4 },
+				{ id: "EF3D3D786AB061FF", type: "xp", xp: 100 }
 			]
 		},
 		{
@@ -113,9 +115,9 @@
 				{ type: "item", item: "mekanism:enriched_diamond", count: 4 }
 			],
 			rewards: [
-				{ type: "item", item: "mekanism:enriched_redstone", count: 16 },
-				{ type: "item", item: "mekanism:enriched_diamond", count: 8 },
-				{ type: "xp", xp: 125 }
+				{ id: "E07FC24415B32E53", type: "item", item: "mekanism:enriched_obsidian", count: 4 },
+				{ id: "30D74D8FF36918FF", type: "random", table_id: "mekanism_engineering" },
+				{ id: "0CA9269C42610EF9", type: "xp", xp: 125 }
 			]
 		},
 		{
@@ -134,9 +136,9 @@
 				{ type: "item", item: "mekanism:basic_control_circuit", count: 16 }
 			],
 			rewards: [
-				{ type: "item", item: "mekanism:alloy_infused", count: 8 },
-				{ type: "item", item: "mekanism:basic_control_circuit", count: 8 },
-				{ type: "xp", xp: 100 }
+				{ id: "9D59BFA7E4AF923B", type: "item", item: "mekanism:enriched_redstone", count: 8 },
+				{ id: "D09A22802D12A6DF", type: "item", item: "mekanism:steel_casing", count: 2 },
+				{ id: "4765D5C3DED8BA22", type: "xp", xp: 100 }
 			]
 		},
 		{
@@ -153,8 +155,9 @@
 				{ type: "item", item: "mekanism:advanced_control_circuit", count: 8 }
 			],
 			rewards: [
-				{ type: "item", item: "mekanism:alloy_reinforced", count: 8 },
-				{ type: "xp", xp: 150 }
+				{ id: "B2AE9263D964DD6B", type: "item", item: "mekanism:enriched_diamond", count: 4 },
+				{ id: "B314D6A8AFB202D4", type: "random", table_id: "mekanism_engineering" },
+				{ id: "A5591697691BC39B", type: "xp", xp: 150 }
 			]
 		},
 		{
@@ -175,23 +178,22 @@
 				{ type: "item", item: "mekanism:ingot_refined_glowstone", count: 8 }
 			],
 			rewards: [
-				{ type: "item", item: "mekanism:ingot_refined_obsidian", count: 8 },
-				{ type: "item", item: "mekanism:ingot_refined_glowstone", count: 8 },
-				{ type: "xp", xp: 150 }
+				{ id: "293A421D826997E4", type: "item", item: "mekanism:alloy_atomic", count: 4 },
+				{ id: "81FA8BA3DB15F157", type: "random", table_id: "mekanism_engineering" },
+				{ id: "4FD8539E491D426E", type: "xp", xp: 150 }
 			]
 		},
 		{
 			id: "mek_009_tier3_elite_circuit",
 			title: "&b9. Tier 3: Elite Control Circuit",
-			description: [
-				"&7Combine &c1x Advanced Control Circuit&7 with &b2x Reinforced Alloys&7 to craft &bElite Control Circuits&7."
-			],
+			description: ["&7Combine &c1x Advanced Control Circuit&7 with &b2x Reinforced Alloys&7 to craft &bElite Control Circuits&7."],
 			x: 15.0, y: 0.0,
 			dependencies: ["mek_007_tier2_reinforced_advanced"],
 			tasks: [ { type: "item", item: "mekanism:elite_control_circuit", count: 8 } ],
 			rewards: [
-				{ type: "item", item: "mekanism:elite_control_circuit", count: 4 },
-				{ type: "xp", xp: 150 }
+				{ id: "B7D7175EE46558A2", type: "item", item: "mekanism:alloy_reinforced", count: 8 },
+				{ id: "7904BED8EDAE7DA7", type: "item", item: "mekanism:enriched_obsidian", count: 4 },
+				{ id: "5FF40DD0BD7F1084", type: "xp", xp: 150 }
 			]
 		},
 		{
@@ -210,9 +212,9 @@
 				{ type: "item", item: "mekanism:ultimate_control_circuit", count: 8 }
 			],
 			rewards: [
-				{ type: "item", item: "mekanism:alloy_atomic", count: 8 },
-				{ type: "item", item: "mekanism:ultimate_control_circuit", count: 4 },
-				{ type: "xp_levels", xp_levels: 3 }
+				{ id: "FD108C927A12BBEE", type: "item", item: "mekanism:teleportation_core" },
+				{ id: "DF0B5ED1E8FB010B", type: "random", table_id: "tier_2_allthemodium" },
+				{ id: "3E67BE4383EB21E3", type: "xp_levels", xp_levels: 3 }
 			]
 		},
 		{
@@ -220,8 +222,8 @@
 			title: "&211. Tier 5 (Extras): Radiance Alloy & Absolute Circuit",
 			description: [
 				"&7Welcome to &6Mekanism: Extras&7! To push beyond Ultimate tier in Phase 5A, enrich &eYellow Cake Uranium&7 into &aEnriched Radiance&7 and infuse &dAtomic Alloys&7 to create:",
-				"&8• &2Radiance Alloy (&fmekanism_extras:alloy_radiance&7)",
-				"&8• &2Absolute Control Circuit (&fmekanism_extras:absolute_control_circuit&7)!"
+				"&8• &2Radiance Alloy",
+				"&8• &2Absolute Control Circuit!"
 			],
 			x: 20.0, y: 0.0,
 			size: 1.35,
@@ -233,8 +235,9 @@
 				{ type: "item", item: "mekanism_extras:absolute_control_circuit", count: 4 }
 			],
 			rewards: [
-				{ type: "item", item: "mekanism_extras:alloy_radiance", count: 4 },
-				{ type: "xp_levels", xp_levels: 4 }
+				{ id: "F4DCDEEB864598C6", type: "item", item: "mekanism_extras:absolute_universal_cable", count: 8 },
+				{ id: "DF7C35E4653E41C1", type: "random", table_id: "tier_5_cataclysm" },
+				{ id: "107A634B201960C6", type: "xp_levels", xp_levels: 4 }
 			]
 		},
 		{
@@ -242,8 +245,8 @@
 			title: "&412. Tier 6 (Extras): Thermonuclear Alloy & Supreme Circuit",
 			description: [
 				"&7Infuse &2Radiance Alloys&7 with &4Enriched Thermonuclear&7 in your Metallurgic Infuser to forge:",
-				"&8• &4Thermonuclear Alloy (&fmekanism_extras:alloy_thermonuclear&7)",
-				"&8• &4Supreme Control Circuit (&fmekanism_extras:supreme_control_circuit&7)!"
+				"&8• &4Thermonuclear Alloy",
+				"&8• &4Supreme Control Circuit!"
 			],
 			x: 22.5, y: 0.0,
 			size: 1.35,
@@ -254,8 +257,9 @@
 				{ type: "item", item: "mekanism_extras:supreme_control_circuit", count: 4 }
 			],
 			rewards: [
-				{ type: "item", item: "mekanism_extras:alloy_thermonuclear", count: 4 },
-				{ type: "xp_levels", xp_levels: 5 }
+				{ id: "F1C692E88B9F3131", type: "item", item: "mekanism_extras:supreme_universal_cable", count: 8 },
+				{ id: "650B9D07681514FA", type: "random", table_id: "tier_5_cataclysm" },
+				{ id: "141A8DECB6DB018C", type: "xp_levels", xp_levels: 5 }
 			]
 		},
 		{
@@ -263,8 +267,8 @@
 			title: "&513. Tier 7 (Extras): Shining Alloy & Cosmic Circuit",
 			description: [
 				"&7Infuse &4Thermonuclear Alloys&7 with &dEnriched Shining&7 (Polonium/Plutonium-infused) to create:",
-				"&8• &5Shining Alloy (&fmekanism_extras:alloy_shining&7)",
-				"&8• &5Cosmic Control Circuit (&fmekanism_extras:cosmic_control_circuit&7)!"
+				"&8• &5Shining Alloy",
+				"&8• &5Cosmic Control Circuit!"
 			],
 			x: 25.0, y: 0.0,
 			size: 1.35,
@@ -275,8 +279,9 @@
 				{ type: "item", item: "mekanism_extras:cosmic_control_circuit", count: 4 }
 			],
 			rewards: [
-				{ type: "item", item: "mekanism_extras:alloy_shining", count: 4 },
-				{ type: "xp_levels", xp_levels: 6 }
+				{ id: "214C8DEC54C0B234", type: "item", item: "mekanism_extras:cosmic_universal_cable", count: 8 },
+				{ id: "59B162A6B2A915BA", type: "random", table_id: "tier_5_cataclysm" },
+				{ id: "76E8ED0DDCD7AF03", type: "xp_levels", xp_levels: 6 }
 			]
 		},
 		{
@@ -284,8 +289,8 @@
 			title: "&6&l14. Tier 8 (Extras): Spectrum Alloy & Infinite Circuit!",
 			description: [
 				"&7The final tier of metallurgy! Infuse &5Shining Alloys&7 with &6Enriched Spectrum&7 to forge:",
-				"&8• &6Spectrum Alloy (&fmekanism_extras:alloy_spectrum&7)",
-				"&8• &6Infinite Control Circuit (&fmekanism_extras:infinite_control_circuit&7)!"
+				"&8• &6Spectrum Alloy",
+				"&8• &6Infinite Control Circuit!"
 			],
 			x: 27.5, y: 0.0,
 			size: 1.5,
@@ -296,8 +301,9 @@
 				{ type: "item", item: "mekanism_extras:infinite_control_circuit", count: 4 }
 			],
 			rewards: [
-				{ type: "item", item: "mekanism_extras:alloy_spectrum", count: 4 },
-				{ type: "xp_levels", xp_levels: 8 }
+				{ id: "910A79BA04F085D3", type: "item", item: "mekanism_extras:infinite_universal_cable", count: 8 },
+				{ id: "7E472466EFDA25E6", type: "random", table_id: "tier_7_endgame" },
+				{ id: "489E42ECED5D9735", type: "xp_levels", xp_levels: 8 }
 			]
 		},
 		{
@@ -307,7 +313,7 @@
 				"&7Every Mekanism machine has an &aUpgrades&7 tab in the top-right corner of its GUI:",
 				"&8• &bSpeed Upgrade (Max 8, or 64 in Extras!): &7Exponentially increases processing speed.",
 				"&8• &aEnergy Upgrade (Max 8): &7Increases power buffer and cuts FE/t consumption per Speed Upgrade!",
-				"&8• &eGas Upgrade (Max 8): &7Cuts gas consumption by up to 90% in Purification, Injection, and Dissolution Chambers!",
+				"&8• &eChemical Upgrade (Max 8): &7Cuts chemical consumption by up to 90% in Purification, Injection, and Dissolution Chambers!",
 				"&8• &7Muffling Upgrade (Max 4): &7Silences loud machine noise.",
 				"&8• &9Filter Upgrade: &7Installed inside an &bElectric Pump&7 over water to extract &cHeavy Water&7 (for Deuterium)!",
 				"&8• &3Anchor Upgrade: &7Chunkloads the Digital Miner!"
@@ -321,40 +327,45 @@
 				{ type: "item", item: "mekanism:upgrade_filter", count: 1 }
 			],
 			rewards: [
-				{ type: "item", item: "mekanism:upgrade_speed", count: 8 },
-				{ type: "item", item: "mekanism:upgrade_energy", count: 8 },
-				{ type: "xp_levels", xp_levels: 3 }
+				{ id: "DE375FEF4E5D2AEA", type: "item", item: "mekanism:upgrade_muffling", count: 4 },
+				{ id: "343AF0277BC2E21F", type: "item", item: "mekanism:upgrade_anchor" },
+				{ id: "0D57D5F69703C094", type: "random", table_id: "mekanism_engineering" },
+				{ id: "F9CEE855CBE367FB", type: "xp_levels", xp_levels: 3 }
 			]
 		},
 		{
 			id: "mek_016_factory_basics_guide",
 			title: "&e&l16. Factories & Tier Installers (Two Ways to Upgrade!)",
 			description: [
-				"&7In &6Tech, Scales & Rockets&7, all Factory blocks and Tier Installers have custom KubeJS recipes tied to your current Phase!",
+				"&7In &6Tech, Scales & Rockets&7, all Factory blocks and Tier Installers follow custom Phase-gated recipes across &e8 Tiers (3 -> 17 Slots)&7!",
 				"",
 				"&a&lTwo Ways to Upgrade Your Machines:",
-				"&81. &eDirect Crafting: &7You can craft any Factory block directly in a Crafting Table (or via AE2 autocrafting) using its custom Phase-gated recipe!",
-				"&82. &bIn-World Tier Installers: &7Craft a &eTier Installer&7 and &aShift + Right-Click&7 it onto a placed machine in the world to upgrade it in-place while keeping all internal items, upgrades, and side configs intact!",
+				"&81. &eDirect Crafting (Data-Preserving): &7Craft any Factory block in a Crafting Table (or via AE2) by placing the previous machine/factory in the &ecenter slot&7—upgrades, items, and side configs transfer cleanly!",
+				"&82. &bIn-World Tier Installers (Empty Center Slot): &7Craft a standalone &eTier Installer&7 (leaving the center slot empty!) and &aShift + Right-Click&7 a placed machine in the world to upgrade it in-place!",
 				"",
 				"&6&lCrucial Factory Tips:",
-				"&8• &aAlways Click 'Auto-Sort' ON: &7Inside every Factory GUI, click the &aAuto-Sort&7 button on the left! It automatically divides incoming items evenly across all 3, 5, 7, 9, 11, 13, 15, or 17 parallel slots!",
-				"&8• &bSupported Machines: &7Smelting, Enriching, Crushing, Infusing, Purifying, Injecting, Sawing, and Combining Factories!"
+				"&8• &aAlways Toggle 'Auto-Sort' ON: &7Click the &aAuto-Sort&7 button on the left side of any Factory GUI to divide inputs evenly across all 3, 5, 7, 9, 11, 13, 15, or 17 parallel slots!",
+				"&8• &bAll 9 Supported Machines: &7Smelting, Enriching, Crushing, Compressing, Combining, Purifying, Injecting, Infusing, and Sawing Factories!"
 			],
 			x: 5.0, y: -5.5,
 			size: 1.45,
 			shape: "gear",
 			dependencies: ["mek_003_metallurgic_infuser"],
 			tasks: [ { type: "checkmark" } ],
-			rewards: [ { type: "xp", xp: 100 } ]
+			rewards: [
+				{ id: "A0CE3A0E877A23B6", type: "item", item: "mekanism:steel_casing", count: 2 },
+				{ id: "740394AB4C243BE5", type: "random", table_id: "mekanism_engineering" },
+				{ id: "F281A7659D91C75E", type: "xp", xp: 100 }
+			]
 		},
 		{
 			id: "mek_017_installer_1_basic",
 			title: "&a17. Tier 1: Basic Tier Installer (3 Slots – Phase 1A)",
 			description: [
-				"&6&lCustom KubeJS Recipe:",
-				"&8• &aNaga Scales &7(&ftwilightforest:naga_scale&7)",
-				"&8• &fIndustrial Foregoing Plastic &7(&findustrialforegoing:plastic&7)",
-				"&8• &aBasic Control Circuits &7& &cInfused Alloys",
+				"&6&lPack Recipe (Phase 1A – Empty Center Slot):",
+				"&8• &aNaga Scales &7(corners)",
+				"&8• &aBasic Control Circuits &7(top & bottom)",
+				"&8• &fIF Plastic &7(left & right)",
 				"",
 				"&7Upgrades any 1-slot base machine into a &a3-Slot Basic Factory&7!"
 			],
@@ -364,18 +375,19 @@
 			dependencies: ["mek_016_factory_basics_guide", "p1a_slay_naga"],
 			tasks: [ { type: "item", item: "mekanism:basic_tier_installer", count: 2 } ],
 			rewards: [
-				{ type: "item", item: "mekanism:basic_tier_installer", count: 2 },
-				{ type: "xp_levels", xp_levels: 3 }
+				{ id: "967D8D14DF4E13AC", type: "item", item: "mekanism:upgrade_speed", count: 4 },
+				{ id: "DE0BDA4B8DB464B2", type: "random", table_id: "tier_1_twilight" },
+				{ id: "3FB35C4D2C9698CF", type: "xp_levels", xp_levels: 3 }
 			]
 		},
 		{
 			id: "mek_018_installer_2_advanced",
 			title: "&c18. Tier 2: Advanced Tier Installer (5 Slots – Phase 2)",
 			description: [
-				"&6&lCustom KubeJS Recipe:",
-				"&8• &6Allthemodium Ingots &7(&fallthemodium:allthemodium_ingot&7)",
-				"&8• &bOsmium Ingots",
-				"&8• &cAdvanced Control Circuits &7& &bReinforced Alloys",
+				"&6&lPack Recipe (Phase 2 – Empty Center Slot):",
+				"&8• &6Allthemodium Ingots &7(corners)",
+				"&8• &cAdvanced Control Circuits &7(top & bottom)",
+				"&8• &bOsmium Ingots &7(left & right)",
 				"",
 				"&7Upgrades a 3-slot Basic Factory into a &c5-Slot Advanced Factory&7!"
 			],
@@ -385,19 +397,19 @@
 			dependencies: ["mek_017_installer_1_basic", "p2_mine_allthemodium"],
 			tasks: [ { type: "item", item: "mekanism:advanced_tier_installer", count: 2 } ],
 			rewards: [
-				{ type: "item", item: "mekanism:advanced_tier_installer", count: 2 },
-				{ type: "xp_levels", xp_levels: 4 }
+				{ id: "F4DD33C2270B5B8B", type: "item", item: "mekanism:upgrade_energy", count: 4 },
+				{ id: "428E25330D2BBC12", type: "random", table_id: "tier_2_allthemodium" },
+				{ id: "DB87B6A7D1E774C4", type: "xp_levels", xp_levels: 4 }
 			]
 		},
 		{
 			id: "mek_019_installer_3_elite",
 			title: "&b19. Tier 3: Elite Tier Installer (7 Slots – Phase 4A)",
 			description: [
-				"&6&lCustom KubeJS Recipe:",
-				"&8• &aVibranium Ingots &7(&fallthemodium:vibranium_ingot&7)",
-				"&8• &6Desh Ingots &7(&fad_astra:desh_ingot&7 from the Moon)",
-				"&8• &3Ether Gas &7(milked from the Wither)",
-				"&8• &bElite Control Circuits &7& &dAtomic Alloys",
+				"&6&lPack Recipe (Phase 4A – Empty Center Slot):",
+				"&8• &aVibranium Ingots &7(corners)",
+				"&8• &bElite Control Circuits &7(top & bottom)",
+				"&8• &6Desh Ingots &7(left & right, from the Moon)",
 				"",
 				"&7Upgrades a 5-slot Advanced Factory into a &b7-Slot Elite Factory&7!"
 			],
@@ -407,18 +419,19 @@
 			dependencies: ["mek_018_installer_2_advanced", "p4_moon_desh"],
 			tasks: [ { type: "item", item: "mekanism:elite_tier_installer", count: 2 } ],
 			rewards: [
-				{ type: "item", item: "mekanism:elite_tier_installer", count: 2 },
-				{ type: "xp_levels", xp_levels: 5 }
+				{ id: "ACBC1778178C2330", type: "item", item: "mekanism:upgrade_chemical", count: 4 },
+				{ id: "02334B94E838D482", type: "random", table_id: "tier_4_cosmic" },
+				{ id: "7DE96DFF78B4081E", type: "xp_levels", xp_levels: 5 }
 			]
 		},
 		{
 			id: "mek_020_installer_4_ultimate",
 			title: "&d20. Tier 4: Ultimate Tier Installer (9 Slots – End of Phase 4)",
 			description: [
-				"&6&lCustom KubeJS Recipe:",
-				"&8• &bIce Dragonsteel Ingots &7(&ficeandfire:dragonsteel_ice_ingot&7 from Glacio)",
-				"&8• &4Calorite Ingots &7(&fad_astra:calorite_ingot&7 from Glacio)",
-				"&8• &dUltimate Control Circuits &7& &dAtomic Alloys",
+				"&6&lPack Recipe (End of Phase 4 – Empty Center Slot):",
+				"&8• &bIce Dragonsteel Ingots &7(corners, from Glacio)",
+				"&8• &dUltimate Control Circuits &7(top & bottom)",
+				"&8• &4Calorite Ingots &7(left & right, from Venus)",
 				"",
 				"&7Upgrades a 7-slot Elite Factory into a &d9-Slot Ultimate Factory&7!"
 			],
@@ -428,18 +441,19 @@
 			dependencies: ["mek_019_installer_3_elite", "p4_ice_dragonforge"],
 			tasks: [ { type: "item", item: "mekanism:ultimate_tier_installer", count: 2 } ],
 			rewards: [
-				{ type: "item", item: "mekanism:ultimate_tier_installer", count: 2 },
-				{ type: "xp_levels", xp_levels: 5 }
+				{ id: "3C4696DEA7A427A3", type: "item", item: "mekanism:ultimate_universal_cable", count: 8 },
+				{ id: "200DE66267A7A5D1", type: "random", table_id: "tier_4_cosmic" },
+				{ id: "3F8D68D7D23EE726", type: "xp_levels", xp_levels: 5 }
 			]
 		},
 		{
 			id: "mek_021_installer_5_absolute",
 			title: "&221. Tier 5: Absolute Tier Installer (11 Slots – Mid-Phase 5A!)",
 			description: [
-				"&6&lCustom KubeJS Recipe (Unlocked Immediately in Wave 5A!):",
-				"&8• &eAncient Metal Ingot &7(&fcataclysm:ancient_metal_ingot&7 – Ancient Remnant)",
-				"&8• &8Monstrous Horn &7(&fcataclysm:monstrous_horn&7 – Netherite Monstrosity)",
-				"&8• &4Calorite Ingot &7(&fad_astra:calorite_ingot&7)",
+				"&6&lMekanism: Extras Recipe (Wave 5A – Empty Center Slot):",
+				"&8• &eAncient Metal Ingots &7(corners – Ancient Remnant)",
+				"&8• &2Absolute Control Circuits &7(top) & &4Calorite Ingot &7(bottom)",
+				"&8• &8Monstrous Horns &7(left & right – Netherite Monstrosity)",
 				"",
 				"&7Upgrades a 9-slot Ultimate Factory into an &211-Slot Absolute Factory&7 right in the middle of Phase 5!"
 			],
@@ -449,18 +463,19 @@
 			dependencies: ["mek_020_installer_4_ultimate", "p5_absolute_tier_installer"],
 			tasks: [ { type: "item", item: "mekanism_extras:absolute_tier_installer", count: 2 } ],
 			rewards: [
-				{ type: "item", item: "mekanism_extras:absolute_tier_installer", count: 2 },
-				{ type: "xp_levels", xp_levels: 6 }
+				{ id: "A590054F71DC358F", type: "item", item: "mekanism_extras:alloy_radiance", count: 4 },
+				{ id: "AA3634C07865963A", type: "random", table_id: "tier_5_cataclysm" },
+				{ id: "5B7BB4653EE91B5E", type: "xp_levels", xp_levels: 6 }
 			]
 		},
 		{
 			id: "mek_022_installer_6_supreme",
 			title: "&422. Tier 6: Supreme Tier Installer (13 Slots – Phase 6)",
 			description: [
-				"&6&lCustom KubeJS Recipe (Mekanism: Extras):",
-				"&8• &dUnobtainium Ingot &7(&fallthemodium:unobtainium_ingot&7)",
-				"&8• &6Ignitium Ingot &7(&fcataclysm:ignitium_ingot&7 – Ignis)",
-				"&8• &3Abyssal Sacrifice / Leviathan Core &7(&fcataclysm:abyssal_sacrifice&7 – The Leviathan)",
+				"&6&lMekanism: Extras Recipe (Phase 6 – Empty Center Slot):",
+				"&8• &dUnobtainium Ingots &7(corners)",
+				"&8• &cSupreme Control Circuit &7(top) & &6Ignitium Ingot &7(bottom)",
+				"&8• &dAbyssal Egg &7(left – The Leviathan) & &6Ignitium Ingot &7(right – Ignis)",
 				"",
 				"&7Upgrades an 11-slot Absolute Factory into a &413-Slot Supreme Factory&7!"
 			],
@@ -470,19 +485,19 @@
 			dependencies: ["mek_021_installer_5_absolute", "p6_unobtainium_fusion"],
 			tasks: [ { type: "item", item: "mekanism_extras:supreme_tier_installer", count: 2 } ],
 			rewards: [
-				{ type: "item", item: "mekanism_extras:supreme_tier_installer", count: 2 },
-				{ type: "xp_levels", xp_levels: 7 }
+				{ id: "21811EB079422AB5", type: "item", item: "mekanism_extras:alloy_thermonuclear", count: 4 },
+				{ id: "708A753E868F6048", type: "random", table_id: "tier_5_cataclysm" },
+				{ id: "1FF3F08B9814CBAB", type: "xp_levels", xp_levels: 7 }
 			]
 		},
 		{
 			id: "mek_023_installer_7_cosmic",
 			title: "&523. Tier 7: Cosmic Tier Installer (15 Slots – Phase 6)",
 			description: [
-				"&6&lCustom KubeJS Recipe (Mekanism: Extras):",
-				"&8• &dUnobtainium Ingot &7(&fallthemodium:unobtainium_ingot&7)",
-				"&8• &bCursium Ingot &7(&fcataclysm:cursium_ingot&7 – Maledictus)",
-				"&8• &5Void Core &7(&fcataclysm:void_core&7 – Ender Guardian)",
-				"&8• &bIridescent Starlight Essence / Celestial Crystal &7(Astral Sorcery)",
+				"&6&lMekanism: Extras Recipe (Phase 6 – Empty Center Slot):",
+				"&8• &dUnobtainium Ingots &7(corners)",
+				"&8• &5Cosmic Control Circuit &7(top) & &bCelestial Crystal &7(bottom)",
+				"&8• &5Void Core &7(left – Ender Guardian) & &bCursium Ingot &7(right – Maledictus)",
 				"",
 				"&7Upgrades a 13-slot Supreme Factory into a &515-Slot Cosmic Factory&7!"
 			],
@@ -492,19 +507,19 @@
 			dependencies: ["mek_022_installer_6_supreme", "P6Q0000000000010"],
 			tasks: [ { type: "item", item: "mekanism_extras:cosmic_tier_installer", count: 2 } ],
 			rewards: [
-				{ type: "item", item: "mekanism_extras:cosmic_tier_installer", count: 2 },
-				{ type: "xp_levels", xp_levels: 8 }
+				{ id: "7608A588E958EE93", type: "item", item: "mekanism_extras:alloy_shining", count: 4 },
+				{ id: "CD6F3AE6336701DF", type: "random", table_id: "tier_5_cataclysm" },
+				{ id: "CAD47F784F1C7F03", type: "xp_levels", xp_levels: 8 }
 			]
 		},
 		{
 			id: "mek_024_installer_8_infinite",
 			title: "&6&l24. Tier 8: Infinite Tier Installer (17 Slots – Phase 7!)",
 			description: [
-				"&6&lCustom KubeJS Recipe (Mekanism: Extras Finale):",
-				"&8• &5Cosmic Tier Installer",
-				"&8• &dPellet of Antimatter &7(&fmekanism:pellet_antimatter&7)",
-				"&8• &4Witherite Ingot &7(&fcataclysm:witherite_ingot&7 – The Harbinger)",
-				"&8• &6The Allthemodium Apple &7(&fallthemodium:allthemodium_apple&7)",
+				"&6&lMekanism: Extras Finale (Phase 7 – Empty Center Slot):",
+				"&8• &dPellets of Antimatter &7(corners)",
+				"&8• &6Infinite Control Circuit &7(top) & &4Witherite Ingot &7(bottom)",
+				"&8• &6The Allthemodium Apple &7(left) & &4Witherite Ingot &7(right – The Harbinger)",
 				"",
 				"&7Upgrades a 15-slot Cosmic Factory into the godlike &617-Slot Infinite Factory&7!"
 			],
@@ -514,39 +529,36 @@
 			dependencies: ["mek_023_installer_7_cosmic", "p7_allthemodium_apple"],
 			tasks: [ { type: "item", item: "mekanism_extras:infinite_tier_installer", count: 1 } ],
 			rewards: [
-				{ type: "item", item: "mekanism_extras:infinite_tier_installer", count: 3 },
-				{ type: "xp_levels", xp_levels: 10 }
+				{ id: "92F158B9CA4D72AA", type: "item", item: "mekanism_extras:alloy_spectrum", count: 4 },
+				{ id: "02F0A6643F81B51F", type: "random", table_id: "tier_7_endgame" },
+				{ id: "AAE948F98C588B5B", type: "xp_levels", xp_levels: 10 }
 			]
 		},
 		{
 			id: "mek_025_universal_cables_plastic",
-			title: "&a25. Power Transfer: Universal Cables (Basic -> Ultimate)",
+			title: "&a25. Power Transfer: Universal Cables",
 			description: [
-				"&7Mekanism &aUniversal Cables&7 transfer FE/RF/Joules seamlessly! Every connected cable segment adds to the line's internal buffer and transfer rate.",
+				"&7Mekanism &aUniversal Cables&7 transfer FE/RF/Joules seamlessly! Every connected cable segment expands the network's internal buffer and throughput.",
 				"",
-				"&cCustom KubeJS Lock: &7Upgrading from &aBasic Universal Cables&7 to &cAdvanced Universal Cables&7 requires &fIndustrial Foregoing Plastic&7 as high-voltage insulation! From there, upgrade them with Alloys into &bElite&7 and &dUltimate Universal Cables&7!",
-				"",
-				"&eIn-World Upgrade Trick: &7Hold an Alloy (Infused, Reinforced, Atomic) and &aRight-Click a placed pipe/cable&7 to upgrade up to 8 connected segments in-world at once!"
+				"&6&lUpgrading Cables:",
+				"&8• &7Craft &aBasic&7 and &cAdvanced Universal Cables&7 early, then scale to &bElite&7 and &dUltimate&7 as your alloys advance!",
+				"&8• &eIn-World Upgrade Trick: &7Hold an Alloy (Infused, Reinforced, Atomic) and &aRight-Click a placed pipe or cable&7 to upgrade up to 8 connected segments at once!"
 			],
 			x: 0.0, y: 3.0,
-			dependencies: ["mek_004_steel_and_casing", "p0_plastic"],
+			dependencies: ["mek_004_steel_and_casing"],
 			tasks: [
 				{ type: "item", item: "mekanism:basic_universal_cable", count: 8 },
-				{ type: "item", item: "mekanism:advanced_universal_cable", count: 8 },
-				{ type: "item", item: "mekanism:elite_universal_cable", count: 8 },
-				{ type: "item", item: "mekanism:ultimate_universal_cable", count: 8 }
+				{ type: "item", item: "mekanism:advanced_universal_cable", count: 8 }
 			],
 			rewards: [
-				{ type: "item", item: "mekanism:ultimate_universal_cable", count: 16 },
-				{ type: "xp_levels", xp_levels: 3 }
+				{ id: "3A6DA747D0880810", type: "item", item: "mekanism:elite_universal_cable", count: 8 },
+				{ id: "8F285BA834A9943A", type: "xp_levels", xp_levels: 3 }
 			]
 		},
 		{
 			id: "mek_026_extras_universal_cables",
 			title: "&626. Mekanism: Extras – Absolute to Infinite Universal Cables!",
-			description: [
-				"&7Upgrade your Ultimate Universal Cables with Radiance, Thermonuclear, Shining, and Spectrum Alloys into &2Absolute&7, &4Supreme&7, &5Cosmic&7, and &6Infinite Universal Cables&7—capable of transferring billions of FE/t!"
-			],
+			description: ["&7Upgrade your Ultimate Universal Cables with Radiance, Thermonuclear, Shining, and Spectrum Alloys into &2Absolute&7, &4Supreme&7, &5Cosmic&7, and &6Infinite Universal Cables&7—capable of transferring billions of FE/t!"],
 			x: 0.0, y: 5.5,
 			dependencies: ["mek_025_universal_cables_plastic", "mek_011_extras_tier5_radiance_absolute"],
 			tasks: [
@@ -560,63 +572,59 @@
 		},
 		{
 			id: "mek_027_mechanical_pipes",
-			title: "&927. Liquid Transfer: Mechanical Pipes (Basic -> Ultimate)",
+			title: "&927. Liquid Transfer: Mechanical Pipes",
 			description: [
 				"&9Mechanical Pipes&7 transport liquids (Water, Brine, Liquid Ethylene, Heavy Water, Latex, Pink Slime, Ether Gas, Rocket Fuel, Cryo Fuel).",
 				"",
-				"&eImportant: &7To pull liquid out of a tank or block that doesn't auto-eject, &aShift + Right-Click the pipe connection with your Configurator&7 until the collar widens into &aPULL&7 mode! Upgrade them all the way to &dUltimate&7 (and &6Mekanism: Extras Infinite&7) for massive mB/t throughput when cooling Fission Reactors!"
+				"&eCrucial Configurator Tip:",
+				"&7To pull liquid out of a tank or block that doesn't auto-eject, &aShift + Right-Click the pipe connection with your Configurator&7 until the collar widens into &aPULL&7 mode! Scale up to &bElite&7, &dUltimate&7, and &6Infinite&7 tiers for massive Fission Reactor cooling!"
 			],
 			x: 3.0, y: 3.0,
 			dependencies: ["mek_004_steel_and_casing"],
 			tasks: [
 				{ type: "item", item: "mekanism:basic_mechanical_pipe", count: 8 },
-				{ type: "item", item: "mekanism:advanced_mechanical_pipe", count: 8 },
-				{ type: "item", item: "mekanism:elite_mechanical_pipe", count: 8 },
-				{ type: "item", item: "mekanism:ultimate_mechanical_pipe", count: 8 }
+				{ type: "item", item: "mekanism:advanced_mechanical_pipe", count: 8 }
 			],
 			rewards: [
-				{ type: "item", item: "mekanism:ultimate_mechanical_pipe", count: 16 },
-				{ type: "xp_levels", xp_levels: 3 }
+				{ id: "219BF2FE6F2B0B85", type: "item", item: "mekanism:elite_mechanical_pipe", count: 8 },
+				{ id: "3233EE7CD1FD22B2", type: "xp_levels", xp_levels: 3 }
 			]
 		},
 		{
 			id: "mek_028_pressurized_tubes",
-			title: "&e28. Gas & Chemical Transfer: Pressurized Tubes (Basic -> Ultimate)",
+			title: "&e28. Chemical Transfer: Pressurized Tubes",
 			description: [
-				"&ePressurized Tubes&7 transport Mekanism Gases, Infuse Types, Pigments, and Ore Slurries (Oxygen, Hydrogen, Ethylene, Chlorine, HCl, Sulfuric Acid, Fissile Fuel, Steam, Nuclear Waste, Polonium, Antimatter)!",
+				"&ePressurized Tubes&7 transport all Mekanism &eChemicals&7—Gases, Infuse Types, Pigments, and Ore Slurries (Oxygen, Hydrogen, Ethylene, Chlorine, HCl, Sulfuric Acid, Fissile Fuel, Steam, Nuclear Waste, Polonium, Antimatter)!",
 				"",
-				"&7Upgrade them from Basic through &dUltimate&7 (and &6Mekanism: Extras&7 tiers) so your 5x ore line and Turbine Steam loop never bottleneck!"
+				"&7Upgrade from Basic and Advanced through &bElite&7, &dUltimate&7, and &6Mekanism: Extras&7 tiers so your 5x ore line and Turbine Steam loop never bottleneck!"
 			],
 			x: 6.0, y: 3.0,
 			dependencies: ["mek_004_steel_and_casing"],
 			tasks: [
 				{ type: "item", item: "mekanism:basic_pressurized_tube", count: 8 },
-				{ type: "item", item: "mekanism:advanced_pressurized_tube", count: 8 },
-				{ type: "item", item: "mekanism:elite_pressurized_tube", count: 8 },
-				{ type: "item", item: "mekanism:ultimate_pressurized_tube", count: 8 }
+				{ type: "item", item: "mekanism:advanced_pressurized_tube", count: 8 }
 			],
 			rewards: [
-				{ type: "item", item: "mekanism:ultimate_pressurized_tube", count: 16 },
-				{ type: "xp_levels", xp_levels: 3 }
+				{ id: "96B2F92664AFB3DF", type: "item", item: "mekanism:elite_pressurized_tube", count: 8 },
+				{ id: "C2E4E7BFF30A38D3", type: "xp_levels", xp_levels: 3 }
 			]
 		},
 		{
 			id: "mek_029_logistical_transporters_sorters",
-			title: "&229. Item Transfer: Logistical Transporters & Logistical Sorter",
+			title: "&229. Item Transfer: Logistical Transporters & Sorter",
 			description: [
-				"&8• &2Logistical Transporters: &7Transport items visually through pipes from Basic up to &dUltimate&7 (and &6Extras&7 tiers).",
+				"&8• &2Logistical Transporters: &7Transport items visually through pipes from Basic and Advanced up to &dUltimate&7 and &6Infinite&7.",
 				"&8• &bLogistical Sorter: &7Attach to any chest or machine to filter items by Item ID, Tag, or Mod ID, enable Round-Robin distribution, and paint items with color tags!"
 			],
 			x: 9.0, y: 3.0,
 			dependencies: ["mek_006_tier1_infused_basic"],
 			tasks: [
 				{ type: "item", item: "mekanism:basic_logistical_transporter", count: 8 },
-				{ type: "item", item: "mekanism:ultimate_logistical_transporter", count: 8 },
 				{ type: "item", item: "mekanism:logistical_sorter", count: 1 }
 			],
 			rewards: [
-				{ type: "item", item: "mekanism:ultimate_logistical_transporter", count: 16 },
-				{ type: "xp_levels", xp_levels: 3 }
+				{ id: "8DEA4F8728E55BC4", type: "item", item: "mekanism:elite_logistical_transporter", count: 8 },
+				{ id: "28EA4541D06E674F", type: "xp_levels", xp_levels: 3 }
 			]
 		},
 		{
@@ -639,9 +647,9 @@
 		},
 		{
 			id: "mek_031_energy_cubes",
-			title: "&a31. Energy Cubes (Basic -> Ultimate & Extras)",
+			title: "&a31. Energy Cubes (Portable FE Buffers)",
 			description: [
-				"&7Craft &aEnergy Cubes&7 from Basic up to &dUltimate&7 (and &6Mekanism: Extras&7 tiers)!",
+				"&7Craft &aEnergy Cubes&7 starting with Basic and Advanced—then upgrade them into &bElite&7, &dUltimate&7, and &6Mekanism: Extras&7 tiers as you unlock stronger alloys!",
 				"",
 				"&7Energy Cubes store FE, charge items placed inside their GUI, and serve as core crafting ingredients for Induction Matrix Cells, Digital Miners, and Laser Amplifiers."
 			],
@@ -649,44 +657,41 @@
 			dependencies: ["mek_006_tier1_infused_basic"],
 			tasks: [
 				{ type: "item", item: "mekanism:basic_energy_cube", count: 1 },
-				{ type: "item", item: "mekanism:advanced_energy_cube", count: 1 },
-				{ type: "item", item: "mekanism:elite_energy_cube", count: 1 },
-				{ type: "item", item: "mekanism:ultimate_energy_cube", count: 1 }
+				{ type: "item", item: "mekanism:advanced_energy_cube", count: 1 }
 			],
 			rewards: [
-				{ id: "495F3AB5A7F80A8B", type: "item", item: "mekanism:ultimate_energy_cube" },
-				{ type: "xp_levels", xp_levels: 4 }
+				{ id: "00E5468309D5F546", type: "item", item: "mekanism:energy_tablet", count: 2 },
+				{ id: "3BD0EA853EA43B6E", type: "random", table_id: "mekanism_engineering" },
+				{ id: "12E2B28048384913", type: "xp_levels", xp_levels: 4 }
 			]
 		},
 		{
 			id: "mek_032_fluid_tanks",
-			title: "&932. Fluid Tanks (Basic -> Ultimate & Bucket Mode)",
+			title: "&932. Fluid Tanks & Bucket Mode",
 			description: [
-				"&7Craft portable &9Fluid Tanks&7 from Basic up to &dUltimate&7 (and &6Mekanism: Extras&7 tiers)!",
+				"&7Craft portable &9Fluid Tanks&7 starting with Basic and Advanced, scaling up to &bElite&7, &dUltimate&7, and &6Mekanism: Extras&7 tiers!",
 				"",
-				"&ePro Tip: &7Fluid Tanks retain their liquid when broken, can be stacked in crafting recipes, and have a &bBucket Mode&7 toggle (allowing you to scoop up or place source blocks in the world directly with the tank!)."
+				"&ePro Tip: &7Fluid Tanks keep their liquid when broken, can be stacked in crafting recipes, and include a &bBucket Mode&7 toggle to scoop or place source blocks in the world!"
 			],
 			x: 15.0, y: 3.0,
 			dependencies: ["mek_006_tier1_infused_basic"],
 			tasks: [
 				{ type: "item", item: "mekanism:basic_fluid_tank", count: 1 },
-				{ type: "item", item: "mekanism:advanced_fluid_tank", count: 1 },
-				{ type: "item", item: "mekanism:elite_fluid_tank", count: 1 },
-				{ type: "item", item: "mekanism:ultimate_fluid_tank", count: 1 }
+				{ type: "item", item: "mekanism:advanced_fluid_tank", count: 1 }
 			],
 			rewards: [
-				{ id: "2878FB0E30B1CEA0", type: "item", item: "mekanism:ultimate_fluid_tank" },
-				{ type: "xp_levels", xp_levels: 4 }
+				{ id: "932FA39FB0C1B601", type: "item", item: "mekanism:elite_fluid_tank" },
+				{ id: "A99BA9A4C5904897", type: "xp_levels", xp_levels: 4 }
 			]
 		},
 		{
 			id: "mek_033_chemical_tanks",
-			title: "&e33. Chemical Tanks & Dumping Excess Gas",
+			title: "&e33. Chemical Tanks & Dumping Excess",
 			description: [
-				"&7Craft &eChemical Tanks&7 from Basic up to &dUltimate&7 (and &6Mekanism: Extras&7 tiers) to store Gases, Infuse Types, Pigments, and Slurries!",
+				"&7Craft &eChemical Tanks&7 starting with Basic and Advanced—and scale up to &bElite&7, &dUltimate&7, and &6Mekanism: Extras&7 tiers to buffer Chemicals (Gases, Infuse Types, Pigments, and Slurries)!",
 				"",
-				"&a&lHow to Prevent Gas Backups (Dump Excess):",
-				"&7If an Electrolytic Separator fills up on Oxygen while you only need Hydrogen, it stops running! Open the Chemical Tank GUI and click the bottom-left mode button to set it to &eDump Excess&7 (keeps the tank 99% full and safely vents any overflow)!"
+				"&a&lHow to Prevent Chemical Backups (Dump Excess):",
+				"&7If an Electrolytic Separator fills up on Oxygen while you only need Hydrogen, it stalls! Open the Chemical Tank GUI and toggle the bottom-left mode button to &eDump Excess&7 (keeps the tank 99% full and safely vents overflow)!"
 			],
 			x: 18.0, y: 3.0,
 			size: 1.35,
@@ -694,31 +699,26 @@
 			dependencies: ["mek_006_tier1_infused_basic"],
 			tasks: [
 				{ type: "item", item: "mekanism:basic_chemical_tank", count: 1 },
-				{ type: "item", item: "mekanism:advanced_chemical_tank", count: 1 },
-				{ type: "item", item: "mekanism:elite_chemical_tank", count: 1 },
-				{ type: "item", item: "mekanism:ultimate_chemical_tank", count: 1 }
+				{ type: "item", item: "mekanism:advanced_chemical_tank", count: 1 }
 			],
 			rewards: [
-				{ type: "item", item: "mekanism:ultimate_chemical_tank", count: 2 },
-				{ type: "xp_levels", xp_levels: 4 }
+				{ id: "0E77BB36E6E986F6", type: "item", item: "mekanism:elite_chemical_tank" },
+				{ id: "56BA9F9EB50E59A1", type: "xp_levels", xp_levels: 4 }
 			]
 		},
 		{
 			id: "mek_034_bins",
-			title: "&234. Bulk Item Storage: Bins (Basic -> Ultimate)",
-			description: [
-				"&7Mekanism &2Bins&7 hold massive quantities of a single item type and are required to craft &6Mekanism: Extras&7 QIO and storage components."
-			],
+			title: "&234. Bulk Item Storage: Mekanism Bins",
+			description: ["&7Mekanism &2Bins&7 hold massive quantities of a single item type and are required to craft &6Mekanism: Extras&7 QIO and storage components."],
 			x: 15.0, y: 5.5,
 			dependencies: ["mek_032_fluid_tanks"],
 			optional: true,
 			tasks: [
-				{ type: "item", item: "mekanism:basic_bin", count: 1 },
-				{ type: "item", item: "mekanism:ultimate_bin", count: 1 }
+				{ type: "item", item: "mekanism:basic_bin", count: 2 }
 			],
 			rewards: [
-				{ id: "408B57238642B63F", type: "item", item: "mekanism:ultimate_bin" },
-				{ type: "xp_levels", xp_levels: 3 }
+				{ id: "8AB6FBFC0754D025", type: "item", item: "mekanism:ultimate_bin" },
+				{ id: "E064A732FBEF45FF", type: "xp_levels", xp_levels: 3 }
 			]
 		},
 		{
@@ -743,8 +743,9 @@
 				{ type: "item", item: "mekanism:structural_glass", count: 8 }
 			],
 			rewards: [
-				{ type: "item", item: "mekanism:dynamic_tank", count: 16 },
-				{ type: "xp_levels", xp_levels: 4 }
+				{ id: "8BB3F0323C0C4C39", type: "item", item: "mekanism:ultimate_mechanical_pipe", count: 8 },
+				{ id: "0639C70910F9312B", type: "item", item: "mekanism:ultimate_pressurized_tube", count: 8 },
+				{ id: "04687C66D56EF442", type: "xp_levels", xp_levels: 4 }
 			]
 		},
 		{
@@ -754,7 +755,7 @@
 				"&7Using &bTeleportation Cores&7, &6Allthemodium&7, &9Starmetal&7, and a &fNether Star&7 in Phase 2, craft a pair of &3Quantum Entangloporters&7!",
 				"",
 				"&a&lWhat It Transports Wirelessly Across Dimensions:",
-				"&7Set both Entangloporters to the same frequency channel—they wirelessly transmit &aItems, Fluids, Gases/Chemicals, Power (FE), AND Heat&7 simultaneously across all dimensions and planets (including sending Nuclear Waste to Earth Orbit in Phase 4)!"
+				"&7Set both Entangloporters to the same frequency channel—they wirelessly transmit &aItems, Fluids, Chemicals, Power (FE), AND Heat&7 simultaneously across all dimensions and planets (including sending Nuclear Waste to Earth Orbit in Phase 4)!"
 			],
 			x: 21.0, y: 3.0,
 			size: 1.45,
@@ -762,16 +763,15 @@
 			dependencies: ["mek_033_chemical_tanks", "p1b_teleportation_core"],
 			tasks: [ { type: "item", item: "mekanism:quantum_entangloporter", count: 2 } ],
 			rewards: [
-				{ id: "39AD5B52FCE2F0BC", type: "item", item: "mekanism:quantum_entangloporter" },
-				{ type: "xp_levels", xp_levels: 5 }
+				{ id: "BEFF6EE548881EB4", type: "item", item: "mekanism:teleportation_core", count: 2 },
+				{ id: "B95CE42D5A5DE2E4", type: "random", table_id: "tier_2_allthemodium" },
+				{ id: "82BD7D4CDD32BFDC", type: "xp_levels", xp_levels: 5 }
 			]
 		},
 		{
 			id: "mek_037_teleporter_portal",
 			title: "&b37. Mekanism Teleporters & Portable Teleporter",
-			description: [
-				"&7Craft a &bTeleporter&7 block (surrounded by a 4x3 frame of &bTeleporter Frames&7) and a handheld &bPortable Teleporter&7 to teleport yourself to any frequency!"
-			],
+			description: ["&7Craft a &bTeleporter&7 block (surrounded by a 4x3 frame of &bTeleporter Frames&7) and a handheld &bPortable Teleporter&7 to teleport yourself to any frequency!"],
 			x: 21.0, y: 5.5,
 			dependencies: ["mek_036_quantum_entangloporter"],
 			optional: true,
@@ -802,14 +802,16 @@
 				{ type: "item", item: "mekanism:enrichment_chamber", count: 1 },
 				{ type: "item", item: "mekanism:energized_smelter", count: 1 }
 			],
-			rewards: [ { type: "xp_levels", xp_levels: 2 } ]
+			rewards: [
+				{ id: "BF9D7A6461BCF147", type: "item", item: "mekanism:upgrade_speed", count: 4 },
+				{ id: "DC20A9F71D0938FE", type: "random", table_id: "mekanism_engineering" },
+				{ id: "0108A77DDD13E73F", type: "xp_levels", xp_levels: 2 }
+			]
 		},
 		{
 			id: "mek_039_electric_pump_water",
 			title: "&939. Infinite Water Feed: The Electric Pump",
-			description: [
-				"&7Your 3x, 4x, and 5x Ore Processing lines require a steady stream of &9Water&7. Place an &bElectric Pump&7 (&fmekanism:electric_pump&7) one block above an infinite 2x2 water pool (or use an ExtendedAE Infinity Water Cell!)."
-			],
+			description: ["&7Your 3x, 4x, and 5x Ore Processing lines require a steady stream of &9Water&7. Place an &bElectric Pump&7 one block above an infinite 2x2 water pool (or use an ExtendedAE Infinity Water Cell!)."],
 			x: 3.0, y: 12.0,
 			dependencies: ["mek_038_ore_2x_line"],
 			tasks: [ { type: "item", item: "mekanism:electric_pump", count: 1 } ],
@@ -822,11 +824,11 @@
 			id: "mek_040_electrolytic_separator_oxygen",
 			title: "&b40. Splitting Water: Electrolytic Separator (Oxygen & Hydrogen)",
 			description: [
-				"&7Pipe Water into an &bElectrolytic Separator&7 (&fmekanism:electrolytic_separator&7)! It uses electrolysis to split Water into:",
-				"&8• &9Oxygen Gas (Right Tank): &7Required for &a3x Ore Tripling&7 (Purification Chamber) and &2Sulfuric Acid&7.",
-				"&8• &bHydrogen Gas (Left Tank): &7Required for fueling your &bMekanism Jetpack&7, making &bEthylene&7, and synthesizing &eHydrogen Chloride (HCl)&7 for 4x Ore Quadrupling!",
+				"&7Pipe Water into an &bElectrolytic Separator&7! It uses electrolysis to split Water into:",
+				"&8• &9Oxygen (Right Tank): &7Required for &a3x Ore Tripling&7 (Purification Chamber) and &2Sulfuric Acid&7.",
+				"&8• &bHydrogen (Left Tank): &7Required for fueling your &bMekanism Jetpack&7, making &bEthylene&7, and synthesizing &eHydrogen Chloride (HCl)&7 for 4x Ore Quadrupling!",
 				"",
-				"&eTip: &7Set both internal tanks to &eDump Excess&7 so the Separator never stalls if one gas backs up!"
+				"&eTip: &7Set both internal tanks to &eDump Excess&7 so the Separator never stalls if one chemical backs up!"
 			],
 			x: 3.0, y: 9.5,
 			size: 1.35,
@@ -843,7 +845,7 @@
 			title: "&a41. Ore Processing Tier 2 (3x Tripling): Purification + Crusher!",
 			description: [
 				"&6&lStep-by-Step 3x Ore Line (4 Main Machines):",
-				"&81. &ePurification Chamber &7(fed with &9Oxygen&7; install 8x &eGas Upgrades&7!): Turns &f1x Raw Ore&7 into &f2x Clumps&7 (or &f1x Ore Block&7 into &f3x Clumps&7).",
+				"&81. &ePurification Chamber &7(fed with &9Oxygen&7; install 8x &eChemical Upgrades&7!): Turns &f1x Raw Ore&7 into &f2x Clumps&7 (or &f1x Ore Block&7 into &f3x Clumps&7).",
 				"&82. &6Crusher: &7Crushes &f1x Clump&7 into &71x Dirty Dust&7.",
 				"&83. &bEnrichment Chamber: &7Cleans &71x Dirty Dust&7 into &f1x Clean Dust&7.",
 				"&84. &aEnergized Smelter: &7Smelts &f1x Clean Dust&7 into &f1x Ingot&7!",
@@ -886,32 +888,37 @@
 				{ type: "item", item: "mekanism:thermal_evaporation_block", count: 36 }
 			],
 			rewards: [
-				{ type: "item", item: "mekanism:thermal_evaporation_block", count: 32 },
-				{ type: "xp_levels", xp_levels: 4 }
+				{ id: "295673F1F4C9A985", type: "item", item: "mekanism:resistive_heater" },
+				{ id: "C1218C57BD73CC8D", type: "item", item: "mekanism:ultimate_thermodynamic_conductor", count: 4 },
+				{ id: "A294FCEA0914D77E", type: "xp_levels", xp_levels: 4 }
 			]
 		},
 		{
 			id: "mek_043_brine_to_chlorine",
-			title: "&a43. Splitting Brine: Sodium & Chlorine Gas",
+			title: "&a43. Splitting Brine: Sodium & Chlorine",
 			description: [
 				"&7Pipe liquid &eBrine&7 out of your Thermal Evaporation Plant into a second &bElectrolytic Separator&7!",
 				"",
-				"&7It splits Brine into &7Sodium&7 (set to Dump Excess or save for Boiler cooling) and &aChlorine Gas&7!"
+				"&7It splits Brine into &7Sodium&7 (set to Dump Excess or save for Boiler cooling) and &aChlorine&7!"
 			],
 			x: 12.0, y: 12.0,
 			dependencies: ["mek_042_multiblock_2_thermal_evaporation"],
 			tasks: [ { type: "item", item: "mekanism:electrolytic_separator", count: 1 } ],
-			rewards: [ { type: "xp_levels", xp_levels: 3 } ]
+			rewards: [
+				{ id: "E292DBD4B1F32458", type: "item", item: "mekanism:ultimate_pressurized_tube", count: 8 },
+				{ id: "0CC557585B6993C6", type: "random", table_id: "mekanism_engineering" },
+				{ id: "312B7035E78D0D7F", type: "xp_levels", xp_levels: 3 }
+			]
 		},
 		{
 			id: "mek_044_chemical_infuser_hcl",
 			title: "&e44. Chemical Infuser: Synthesizing Hydrogen Chloride (HCl)",
 			description: [
-				"&7Build a &dChemical Infuser&7 (&fmekanism:chemical_infuser&7) and pipe in:",
-				"&8• &aChlorine Gas &7(from your Brine Electrolytic Separator)",
-				"&8• &bHydrogen Gas &7(from your Water Electrolytic Separator)",
+				"&7Build a &dChemical Infuser&7 and pipe in:",
+				"&8• &aChlorine &7(from your Brine Electrolytic Separator)",
+				"&8• &bHydrogen &7(from your Water Electrolytic Separator)",
 				"",
-				"&7They react to produce &eHydrogen Chloride (HCl)&7 gas!"
+				"&7They react to produce &eHydrogen Chloride (HCl)&7 chemical!"
 			],
 			x: 12.0, y: 9.5,
 			dependencies: ["mek_043_brine_to_chlorine", "mek_040_electrolytic_separator_oxygen"],
@@ -926,7 +933,7 @@
 			title: "&645. Ore Processing Tier 3 (4x Quadrupling): Chemical Injection!",
 			description: [
 				"&6&lStep-by-Step 4x Ore Line (5 Main Machines):",
-				"&7Place a &cChemical Injection Chamber&7 (fed with &eHydrogen Chloride&7 + 8x Gas Upgrades!) right in front of your 3x line:",
+				"&7Place a &cChemical Injection Chamber&7 (fed with &eHydrogen Chloride&7 + 8x Chemical Upgrades!) right in front of your 3x line:",
 				"&81. &cChemical Injection Chamber: &7Turns &f3x Raw Ores&7 into &f8x Shards&7 (or &f1x Ore Block&7 into &f4x Shards&7)!",
 				"&82. &ePurification Chamber: &71x Shard -> 1x Clump.",
 				"&83. &6Crusher: &71x Clump -> 1x Dirty Dust.",
@@ -958,8 +965,9 @@
 			dependencies: ["mek_045_chemical_injection_4x"],
 			tasks: [ { type: "item", item: "mekanism:dust_sulfur", count: 32 } ],
 			rewards: [
-				{ type: "item", item: "mekanism:dust_sulfur", count: 64 },
-				{ type: "xp_levels", xp_levels: 3 }
+				{ id: "7799369B5A92A3C7", type: "item", item: "mekanism:enriched_carbon", count: 16 },
+				{ id: "CB70275F1ACD10CF", type: "random", table_id: "mekanism_engineering" },
+				{ id: "DEF9C7A97DFC8B39", type: "xp_levels", xp_levels: 3 }
 			]
 		},
 		{
@@ -967,36 +975,48 @@
 			title: "&e47. Acid Step 1: Chemical Oxidizer (Sulfur Dioxide)",
 			description: [
 				"&6&lSynthesizing Sulfuric Acid (Step 1 of 4):",
-				"&7Feed &eSulfur Dust&7 into a &eChemical Oxidizer&7 (&fmekanism:chemical_oxidizer&7) to oxidize it into &eSulfur Dioxide (SO2)&7 gas!"
+				"&7Feed &eSulfur Dust&7 into a &eChemical Oxidizer&7 to oxidize it into &eSulfur Dioxide (SO2)&7 chemical!"
 			],
 			x: 18.0, y: 12.0,
 			dependencies: ["mek_046_infinite_sulfur_gunpowder"],
 			tasks: [ { type: "item", item: "mekanism:chemical_oxidizer", count: 1 } ],
-			rewards: [ { type: "xp_levels", xp_levels: 3 } ]
+			rewards: [
+				{ id: "99AF29B514FD5A51", type: "item", item: "mekanism:dust_sulfur", count: 16 },
+				{ id: "EFD00BE86D28EF24", type: "random", table_id: "mekanism_engineering" },
+				{ id: "DD3456B22890F886", type: "xp_levels", xp_levels: 3 }
+			]
 		},
 		{
 			id: "mek_048_sulfur_trioxide_so3",
 			title: "&648. Acid Step 2: Chemical Infuser (Sulfur Trioxide)",
 			description: [
 				"&6&lSynthesizing Sulfuric Acid (Step 2 of 4):",
-				"&7Combine &eSulfur Dioxide&7 + &9Oxygen&7 inside a &dChemical Infuser&7 to create &6Sulfur Trioxide (SO3)&7 gas!"
+				"&7Combine &eSulfur Dioxide&7 + &9Oxygen&7 inside a &dChemical Infuser&7 to create &6Sulfur Trioxide (SO3)&7 chemical!"
 			],
 			x: 21.0, y: 12.0,
 			dependencies: ["mek_047_chemical_oxidizer_so2"],
 			tasks: [ { type: "item", item: "mekanism:chemical_infuser", count: 1 } ],
-			rewards: [ { type: "xp_levels", xp_levels: 3 } ]
+			rewards: [
+				{ id: "DEC901E9216B4E23", type: "item", item: "mekanism:upgrade_speed", count: 4 },
+				{ id: "E1DFB874D9F32697", type: "random", table_id: "mekanism_engineering" },
+				{ id: "5FA468BB3F510341", type: "xp_levels", xp_levels: 3 }
+			]
 		},
 		{
 			id: "mek_049_rotary_condensentrator_vapor",
 			title: "&b49. Acid Step 3: Rotary Condensentrator (Water Vapor)",
 			description: [
 				"&6&lSynthesizing Sulfuric Acid (Step 3 of 4):",
-				"&7Pipe &9Water&7 into a &bRotary Condensentrator&7 (&fmekanism:rotary_condensentrator&7) and click the top-left button to set it to &eDecondensentrating&7 mode (Liquid -> Gas) to turn Water into gaseous &fWater Vapor&7!"
+				"&7Pipe &9Water&7 into a &bRotary Condensentrator&7 and click the top-left button to set it to &eDecondensentrating&7 mode (Liquid -> Gas) to turn Water into &fWater Vapor&7 chemical!"
 			],
 			x: 21.0, y: 14.0,
 			dependencies: ["mek_048_sulfur_trioxide_so3"],
 			tasks: [ { type: "item", item: "mekanism:rotary_condensentrator", count: 1 } ],
-			rewards: [ { type: "xp_levels", xp_levels: 3 } ]
+			rewards: [
+				{ id: "0DEB3C0B54D416BE", type: "item", item: "mekanism:advanced_mechanical_pipe", count: 8 },
+				{ id: "6C55D9CB888578D3", type: "item", item: "mekanism:advanced_pressurized_tube", count: 8 },
+				{ id: "2AF0231CAD176925", type: "xp_levels", xp_levels: 3 }
+			]
 		},
 		{
 			id: "mek_050_sulfuric_acid_complete",
@@ -1022,7 +1042,7 @@
 			title: "&d51. 5x Step 1: Chemical Dissolution Chamber (Dirty Slurry)",
 			description: [
 				"&6&lBuilding the 5x Ore Line (Machine 1 of 3):",
-				"&7Craft a &dChemical Dissolution Chamber&7 (&fmekanism:chemical_dissolution_chamber&7), install 8x &eGas Upgrades&7, and feed it &2Sulfuric Acid&7!",
+				"&7Craft a &dChemical Dissolution Chamber&7, install 8x &eGas Upgrades&7, and feed it &2Sulfuric Acid&7!",
 				"",
 				"&7It dissolves &f3x Raw Ores&7 into &a2,000 mB of Dirty Ore Slurry&7 (or &f1x Ore Block&7 into &a1,000 mB of Dirty Slurry&7)!"
 			],
@@ -1039,21 +1059,25 @@
 			title: "&b52. 5x Step 2: Chemical Washer (Clean Slurry)",
 			description: [
 				"&6&lBuilding the 5x Ore Line (Machine 2 of 3):",
-				"&7Pipe the Dirty Ore Slurry into a &bChemical Washer&7 (&fmekanism:chemical_washer&7) supplied with &9Water&7!",
+				"&7Pipe the Dirty Ore Slurry into a &bChemical Washer&7 supplied with &9Water&7!",
 				"",
 				"&7It washes 1 mB of Dirty Slurry into &f1 mB of Clean Ore Slurry&7."
 			],
 			x: 27.0, y: 9.5,
 			dependencies: ["mek_051_chemical_dissolution_chamber"],
 			tasks: [ { type: "item", item: "mekanism:chemical_washer", count: 1 } ],
-			rewards: [ { type: "xp_levels", xp_levels: 4 } ]
+			rewards: [
+				{ id: "8F4378A67E5D7474", type: "item", item: "mekanism:upgrade_energy", count: 4 },
+				{ id: "B64BA2B18D8CA64E", type: "random", table_id: "mekanism_engineering" },
+				{ id: "27FE85407D081A02", type: "xp_levels", xp_levels: 4 }
+			]
 		},
 		{
 			id: "mek_053_chemical_crystallizer_5x_complete",
 			title: "&d&l53. 5x Step 3: Chemical Crystallizer (5x Ore Quintupling!)",
 			description: [
 				"&6&lBuilding the 5x Ore Line (Machine 3 of 3):",
-				"&7Pipe Clean Ore Slurry into a &eChemical Crystallizer&7 (&fmekanism:chemical_crystallizer&7)!",
+				"&7Pipe Clean Ore Slurry into a &eChemical Crystallizer&7!",
 				"",
 				"&7Every 200 mB of Clean Slurry crystallizes into &d1x Ore Crystal&7 (so 1x Ore Block = 5x Crystals; 3x Raw Ores = 10x Crystals)!",
 				"&7Auto-eject those Crystals directly into your &cChemical Injection Chamber -> Purification -> Crusher -> Enrichment -> Smelter&7 for full &d5x Ore Multiplication&7!"
@@ -1064,8 +1088,10 @@
 			dependencies: ["mek_052_chemical_washer"],
 			tasks: [ { type: "item", item: "mekanism:chemical_crystallizer", count: 1 } ],
 			rewards: [
-				{ type: "toast", title: "5x Ore Line Complete!", description: "You have mastered 5x chemical ore processing!" },
-				{ type: "xp_levels", xp_levels: 6 }
+				{ id: "E9DB418385FCEC25", type: "item", item: "mekanism:elite_tier_installer" },
+				{ id: "3BFBC3556485F40B", type: "random", table_id: "mekanism_engineering" },
+				{ id: "3DCC5FA99A9F7DDC", type: "toast", title: "5x Ore Line Complete!", description: "You have mastered 5x chemical ore processing!" },
+				{ id: "B5F7B43EB54A9E5B", type: "xp_levels", xp_levels: 6 }
 			]
 		},
 		{
@@ -1102,13 +1128,17 @@
 			shape: "rsquare",
 			dependencies: ["mek_053_chemical_crystallizer_5x_complete"],
 			tasks: [ { type: "item", item: "mekanism:combiner", count: 1 } ],
-			rewards: [ { type: "xp_levels", xp_levels: 4 } ]
+			rewards: [
+				{ id: "AFC65D74DF364F66", type: "item", item: "mekanism:alloy_atomic", count: 4 },
+				{ id: "FD8AD05FD2A32E47", type: "random", table_id: "tier_5_cataclysm" },
+				{ id: "8A0207914C6E4ECD", type: "xp_levels", xp_levels: 4 }
+			]
 		},
 		{
 			id: "mek_056_precision_sawmill_boxes",
 			title: "&656. Precision Sawmill & Cardboard Boxes",
 			description: [
-				"&7Craft a &6Precision Sawmill&7 (&fmekanism:precision_sawmill&7)! It cuts 1 Log into 6 Planks + &eSawdust&7.",
+				"&7Craft a &6Precision Sawmill&7! It cuts 1 Log into 6 Planks + &eSawdust&7.",
 				"",
 				"&7Combine 4x Sawdust to craft a &6Cardboard Box&7! Right-click any chest, spawner, or Budding Certus/Entro block with a Cardboard Box to pack it up and move it without losing its contents or budding tier!"
 			],
@@ -1119,8 +1149,9 @@
 				{ type: "item", item: "mekanism:cardboard_box", count: 4 }
 			],
 			rewards: [
-				{ type: "item", item: "mekanism:cardboard_box", count: 4 },
-				{ type: "xp", xp: 125 }
+				{ id: "53293D5B150BD994", type: "item", item: "mekanism:upgrade_speed", count: 4 },
+				{ id: "8675E3BFF2EEE373", type: "random", table_id: "mekanism_engineering" },
+				{ id: "CD6289199B0D6FDA", type: "xp", xp: 125 }
 			]
 		},
 		{
@@ -1129,9 +1160,9 @@
 			description: [
 				"&7In &6Tech, Scales & Rockets&7, the &eMekanism Combiner&7 is the alchemical forge of the endgame!",
 				"",
-				"&6&lCustom KubeJS Combiner Recipes:",
-				"&8• &dUnobtainium Fusion (Phase 6): &d3x Raw Unobtainium &7+ &d1x Cataclysmic Flux &7= &d3x Unobtainium Ingots&7!",
-				"&8• &6Dual ATM Alloys (Phase 7): &7Fuse &6Allthemodium-Vibranium Ingot&7, &aVibranium-Unobtainium Ingot&7, and &dUnobtainium-Allthemodium Ingot&7 inside the Combiner to prepare for the &dTri-Realm Alloy Singularity&7!"
+				"&6&lPack Combiner Recipes:",
+				"&8• &dUnobtainium Fusion (Phase 6): &d3x Raw Unobtainium &7+ &d1x Cataclysmic Flux &7-> &d3x Unobtainium Ingots&7!",
+				"&8• &6Dual ATM Alloys (Phase 7): &7Fuse &6Vibranium-Allthemodium&7, &aUnobtainium-Vibranium&7, and &dUnobtainium-Allthemodium&7 Ingots inside the Combiner to prepare for the &dTri-Realm Alloy Singularity&7!"
 			],
 			x: 21.0, y: 17.0,
 			size: 1.35,
@@ -1147,10 +1178,10 @@
 			id: "mek_058_prc_ethylene_substrate",
 			title: "&358. Pressurized Reaction Chamber (PRC): Ethylene & Substrate",
 			description: [
-				"&7Craft a &ePressurized Reaction Chamber (PRC)&7 (&fmekanism:pressurized_reaction_chamber&7)!",
+				"&7Craft a &ePressurized Reaction Chamber (PRC)&7!",
 				"",
 				"&7Pipe in &9Water&7 (Fluid), &bHydrogen&7 (Gas), and &2Bio-Fuel&7 (Item) to produce:",
-				"&8• &bGaseous Ethylene: &7Burned in Gas-Burning Generators (Phase 2) for massive midgame power.",
+				"&8• &bEthylene Chemical: &7Burned in Gas-Burning Generators (Phase 2) for massive midgame power.",
 				"&8• &fSubstrate: &7The solid base required to make HDPE Pellets!"
 			],
 			x: 18.0, y: 17.0,
@@ -1160,8 +1191,9 @@
 				{ type: "item", item: "mekanism:substrate", count: 16 }
 			],
 			rewards: [
-				{ type: "item", item: "mekanism:substrate", count: 16 },
-				{ type: "xp_levels", xp_levels: 3 }
+				{ id: "232B1C0152AF063E", type: "item", item: "mekanism:bio_fuel", count: 32 },
+				{ id: "1A8CCA4C6C64BFEB", type: "item", item: "mekanism:upgrade_energy", count: 4 },
+				{ id: "A4FC9CB84C8B6411", type: "xp_levels", xp_levels: 3 }
 			]
 		},
 		{
@@ -1169,9 +1201,9 @@
 			title: "&f59. Liquid Ethylene (Rocket Fuel!) & HDPE Sheets",
 			description: [
 				"&6&lHow to Make Liquid Ethylene & HDPE Sheets:",
-				"&81. &7Send gaseous &bEthylene&7 into a &bRotary Condensentrator&7 (in Condensentrating mode) to turn it into &9Liquid Ethylene&7.",
+				"&81. &7Send &bEthylene&7 into a &bRotary Condensentrator&7 (in Condensentrating mode) to turn it into &9Liquid Ethylene&7.",
 				"&82. &6Phase 4 Rocket Fuel Role: &7Pipe &9Liquid Ethylene&7 directly into your &bIF Dissolution Chamber&7 with Dragon's Breath and Dragon Blood to synthesize 100% bucket-free &6Ad Astra Rocket Fuel&7!",
-				"&83. &fHDPE Sheets: &7Pipe &9Liquid Ethylene&7 + &9Oxygen Gas&7 + &fSubstrate&7 into a second &ePRC&7 to produce &fHDPE Pellets&7, then enrich them into &fHDPE Sheets&7!"
+				"&83. &fHDPE Sheets: &7Pipe &9Liquid Ethylene&7 + &9Oxygen&7 + &fSubstrate&7 into a second &ePRC&7 to produce &fHDPE Pellets&7, then enrich them into &fHDPE Sheets&7!"
 			],
 			x: 15.0, y: 17.0,
 			dependencies: ["mek_058_prc_ethylene_substrate"],
@@ -1181,8 +1213,9 @@
 				{ type: "item", item: "mekanism:hdpe_sheet", count: 16 }
 			],
 			rewards: [
-				{ type: "item", item: "mekanism:hdpe_sheet", count: 16 },
-				{ type: "xp_levels", xp_levels: 4 }
+				{ id: "CEE5A869C4DD0538", type: "item", item: "mekanism:enriched_obsidian", count: 8 },
+				{ id: "D7519498D2CB1DE7", type: "random", table_id: "mekanism_engineering" },
+				{ id: "88CDEA90D89F326C", type: "xp_levels", xp_levels: 4 }
 			]
 		},
 		{
@@ -1198,14 +1231,16 @@
 				{ type: "item", item: "mekanism:fluidic_plenisher", count: 1 },
 				{ type: "item", item: "mekanism:personal_chest", count: 1 }
 			],
-			rewards: [ { type: "xp", xp: 150 } ]
+			rewards: [
+				{ id: "FC6D4229885BA0F4", type: "item", item: "mekanism:advanced_mechanical_pipe", count: 16 },
+				{ id: "204AE2FB8A6D3CEB", type: "random", table_id: "mekanism_engineering" },
+				{ id: "CEE84576F76B8425", type: "xp", xp: 150 }
+			]
 		},
 		{
 			id: "mek_061_robit_chargepad",
 			title: "&e61. The Robit & Chargepad",
-			description: [
-				"&7Place a &8Chargepad&7 on your floor and craft a &eRobit&7! Not only is the Robit a cute robotic companion that follows you, picks up drops, and acts as a mobile anvil/furnace/chest, it is also the brain required to craft the &eDigital Miner&7!"
-			],
+			description: ["&7Place a &8Chargepad&7 on your floor and craft a &eRobit&7! Not only is the Robit a cute robotic companion that follows you, picks up drops, and acts as a mobile anvil/furnace/chest, it is also the brain required to craft the &eDigital Miner&7!"],
 			x: 12.0, y: 17.0,
 			dependencies: ["mek_060_fluidic_plenisher_pump"],
 			tasks: [
@@ -1221,14 +1256,15 @@
 			id: "mek_062_digital_miner_mastery",
 			title: "&e&l62. Mastering the Digital Miner (Phase 1B Unlock!)",
 			description: [
-				"&6&lCustom KubeJS Recipe (Phase 1B):",
-				"&7Requires &7Knightmetal Ingots&7, &cCarminite&7, &6Fiery Tears&7, &bTeleportation Cores&7 (Meef Stroganoff), a &eRobit&7, and an &bIndustrial Foregoing Simple Machine Frame&7!",
+				"&6&lPack Recipe (Phase 1B):",
+				"&8• &7Knightmetal Ingots &7+ &cCarminite &7+ &6Fiery Tears",
+				"&8• &bTeleportation Core &7+ &eRobit &7+ &bIF Simple Machine Frame",
 				"",
 				"&a&lHow to Configure Digital Miner Filters Like a Pro:",
 				"&81. &7Click &eConfig&7 -> &aNew Filter&7 -> &bTag&7.",
-				"&82. &7Type `c:ores/*` to mine all standard ores, or `c:ores/diamond`, `c:ores/osmium`, etc.",
+				"&82. &7Type `c:ores/*` to mine standard ores, or `c:ores/diamond`, `c:ores/osmium`, etc.",
 				"&83. &7Set &eRadius&7 up to `32`, &eMin Y&7 to `-64`, and &eMax Y&7 to `320`.",
-				"&84. &7Toggle &bSilk Touch Mode&7 if you need Silk-Touched Iron Ore for Astral Sorcery Starmetal Focal Points!"
+				"&84. &7Toggle &bSilk Touch Mode&7 for Silk-Touched Iron Ore (needed for Astral Sorcery Starmetal transformation). (&cNote: ATM & Ad Astra ores are blacklisted from Digital Miners!&7)"
 			],
 			x: 9.0, y: 17.0,
 			size: 1.5,
@@ -1257,7 +1293,11 @@
 				{ type: "item", item: "mekanism:formulaic_assemblicator", count: 1 },
 				{ type: "item", item: "mekanism:crafting_formula", count: 1 }
 			],
-			rewards: [ { type: "xp_levels", xp_levels: 2 } ]
+			rewards: [
+				{ id: "DAB72AAE5AD761B4", type: "item", item: "mekanism:basic_control_circuit", count: 4 },
+				{ id: "4594EA2A7F457265", type: "random", table_id: "mekanism_engineering" },
+				{ id: "DBC722C0E95C729A", type: "xp_levels", xp_levels: 2 }
+			]
 		},
 		{
 			id: "mek_064_pigment_painting_line",
@@ -1275,7 +1315,11 @@
 				{ type: "item", item: "mekanism:pigment_extractor", count: 1 },
 				{ type: "item", item: "mekanism:painting_machine", count: 1 }
 			],
-			rewards: [ { type: "xp_levels", xp_levels: 3 } ]
+			rewards: [
+				{ id: "BC722B65FDB1B100", type: "item", item: "mekanism:upgrade_speed", count: 4 },
+				{ id: "9FB970201FB49E3C", type: "random", table_id: "mekanism_engineering" },
+				{ id: "FC794E70B8D012BA", type: "xp_levels", xp_levels: 3 }
+			]
 		},
 		{
 			id: "mek_065_atomic_disassembler_free_runners",
@@ -1293,7 +1337,11 @@
 				{ type: "item", item: "mekanism:atomic_disassembler", count: 1 },
 				{ type: "item", item: "mekanism:free_runners", count: 1 }
 			],
-			rewards: [ { type: "xp_levels", xp_levels: 3 } ]
+			rewards: [
+				{ id: "1E5D36C582D4B7E7", type: "item", item: "mekanism:energy_tablet", count: 2 },
+				{ id: "585CDB080676010B", type: "random", table_id: "tier_2_allthemodium" },
+				{ id: "1B944503371695B1", type: "xp_levels", xp_levels: 3 }
+			]
 		},
 		{
 			id: "mek_066_lithium_production",
@@ -1303,8 +1351,8 @@
 				"",
 				"&6&lHow to Make Lithium:",
 				"&81. &7Pipe &eBrine&7 from your first Thermal Evaporation Plant into a &asecond Thermal Evaporation Plant&7 to evaporate Brine into &6Liquid Lithium&7.",
-				"&82. &7Send &6Liquid Lithium&7 into a &bRotary Condensentrator&7 (Decondensentrating mode) to turn it into gaseous &6Lithium&7.",
-				"&83. &7Crystallize gaseous Lithium inside a &eChemical Crystallizer&7 to obtain &eLithium Dust&7!"
+				"&82. &7Send &6Liquid Lithium&7 into a &bRotary Condensentrator&7 (Decondensentrating mode) to turn it into &6Lithium&7 chemical.",
+				"&83. &7Crystallize Lithium chemical inside a &eChemical Crystallizer&7 to obtain &eLithium Dust&7!"
 			],
 			x: 0.0, y: 22.5,
 			size: 1.4,
@@ -1312,8 +1360,9 @@
 			dependencies: ["mek_042_multiblock_2_thermal_evaporation"],
 			tasks: [ { type: "item", item: "mekanism:dust_lithium", count: 16 } ],
 			rewards: [
-				{ type: "item", item: "mekanism:dust_lithium", count: 32 },
-				{ type: "xp_levels", xp_levels: 4 }
+				{ id: "34E83AED9EBCE98F", type: "item", item: "mekanism:ultimate_energy_cube" },
+				{ id: "DA4FADD06B6FD155", type: "random", table_id: "tier_2_allthemodium" },
+				{ id: "7241BF746A2D1A67", type: "xp_levels", xp_levels: 4 }
 			]
 		},
 		{
@@ -1337,16 +1386,15 @@
 				{ type: "item", item: "mekanism:induction_port", count: 2 }
 			],
 			rewards: [
-				{ type: "item", item: "mekanism:induction_casing", count: 16 },
-				{ type: "xp_levels", xp_levels: 4 }
+				{ id: "0D44957C5D6137D8", type: "item", item: "mekanism:structural_glass", count: 16 },
+				{ id: "F9CF29D07653CB1D", type: "item", item: "mekanism:energy_tablet", count: 4 },
+				{ id: "941D369A3ECDF917", type: "xp_levels", xp_levels: 4 }
 			]
 		},
 		{
 			id: "mek_068_induction_basic_advanced",
 			title: "&a68. Basic & Advanced Induction Cells & Providers",
-			description: [
-				"&7Craft &aBasic&7 and &cAdvanced Induction Cells&7 (using Lithium Dust + Energy Cubes) and &bInduction Providers&7 to populate the interior of your Induction Matrix."
-			],
+			description: ["&7Craft &aBasic&7 and &cAdvanced Induction Cells&7 (using Lithium Dust + Energy Cubes) and &bInduction Providers&7 to populate the interior of your Induction Matrix."],
 			x: 6.0, y: 22.5,
 			dependencies: ["mek_067_multiblock_3_induction_casing_ports"],
 			tasks: [
@@ -1356,16 +1404,15 @@
 				{ type: "item", item: "mekanism:advanced_induction_provider", count: 1 }
 			],
 			rewards: [
-				{ id: "D70361603FBA0FF9", type: "item", item: "mekanism:advanced_induction_cell" },
-				{ type: "xp_levels", xp_levels: 4 }
+				{ id: "FF7357764E1D9CD6", type: "item", item: "mekanism:dust_lithium", count: 32 },
+				{ id: "5FC90B3517E1CC96", type: "random", table_id: "tier_2_allthemodium" },
+				{ id: "B76A335DEF6713C0", type: "xp_levels", xp_levels: 4 }
 			]
 		},
 		{
 			id: "mek_069_induction_elite_ultimate",
 			title: "&d69. Elite & Ultimate Induction Cells & Providers",
-			description: [
-				"&7Upgrade your Cells and Providers to &bElite&7 and &dUltimate&7! A single Ultimate Induction Cell stores &a1.6 Tera-FE (1.6 Trillion FE)&7!"
-			],
+			description: ["&7Upgrade your Cells and Providers to &bElite&7 and &dUltimate&7! A single Ultimate Induction Cell stores &a1.6 Tera-FE (1.6 Trillion FE)&7!"],
 			x: 9.0, y: 22.5,
 			dependencies: ["mek_068_induction_basic_advanced"],
 			tasks: [
@@ -1375,16 +1422,15 @@
 				{ type: "item", item: "mekanism:ultimate_induction_provider", count: 1 }
 			],
 			rewards: [
-				{ id: "762CA4289C626F48", type: "item", item: "mekanism:ultimate_induction_provider" },
-				{ type: "xp_levels", xp_levels: 5 }
+				{ id: "E8A219FB73EB9A2D", type: "item", item: "mekanism:ultimate_control_circuit", count: 4 },
+				{ id: "CAC926C7360145AE", type: "random", table_id: "tier_4_cosmic" },
+				{ id: "D963993E1905D83A", type: "xp_levels", xp_levels: 5 }
 			]
 		},
 		{
 			id: "mek_070_extras_induction_absolute_supreme",
 			title: "&470. Mekanism: Extras – Absolute (Phase 5A) & Supreme Cells",
-			description: [
-				"&7In Wave 5A (after defeating Ancient Remnant & Netherite Monstrosity) and Phase 6, upgrade your Ultimate Induction Cells and Providers using &6Mekanism: Extras&7 alloys into &2Absolute&7 and &4Supreme Induction Cells & Providers&7!"
-			],
+			description: ["&7In Wave 5A (after defeating Ancient Remnant & Netherite Monstrosity) and Phase 6, upgrade your Ultimate Induction Cells and Providers using &6Mekanism: Extras&7 alloys into &2Absolute&7 and &4Supreme Induction Cells & Providers&7!"],
 			x: 12.0, y: 22.5,
 			dependencies: ["mek_069_induction_elite_ultimate", "mek_012_extras_tier6_thermonuclear_supreme"],
 			tasks: [
@@ -1392,14 +1438,16 @@
 				{ type: "item", item: "mekanism_extras:supreme_induction_cell", count: 1 },
 				{ type: "item", item: "mekanism_extras:absolute_induction_provider", count: 1 }
 			],
-			rewards: [ { type: "xp_levels", xp_levels: 6 } ]
+			rewards: [
+				{ id: "C0086BCACD628D71", type: "item", item: "mekanism_extras:alloy_thermonuclear", count: 4 },
+				{ id: "610E572712EA3B51", type: "random", table_id: "tier_5_cataclysm" },
+				{ id: "89BB9801F8E34956", type: "xp_levels", xp_levels: 6 }
+			]
 		},
 		{
 			id: "mek_071_extras_induction_cosmic_infinite",
 			title: "&6&l71. Mekanism: Extras – Cosmic & Infinite Induction Matrix!",
-			description: [
-				"&7Push energy storage to the mathematical limit of 64-bit integers with &5Cosmic&7 (Phase 6) and &6Infinite Induction Cells & Providers&7 (Phase 7)!"
-			],
+			description: ["&7Push energy storage to the mathematical limit of 64-bit integers with &5Cosmic&7 (Phase 6) and &6Infinite Induction Cells & Providers&7 (Phase 7)!"],
 			x: 15.0, y: 22.5,
 			size: 1.4,
 			shape: "hexagon",
@@ -1408,7 +1456,11 @@
 				{ type: "item", item: "mekanism_extras:cosmic_induction_cell", count: 1 },
 				{ type: "item", item: "mekanism_extras:infinite_induction_cell", count: 1 }
 			],
-			rewards: [ { type: "xp_levels", xp_levels: 10 } ]
+			rewards: [
+				{ id: "6FCB5B49B4A095DF", type: "item", item: "mekanism_extras:infinite_universal_cable", count: 16 },
+				{ id: "65620B7EC80057BC", type: "random", table_id: "tier_7_endgame" },
+				{ id: "4B5A00BDCC3C4569", type: "xp_levels", xp_levels: 10 }
+			]
 		},
 		{
 			id: "mek_072_early_generators_trio",
@@ -1427,22 +1479,22 @@
 				{ type: "item", item: "mekanismgenerators:advanced_solar_generator", count: 1 }
 			],
 			rewards: [
-				{ type: "item", item: "mekanismgenerators:wind_generator", count: 2 },
-				{ type: "xp_levels", xp_levels: 2 }
+				{ id: "4C5AB27CD38141DC", type: "item", item: "mekanism:basic_universal_cable", count: 16 },
+				{ id: "5ADE0BAE3EE643D5", type: "item", item: "mekanism:bio_fuel", count: 16 },
+				{ id: "FDE5F2C67DD905A8", type: "xp_levels", xp_levels: 2 }
 			]
 		},
 		{
 			id: "mek_073_bio_and_gas_burning_gen",
 			title: "&373. Phase 2 Power Leap: The Gas-Burning Generator (Ethylene!)",
-			description: [
-				"&7Unlocked in Phase 2 using &6Allthemodium&7 and &cFiery Blood&7 (from the Twilight Hydra): burn gaseous &bEthylene&7 (from your PRC) inside a &3Gas-Burning Generator&7 for thousands of FE/t!"
-			],
+			description: ["&7Unlocked in Phase 2 using &6Allthemodium&7 and &cFiery Blood&7 (from the Twilight Hydra): burn &bEthylene&7 (from your PRC) inside a &3Gas-Burning Generator&7 for thousands of FE/t!"],
 			x: 3.0, y: 26.0,
 			dependencies: ["mek_072_early_generators_trio", "mek_058_prc_ethylene_substrate"],
 			tasks: [ { type: "item", item: "mekanismgenerators:gas_burning_generator", count: 1 } ],
 			rewards: [
-				{ id: "C19AF307ADFDF8BF", type: "item", item: "mekanismgenerators:gas_burning_generator" },
-				{ type: "xp_levels", xp_levels: 3 }
+				{ id: "C401EBC65A6F50ED", type: "item", item: "mekanism:ultimate_universal_cable", count: 8 },
+				{ id: "59F1291360C836C8", type: "random", table_id: "tier_2_allthemodium" },
+				{ id: "1F7F78DE73632E5A", type: "xp_levels", xp_levels: 3 }
 			]
 		},
 		{
@@ -1456,8 +1508,9 @@
 			dependencies: ["mek_073_bio_and_gas_burning_gen", "mek_050_sulfuric_acid_complete"],
 			tasks: [ { type: "item", item: "mekanism:fluorite_gem", count: 32 } ],
 			rewards: [
-				{ type: "item", item: "mekanism:fluorite_gem", count: 32 },
-				{ type: "xp_levels", xp_levels: 3 }
+				{ id: "68D3963D8CE92D4D", type: "item", item: "mekanism:dust_sulfur", count: 32 },
+				{ id: "0FD5E1B579D67020", type: "random", table_id: "tier_4_cosmic" },
+				{ id: "CF36D374346F1704", type: "xp_levels", xp_levels: 3 }
 			]
 		},
 		{
@@ -1466,7 +1519,7 @@
 			description: [
 				"&6&lStep-by-Step Fissile Fuel Line (Step 2 of 4):",
 				"&81. &7Pass &2Uranium Ingots&7 through an &bEnrichment Chamber&7 to get &e2x Yellow Cake Uranium&7 per ingot.",
-				"&82. &7Feed &eYellow Cake Uranium&7 into a &eChemical Oxidizer&7 to convert it into gaseous &eUranium Oxide&7!"
+				"&82. &7Feed &eYellow Cake Uranium&7 into a &eChemical Oxidizer&7 to convert it into &eUranium Oxide&7 chemical!"
 			],
 			x: 9.0, y: 26.0,
 			dependencies: ["mek_074_fissile_step1_hydrofluoric_acid"],
@@ -1475,8 +1528,9 @@
 				{ type: "item", item: "mekanism:yellow_cake_uranium", count: 32 }
 			],
 			rewards: [
-				{ type: "item", item: "mekanism:yellow_cake_uranium", count: 32 },
-				{ type: "xp_levels", xp_levels: 4 }
+				{ id: "A7B3EE672ECEA109", type: "item", item: "mekanism:fluorite_gem", count: 32 },
+				{ id: "AB98C21C60912F22", type: "random", table_id: "tier_4_cosmic" },
+				{ id: "DDC217A2D339769E", type: "xp_levels", xp_levels: 4 }
 			]
 		},
 		{
@@ -1484,19 +1538,23 @@
 			title: "&a76. Fissile Fuel Step 3: Uranium Hexafluoride",
 			description: [
 				"&6&lStep-by-Step Fissile Fuel Line (Step 3 of 4):",
-				"&7Pipe &bHydrofluoric Acid&7 + &eUranium Oxide&7 into a &dChemical Infuser&7 to synthesize &aUranium Hexafluoride&7 gas!"
+				"&7Pipe &bHydrofluoric Acid&7 + &eUranium Oxide&7 into a &dChemical Infuser&7 to synthesize &aUranium Hexafluoride&7 chemical!"
 			],
 			x: 12.0, y: 26.0,
 			dependencies: ["mek_075_fissile_step2_yellow_cake_uranium_oxide"],
 			tasks: [ { type: "item", item: "mekanism:chemical_infuser", count: 1 } ],
-			rewards: [ { type: "xp_levels", xp_levels: 4 } ]
+			rewards: [
+				{ id: "04B908A15A02201D", type: "item", item: "mekanism:upgrade_chemical", count: 8 },
+				{ id: "365F86B44688ADE6", type: "random", table_id: "tier_4_cosmic" },
+				{ id: "62C28EE2BE7C5D97", type: "xp_levels", xp_levels: 4 }
+			]
 		},
 		{
 			id: "mek_077_fissile_step4_isotopic_centrifuge",
 			title: "&277. Fissile Fuel Step 4: Isotopic Centrifuge (Fissile Fuel!)",
 			description: [
 				"&6&lStep-by-Step Fissile Fuel Line (Step 4 of 4):",
-				"&7Pipe &aUranium Hexafluoride&7 into an &bIsotopic Centrifuge&7 (&fmekanism:isotopic_centrifuge&7) to spin it into enriched &2Fissile Fuel&7!",
+				"&7Pipe &aUranium Hexafluoride&7 into an &bIsotopic Centrifuge&7 to spin it into enriched &2Fissile Fuel&7!",
 				"",
 				"&7Your nuclear fuel supply is ready!"
 			],
@@ -1514,7 +1572,7 @@
 			id: "mek_078_hazmat_suit_dosimeter",
 			title: "&678. Radiation Safety: Hazmat Suit & Geiger Counter",
 			description: [
-				"&7Working with Nuclear Waste, Polonium, and Plutonium can irradiate chunks if you break a pipe or barrel containing radioactive gas!",
+				"&7Working with Nuclear Waste, Polonium, and Plutonium can irradiate chunks if you break a pipe or barrel containing radioactive chemicals!",
 				"",
 				"&7Craft a &6Hazmat Suit&7 (protects you from radiation exposure) and a &eGeiger Counter&7 + &eDosimeter&7!"
 			],
@@ -1543,10 +1601,10 @@
 				"&8• &7Outer frame: &2Fission Reactor Casings&7; faces: &bReactor Glass&7.",
 				"&8• &7Interior: Columns of &2Fission Fuel Assemblies&7 topped with a &2Control Rod Assembly&7 directly beneath the roof!",
 				"&8• &7Place &24x Fission Reactor Ports&7 (configured with your Configurator):",
-				"   &a1. Input Only (Green): &7For &2Fissile Fuel&7.",
-				"   &a2. Input Only (Green): &7For &9Water&7 (or Sodium coolant—use an ExtendedAE Infinity Water Cell!).",
-				"   &63. Output Coolant (Orange): &7Outputs &fSteam&7 to your Industrial Turbine.",
-				"   &d4. Output Waste (Purple): &7Outputs &2Nuclear Waste&7 to your Orbital Solar Neutron Activators!"
+				" &a1. Input Only (Green): &7For &2Fissile Fuel&7.",
+				" &a2. Input Only (Green): &7For &9Water&7 (or Sodium coolant—use an ExtendedAE Infinity Water Cell!).",
+				" &63. Output Coolant (Orange): &7Outputs &fSteam&7 to your Industrial Turbine.",
+				" &d4. Output Waste (Purple): &7Outputs &2Nuclear Waste&7 to your Orbital Solar Neutron Activators!"
 			],
 			x: 18.0, y: 26.0,
 			size: 1.6,
@@ -1577,7 +1635,11 @@
 			x: 18.0, y: 29.0,
 			dependencies: ["mek_079_multiblock_4_fission_reactor"],
 			tasks: [ { type: "item", item: "mekanismgenerators:fission_reactor_logic_adapter", count: 2 } ],
-			rewards: [ { type: "xp_levels", xp_levels: 4 } ]
+			rewards: [
+				{ id: "7BCC7D8CBDCF56C1", type: "item", item: "minecraft:redstone", count: 32 },
+				{ id: "EF5BB77A3FC971D0", type: "random", table_id: "tier_4_cosmic" },
+				{ id: "997922B8EFA5B2A0", type: "xp_levels", xp_levels: 4 }
+			]
 		},
 		{
 			id: "mek_081_multiblock_5_thermoelectric_boiler",
@@ -1595,7 +1657,11 @@
 				{ type: "item", item: "mekanism:superheating_element", count: 1 },
 				{ type: "item", item: "mekanism:pressure_disperser", count: 1 }
 			],
-			rewards: [ { type: "xp_levels", xp_levels: 5 } ]
+			rewards: [
+				{ id: "65962A2CC2CC5FB1", type: "item", item: "mekanism:ultimate_mechanical_pipe", count: 16 },
+				{ id: "96BC9D8044C7F00E", type: "random", table_id: "tier_4_cosmic" },
+				{ id: "A4D362F0B70ABC15", type: "xp_levels", xp_levels: 5 }
+			]
 		},
 		{
 			id: "mek_082_multiblock_6_industrial_turbine",
@@ -1627,9 +1693,9 @@
 				{ type: "item", item: "mekanismgenerators:saturating_condenser", count: 4 }
 			],
 			rewards: [
-				{ type: "item", item: "mekanismgenerators:saturating_condenser", count: 8 },
-				{ type: "item", item: "mekanismgenerators:turbine_vent", count: 16 },
-				{ type: "xp_levels", xp_levels: 6 }
+				{ id: "7FBE8113081C1ADD", type: "item", item: "mekanism:ultimate_universal_cable", count: 16 },
+				{ id: "399B50F7FC4DFDCC", type: "random", table_id: "tier_4_cosmic" },
+				{ id: "1AB096602C167D6A", type: "xp_levels", xp_levels: 6 }
 			]
 		},
 		{
@@ -1637,10 +1703,10 @@
 			title: "&b83. Nuclear Waste -> Polonium & Plutonium Pellets!",
 			description: [
 				"&7Pipe the &2Nuclear Waste&7 from your Fission Reactor (via Quantum Entangloporter or AE2 Quantum Ring) into:",
-				"&8• &eSolar Neutron Activators &7(crafted with &fAstral Glass Lenses&7 + &6Desh Plates&7; place them on your &bOrbital Space Station&7 for 24/7 sunlight!) -> outputs &bPolonium Gas&7.",
-				"&8• &bIsotopic Centrifuges &7-> outputs &3Plutonium Gas&7.",
+				"&8• &eSolar Neutron Activators &7(crafted with &fAstral Glass Lenses&7 + &6Desh Plates&7; place them on your &bOrbital Space Station&7 for 24/7 sunlight!) -> outputs &bPolonium&7.",
+				"&8• &bIsotopic Centrifuges &7-> outputs &3Plutonium&7.",
 				"",
-				"&7React Polonium or Plutonium Gas with &fFluorite Dust&7 + &9Water&7 inside a &ePRC&7 to produce &bPolonium Pellets&7 and &3Plutonium Pellets&7 (and safely store the leftover Spent Nuclear Waste in Radioactive Waste Barrels to decay)!"
+				"&7React Polonium or Plutonium with &fFluorite Dust&7 + &9Water&7 inside a &ePRC&7 to produce &bPolonium Pellets&7 and &3Plutonium Pellets&7 (and safely store the leftover Spent Nuclear Waste in Radioactive Waste Barrels to decay)!"
 			],
 			x: 24.0, y: 26.0,
 			size: 1.5,
@@ -1652,29 +1718,32 @@
 				{ type: "item", item: "mekanism:pellet_plutonium", count: 8 }
 			],
 			rewards: [
-				{ type: "item", item: "mekanism:pellet_polonium", count: 16 },
-				{ type: "xp_levels", xp_levels: 6 }
+				{ id: "71005A20F6C167C1", type: "item", item: "mekanism:radioactive_waste_barrel", count: 16 },
+				{ id: "566789859DF2A0C2", type: "random", table_id: "tier_5_cataclysm" },
+				{ id: "442295F8F3BA91AF", type: "xp_levels", xp_levels: 6 }
 			]
 		},
 		{
 			id: "mek_084_reprocessed_fissile_fragments",
 			title: "&384. Recycling Plutonium: Reprocessed Fissile Fragments",
-			description: [
-				"&7Don't need extra Plutonium Pellets? Combine &3Plutonium Pellets&7 with Hydrogen Chloride in a Chemical Injection Chamber to make &3Reprocessed Fissile Fragments&7, and oxidize them back into &2Fissile Fuel&7 (recycling 80% of your nuclear waste)!"
-			],
+			description: ["&7Don't need extra Plutonium Pellets? Combine &3Plutonium Pellets&7 with Hydrogen Chloride in a Chemical Injection Chamber to make &3Reprocessed Fissile Fragments&7, and oxidize them back into &2Fissile Fuel&7 (recycling 80% of your nuclear waste)!"],
 			x: 24.0, y: 29.0,
 			dependencies: ["mek_083_polonium_plutonium_processing"],
 			optional: true,
 			tasks: [ { type: "item", item: "mekanism:reprocessed_fissile_fragment", count: 4 } ],
-			rewards: [ { type: "xp_levels", xp_levels: 4 } ]
+			rewards: [
+				{ id: "571AD6C1CC73E363", type: "item", item: "mekanism:ingot_uranium", count: 16 },
+				{ id: "8E8E4061DCF51E24", type: "random", table_id: "tier_4_cosmic" },
+				{ id: "E96DEEE8CD2368E9", type: "xp_levels", xp_levels: 4 }
+			]
 		},
 		{
 			id: "mek_085_fusion_step1_deuterium",
 			title: "&c85. Fusion Fuel Step 1: Heavy Water & Deuterium",
 			description: [
 				"&6&lPreparing Fusion Reactor Fuel (Step 1 of 4):",
-				"&81. &7Install a &9Filter Upgrade&7 (&fmekanism:upgrade_filter&7) + 8x Speed Upgrades inside an &bElectric Pump&7 placed over water—it extracts purple &cHeavy Water&7 instead of normal water!",
-				"&82. &7Pipe Heavy Water into an &bElectrolytic Separator&7 to split it into Oxygen and &cDeuterium Gas&7!"
+				"&81. &7Install a &9Filter Upgrade&7 + 8x Speed Upgrades inside an &bElectric Pump&7 placed over water—it extracts purple &cHeavy Water&7 instead of normal water!",
+				"&82. &7Pipe Heavy Water into an &bElectrolytic Separator&7 to split it into Oxygen and &cDeuterium&7!"
 			],
 			x: 27.0, y: 26.0,
 			dependencies: ["mek_083_polonium_plutonium_processing"],
@@ -1683,8 +1752,9 @@
 				{ type: "item", item: "mekanism:upgrade_filter", count: 1 }
 			],
 			rewards: [
-				{ type: "item", item: "mekanism:upgrade_filter", count: 3 },
-				{ type: "xp_levels", xp_levels: 4 }
+				{ id: "E7368144ABF74E60", type: "item", item: "mekanism:upgrade_speed", count: 8 },
+				{ id: "AB82074F70330047", type: "item", item: "mekanism:ultimate_chemical_tank" },
+				{ id: "E82601DEA7374681", type: "xp_levels", xp_levels: 4 }
 			]
 		},
 		{
@@ -1692,12 +1762,16 @@
 			title: "&a86. Fusion Fuel Step 2: Solar Neutron Activator -> Tritium",
 			description: [
 				"&6&lPreparing Fusion Reactor Fuel (Step 2 of 4):",
-				"&7Pipe gaseous &6Lithium&7 (from your double Thermal Evaporation Tower + Rotary Condensentrator) into a &eSolar Neutron Activator&7 (on your Orbital Space Station for 24/7 operation!) to convert it into &aTritium Gas&7!"
+				"&7Pipe &6Lithium&7 chemical (from your double Thermal Evaporation Tower + Rotary Condensentrator) into a &eSolar Neutron Activator&7 (on your Orbital Space Station for 24/7 operation!) to convert it into &aTritium&7!"
 			],
 			x: 27.0, y: 29.0,
 			dependencies: ["mek_085_fusion_step1_deuterium", "mek_066_lithium_production"],
 			tasks: [ { type: "item", item: "mekanism:solar_neutron_activator", count: 1 } ],
-			rewards: [ { type: "xp_levels", xp_levels: 4 } ]
+			rewards: [
+				{ id: "75D108B51F3D034F", type: "item", item: "mekanism:dust_lithium", count: 32 },
+				{ id: "1A6EE06BD735189A", type: "random", table_id: "tier_5_cataclysm" },
+				{ id: "1B2F58C19705218B", type: "xp_levels", xp_levels: 4 }
+			]
 		},
 		{
 			id: "mek_087_fusion_step3_dt_fuel_hohlraum",
@@ -1705,14 +1779,15 @@
 			description: [
 				"&6&lPreparing Fusion Reactor Fuel (Step 3 of 4):",
 				"&81. &7Combine &cDeuterium&7 + &aTritium&7 inside a &dChemical Infuser&7 to create &dD-T Fuel&7.",
-				"&82. &7Craft a &6Hohlraum&7 (&fmekanismgenerators:hohlraum&7) and place it inside the Chemical Infuser's gas-item slot (or a Rotary Condensentrator) to fill it into a &dD-T Fuel-Filled Hohlraum&7!"
+				"&82. &7Craft a &6Hohlraum&7 and place it inside the Chemical Infuser's chemical-item slot (or a Rotary Condensentrator) to fill it into a &dD-T Fuel-Filled Hohlraum&7!"
 			],
 			x: 27.0, y: 32.0,
 			dependencies: ["mek_086_fusion_step2_tritium"],
 			tasks: [ { type: "item", item: "mekanismgenerators:hohlraum", count: 1 } ],
 			rewards: [
-				{ id: "83E6F11E312D0FDB", type: "item", item: "mekanismgenerators:hohlraum" },
-				{ type: "xp_levels", xp_levels: 4 }
+				{ id: "AE5026546E83A27B", type: "item", item: "mekanism:ultimate_pressurized_tube", count: 16 },
+				{ id: "73DED6DF1AF27A0C", type: "random", table_id: "tier_5_cataclysm" },
+				{ id: "2CD2EBEEF9820ED6", type: "xp_levels", xp_levels: 4 }
 			]
 		},
 		{
@@ -1721,8 +1796,8 @@
 			description: [
 				"&6&lPreparing Fusion Reactor Ignition (Step 4 of 4):",
 				"&7A Fusion Reactor cannot start without a massive &c400 Million FE laser pulse&7!",
-				"&81. &7Place a &cLaser Amplifier&7 (&fmekanism:laser_amplifier&7) with its red dot pointing directly at your Fusion Reactor's &bLaser Focus Matrix&7.",
-				"&82. &7Aim several powered &cLasers&7 (&fmekanism:laser&7) into the other faces of the Laser Amplifier.",
+				"&81. &7Place a &cLaser Amplifier&7 with its red dot pointing directly at your Fusion Reactor's &bLaser Focus Matrix&7.",
+				"&82. &7Aim several powered &cLasers&7 into the other faces of the Laser Amplifier.",
 				"&83. &7In the Laser Amplifier GUI, set &eRedstone Mode: Normal&7 (so it holds the charge until you press a Button) and type `400000000` (400M FE) into &eMin Threshold&7!"
 			],
 			x: 24.0, y: 32.0,
@@ -1732,15 +1807,16 @@
 				{ type: "item", item: "mekanism:laser_amplifier", count: 1 }
 			],
 			rewards: [
-				{ type: "item", item: "mekanism:laser", count: 4 },
-				{ type: "xp_levels", xp_levels: 5 }
+				{ id: "C3BF6343F917966D", type: "item", item: "mekanism:ultimate_universal_cable", count: 16 },
+				{ id: "F3B68A5BA2DEE96E", type: "random", table_id: "tier_5_cataclysm" },
+				{ id: "B0AF1A4EC0EE222D", type: "xp_levels", xp_levels: 5 }
 			]
 		},
 		{
 			id: "mek_089_multiblock_7_fusion_reactor",
-			title: "&6&l89. Multiblock #7: The Mekanism Fusion Reactor (Phase 6)!",
+			title: "&6&l89. Multiblock #7: The Fusion Reactor (Phase 6)!",
 			description: [
-				"&6&lMultiblock #7 – The Fusion Reactor (5x5x5 Rounded Sphere):",
+				"&6&lMultiblock #7 of 8 – The Fusion Reactor (5x5x5 Rounded Sphere):",
 				"&7Unlocked in Phase 6 using &dUnobtainium&7, &6Ignitium&7 (from Ignis), and &4Calorite&7! Assemble the 5x5x5 Fusion Reactor using:",
 				"&8• &61x Fusion Reactor Controller &7(exact center of the top 5x5 face).",
 				"&8• &b1x Laser Focus Matrix &7(center of one side face, facing your Laser Amplifier).",
@@ -1760,28 +1836,30 @@
 				{ type: "item", item: "mekanismgenerators:laser_focus_matrix", count: 1 }
 			],
 			rewards: [
-				{ type: "toast", title: "Fusion Reactor Ignited!", description: "You have harnessed the power of a star!" },
-				{ type: "xp_levels", xp_levels: 8 }
+				{ id: "F2ADE46C3220847C", type: "item", item: "mekanism_extras:supreme_universal_cable", count: 16 },
+				{ id: "A85F531BF5D081EE", type: "random", table_id: "tier_5_cataclysm" },
+				{ id: "0A53A4ADDFCF8C6C", type: "toast", title: "Fusion Reactor Ignited!", description: "You have harnessed the power of a star!" },
+				{ id: "1AA59029CEDAC33E", type: "xp_levels", xp_levels: 8 }
 			]
 		},
 		{
 			id: "mek_090_extras_naquadah_reactor",
 			title: "&590. Mekanism: Extras – The Naquadah Reactor!",
-			description: [
-				"&7Want even more endgame power than standard Fusion? &6Mekanism: Extras&7 adds &5Naquadah Ore&7 processing and the colossal &5Naquadah Reactor&7—capable of generating gigawatts of FE to feed multiple SPS Reactors!"
-			],
+			description: ["&7Want even more endgame power than standard Fusion? &6Mekanism: Extras&7 adds &5Naquadah Ore&7 processing and the colossal &5Naquadah Reactor&7—capable of generating gigawatts of FE to feed multiple SPS Reactors!"],
 			x: 18.0, y: 32.0,
 			dependencies: ["mek_089_multiblock_7_fusion_reactor"],
 			optional: true,
 			tasks: [ { type: "item", item: "mekanism_extras:naquadah_reactor_controller", count: 1 } ],
-			rewards: [ { type: "xp_levels", xp_levels: 8 } ]
+			rewards: [
+				{ id: "B7EB453AAE5DEA63", type: "item", item: "mekanism_extras:cosmic_universal_cable", count: 16 },
+				{ id: "6AE5A6CD7965D75C", type: "random", table_id: "tier_7_endgame" },
+				{ id: "910051EB911BAAA6", type: "xp_levels", xp_levels: 8 }
+			]
 		},
 		{
 			id: "mek_091_qio_drive_array",
 			title: "&d91. Quantum Item Orchestration: QIO Drive Array",
-			description: [
-				"&7Unlocked Polonium and Antimatter? Explore Mekanism's wireless storage system: the &dQIO Drive Array&7, &dQIO Dashboard&7, and &dPortable QIO Dashboard&7!"
-			],
+			description: ["&7Unlocked Polonium and Antimatter? Explore Mekanism's wireless storage system: the &dQIO Drive Array&7, &dQIO Dashboard&7, and &dPortable QIO Dashboard&7!"],
 			x: 15.0, y: 32.0,
 			dependencies: ["mek_083_polonium_plutonium_processing"],
 			optional: true,
@@ -1790,34 +1868,39 @@
 				{ type: "item", item: "mekanism:qio_dashboard", count: 1 },
 				{ type: "item", item: "mekanism:qio_drive_base", count: 1 }
 			],
-			rewards: [ { type: "xp_levels", xp_levels: 5 } ]
+			rewards: [
+				{ id: "7EBF66D5BD3A999A", type: "item", item: "mekanism:pellet_polonium", count: 8 },
+				{ id: "71408E704BE293D9", type: "random", table_id: "tier_5_cataclysm" },
+				{ id: "28C97C982BBBDA9F", type: "xp_levels", xp_levels: 5 }
+			]
 		},
 		{
 			id: "mek_092_extras_qio_drives",
 			title: "&692. Mekanism: Extras – Collapse to Infinite QIO Drives",
-			description: [
-				"&7In &6Mekanism: Extras&7, QIO Drives scale past Supermassive into &2Collapse&7, &4Gamma&7, &5Black Hole&7, and &6Singularity QIO Drives&7!"
-			],
+			description: ["&7In &6Mekanism: Extras&7, QIO Drives scale past Supermassive into &2Collapse&7, &4Gamma&7, &5Black Hole&7, and &6Singularity QIO Drives&7!"],
 			x: 12.0, y: 32.0,
 			dependencies: ["mek_091_qio_drive_array"],
 			optional: true,
 			tasks: [ { type: "checkmark" } ],
-			rewards: [ { type: "xp_levels", xp_levels: 5 } ]
+			rewards: [
+				{ id: "012DC1E026E64DE4", type: "item", item: "mekanism_extras:alloy_shining", count: 4 },
+				{ id: "A966FFE45C666FF7", type: "random", table_id: "tier_7_endgame" },
+				{ id: "7F12166FEC76D409", type: "xp_levels", xp_levels: 5 }
+			]
 		},
 		{
 			id: "mek_093_sps_casings_custom_recipe",
 			title: "&393. SPS Step 1: Cryogenic SPS Casings (60x Required!)",
 			description: [
-				"&6&lBuilding the SPS Antimatter Reactor (Step 1 of 4):",
-				"&7In &eTech, Scales & Rockets&7, &3SPS Casings&7 (&fmekanism:sps_casing&7) require Glacio's cryogenic metals and Leviathan pressure cores to contain antimatter!",
+				"&6&lMultiblock #8 of 8 – Building the SPS Antimatter Reactor (Step 1 of 4):",
+				"&7In &eTech, Scales & Rockets&7, &3SPS Casings&7 require cryogenic space metals and Glacio's Ice Dragonsteel to contain antimatter!",
 				"",
-				"&6&lCustom KubeJS Recipe – SPS Casing:",
-				"&8• &4Calorite Plate &7(&fad_astra:calorite_plate&7)",
-				"&8• &bIce Shard &7(&fad_astra:ice_shard&7)",
-				"&8• &bIce Dragonsteel Ingot &7(&ficeandfire:dragonsteel_ice_ingot&7)",
-				"&8• &bPolonium Pellet &7(&fmekanism:pellet_polonium&7)",
+				"&6&lPack Recipe – SPS Casing:",
+				"&8• &4Calorite Plates &7(Venus) + &bIce Shards",
+				"&8• &bIce Dragonsteel Ingots &7(Glacio Ice Dragonforge)",
+				"&8• &bPolonium Pellet",
 				"",
-				"&7Fabricate 60x SPS Casings (plus 3x SPS Ports) to build the 7x7x7 rounded cube!"
+				"&7Fabricate 60x SPS Casings (plus 3x SPS Ports) to construct the 7x7x7 rounded cube!"
 			],
 			x: 9.0, y: 32.0,
 			size: 1.45,
@@ -1828,8 +1911,9 @@
 				{ type: "item", item: "mekanism:sps_port", count: 3 }
 			],
 			rewards: [
-				{ id: "B92B8B1685AF64E4", type: "item", item: "mekanism:sps_port" },
-				{ type: "xp_levels", xp_levels: 6 }
+				{ id: "A5656C2FCF1C3743", type: "item", item: "mekanismgenerators:reactor_glass", count: 16 },
+				{ id: "6ABBAFAD17772081", type: "random", table_id: "tier_5_cataclysm" },
+				{ id: "9F7BFD82AD0DD419", type: "xp_levels", xp_levels: 6 }
 			]
 		},
 		{
@@ -1837,39 +1921,46 @@
 			title: "&b94. SPS Step 2: Supercharged Coils",
 			description: [
 				"&6&lBuilding the SPS Antimatter Reactor (Step 2 of 4):",
-				"&7Craft &bSupercharged Coils&7 (&fmekanism:supercharged_coil&7) and place them inside the SPS interior, attached directly to the inner face of an &3SPS Port&7 that receives massive FE power from your Fusion Reactor!"
+				"&7Craft &bSupercharged Coils&7 and place them inside the SPS interior, attached directly to the inner face of an &3SPS Port&7 that receives massive FE power from your Fusion Reactor!"
 			],
 			x: 6.0, y: 32.0,
 			dependencies: ["mek_093_sps_casings_custom_recipe"],
 			tasks: [ { type: "item", item: "mekanism:supercharged_coil", count: 2 } ],
 			rewards: [
-				{ type: "item", item: "mekanism:supercharged_coil", count: 2 },
-				{ type: "xp_levels", xp_levels: 6 }
+				{ id: "4A53BCA1DB7C3B64", type: "item", item: "mekanism_extras:supreme_universal_cable", count: 16 },
+				{ id: "6DF813E9C8018978", type: "random", table_id: "tier_7_endgame" },
+				{ id: "DB0B395143D3968A", type: "xp_levels", xp_levels: 6 }
 			]
 		},
 		{
 			id: "mek_095_sps_antimatter_gas",
-			title: "&d95. SPS Step 3: Synthesizing Gaseous Antimatter",
+			title: "&d95. SPS Step 3: Synthesizing Antimatter",
 			description: [
 				"&6&lBuilding the SPS Antimatter Reactor (Step 3 of 4):",
-				"&7Pipe &b1,000 mB of Polonium Gas&7 + &c400 Million FE&7 into your SPS Reactor to produce &d1 mB of Antimatter Gas&7!"
+				"&7Pipe &b1,000 mB of Polonium&7 + &c400 Million FE&7 into your SPS Reactor to produce &d1 mB of Antimatter&7!"
 			],
 			x: 3.0, y: 32.0,
 			dependencies: ["mek_094_sps_supercharged_coils"],
-			tasks: [ { type: "item", item: "mekanism:chemical_crystallizer", count: 1 } ],
-			rewards: [ { type: "xp_levels", xp_levels: 6 } ]
+			tasks: [
+				{ type: "checkmark" }
+			],
+			rewards: [
+				{ id: "A9E8836E0BC6EC22", type: "item", item: "mekanism:pellet_polonium", count: 8 },
+				{ id: "EF2667FD9E535200", type: "random", table_id: "tier_7_endgame" },
+				{ id: "94C24ED5A58C653A", type: "xp_levels", xp_levels: 6 }
+			]
 		},
 		{
 			id: "mek_096_sps_pellet_antimatter",
 			title: "&d&l96. SPS Step 4: Crystallizing Pellets of Antimatter!",
 			description: [
 				"&6&lBuilding the SPS Antimatter Reactor (Step 4 of 4):",
-				"&7Pipe &d1,000 mB of Antimatter Gas&7 from your SPS Output Port into a &eChemical Crystallizer&7 to solidify it into &d1x Pellet of Antimatter&7 (&fmekanism:pellet_antimatter&7)!",
+				"&7Pipe &d1,000 mB of Antimatter&7 from your SPS Output Port into a &eChemical Crystallizer&7 to solidify it into &d1x Pellet of Antimatter&7!",
 				"",
 				"&4&lWhat Antimatter Unlocks in Phase 7:",
 				"&8• &7Right-click &4The Harbinger&7 in the Ancient Factory with a Pellet of Antimatter to awaken him for &4Witherite Ingots&7!",
 				"&8• &7Synthesize the &dTri-Realm Alloy Singularity&7 for your &6ATM Alloy Weapons & Tools&7!",
-				"&8• &7Craft the &617-Slot Infinite Tier Installer&7, &6Ore Laser Base&7, &eAngel Ring&7, and &dBackpack Infinity Upgrade&7!"
+				"&8• &7Craft the &617-Slot Infinite Tier Installer&7, &6Ore Laser Base&7, and the &dApotheosis Augmenting Table & Sigils of Enhancement&7!"
 			],
 			x: 0.0, y: 32.0,
 			size: 1.65,
@@ -1877,27 +1968,28 @@
 			dependencies: ["mek_095_sps_antimatter_gas"],
 			tasks: [ { type: "item", item: "mekanism:pellet_antimatter", count: 2 } ],
 			rewards: [
-				{ id: "8E6EDD2CDF8034CB", type: "item", item: "mekanism:pellet_antimatter" },
-				{ type: "xp_levels", xp_levels: 10 }
+				{ id: "141B89B6E5DA6FA6", type: "item", item: "mekanism_extras:alloy_spectrum", count: 2 },
+				{ id: "01F6FAC84A89A188", type: "random", table_id: "tier_7_endgame" },
+				{ id: "B86802280A8A3C46", type: "xp_levels", xp_levels: 10 }
 			]
 		},
 		{
 			id: "mek_097_antiprotonic_nucleosynthesizer",
 			title: "&d97. The Antiprotonic Nucleosynthesizer (Transmuting Matter!)",
-			description: [
-				"&7Craft the &dAntiprotonic Nucleosynthesizer&7 (&fmekanism:antiprotonic_nucleosynthesizer&7)! Using tiny amounts of Antimatter Gas, it transmutes ordinary items into rare endgame resources!"
-			],
+			description: ["&7Craft the &dAntiprotonic Nucleosynthesizer&7! Using tiny amounts of Antimatter, it transmutes ordinary items into rare endgame resources!"],
 			x: 0.0, y: 34.5,
 			dependencies: ["mek_096_sps_pellet_antimatter"],
 			tasks: [ { type: "item", item: "mekanism:antiprotonic_nucleosynthesizer", count: 1 } ],
-			rewards: [ { type: "xp_levels", xp_levels: 6 } ]
+			rewards: [
+				{ id: "26108A9CA18F5027", type: "item", item: "mekanism:pellet_antimatter", count: 2 },
+				{ id: "DEDCDF4B47B0BAA1", type: "random", table_id: "tier_7_endgame" },
+				{ id: "4B2A09BD9F2463C6", type: "xp_levels", xp_levels: 6 }
+			]
 		},
 		{
 			id: "mek_098_modification_station_nutritional",
 			title: "&a98. Nutritional Liquifier & Canteen",
-			description: [
-				"&7Turn excess foods into &aNutritional Paste&7 inside a &aNutritional Liquifier&7 and fill a &aCanteen&7 for instant saturation on the go."
-			],
+			description: ["&7Turn excess foods into &aNutritional Paste&7 inside a &aNutritional Liquifier&7 and fill a &aCanteen&7 for instant saturation on the go."],
 			x: 3.0, y: 34.5,
 			dependencies: ["mek_056_precision_sawmill_boxes"],
 			optional: true,
@@ -1905,14 +1997,15 @@
 				{ type: "item", item: "mekanism:nutritional_liquifier", count: 1 },
 				{ type: "item", item: "mekanism:canteen", count: 1 }
 			],
-			rewards: [ { type: "xp_levels", xp_levels: 2 } ]
+			rewards: [
+				{ id: "D6A42FCCF37D1B3B", type: "random", table_id: "delight_feast" },
+				{ id: "7E12912F7B431BDA", type: "xp_levels", xp_levels: 2 }
+			]
 		},
 		{
 			id: "mek_099_solar_neutron_orbital_mastery",
 			title: "&e99. Orbital Polonium Array (10x Solar Neutron Activators)",
-			description: [
-				"&7Want to produce Pellets of Antimatter 10x faster? Place a full array of &e10x Solar Neutron Activators&7 on your &bOrbital Space Station&7 (where it is eternal day) so your SPS Reactor never waits for Polonium Gas!"
-			],
+			description: ["&7Want to produce Pellets of Antimatter 10x faster? Place a full array of &e10x Solar Neutron Activators&7 on your &bOrbital Space Station&7 (where it is eternal day) so your SPS Reactor never waits for Polonium!"],
 			x: 6.0, y: 34.5,
 			dependencies: ["mek_093_sps_casings_custom_recipe"],
 			tasks: [ { type: "item", item: "mekanism:solar_neutron_activator", count: 10 } ],
@@ -1924,9 +2017,7 @@
 		{
 			id: "mek_100_extras_infinite_energy_cube_tanks",
 			title: "&6100. Mekanism: Extras – Infinite Energy Cube & Chemical Tank!",
-			description: [
-				"&7Craft the ultimate portable storage blocks from &6Mekanism: Extras&7: the &6Infinite Energy Cube&7, &6Infinite Fluid Tank&7, and &6Infinite Chemical Tank&7!"
-			],
+			description: ["&7Craft the ultimate portable storage blocks from &6Mekanism: Extras&7: the &6Infinite Energy Cube&7, &6Infinite Fluid Tank&7, and &6Infinite Chemical Tank&7!"],
 			x: 9.0, y: 34.5,
 			dependencies: ["mek_024_installer_8_infinite"],
 			tasks: [
@@ -1934,14 +2025,16 @@
 				{ type: "item", item: "mekanism_extras:infinite_fluid_tank", count: 1 },
 				{ type: "item", item: "mekanism_extras:infinite_chemical_tank", count: 1 }
 			],
-			rewards: [ { type: "xp_levels", xp_levels: 8 } ]
+			rewards: [
+				{ id: "2AA8D961680341AA", type: "item", item: "mekanism_extras:alloy_spectrum", count: 4 },
+				{ id: "0640B7A097197467", type: "random", table_id: "tier_7_endgame" },
+				{ id: "7D4E44B28D2D2454", type: "xp_levels", xp_levels: 8 }
+			]
 		},
 		{
 			id: "mek_101_extras_infinite_cables_pipes",
 			title: "&6101. Mekanism: Extras – Infinite Cables, Pipes & Tubes!",
-			description: [
-				"&7Upgrade your logistics network to the final &6Infinite Tier&7: &6Infinite Universal Cables&7, &6Infinite Mechanical Pipes&7, &6Infinite Pressurized Tubes&7, and &6Infinite Logistical Transporters&7!"
-			],
+			description: ["&7Upgrade your logistics network to the final &6Infinite Tier&7: &6Infinite Universal Cables&7, &6Infinite Mechanical Pipes&7, &6Infinite Pressurized Tubes&7, and &6Infinite Logistical Transporters&7!"],
 			x: 12.0, y: 34.5,
 			dependencies: ["mek_100_extras_infinite_energy_cube_tanks"],
 			tasks: [
@@ -1950,21 +2043,27 @@
 				{ type: "item", item: "mekanism_extras:infinite_pressurized_tube", count: 8 },
 				{ type: "item", item: "mekanism_extras:infinite_logistical_transporter", count: 8 }
 			],
-			rewards: [ { type: "xp_levels", xp_levels: 8 } ]
+			rewards: [
+				{ id: "3E9BA492CF28EF55", type: "item", item: "mekanism_extras:infinite_control_circuit", count: 2 },
+				{ id: "6C1C16BAE817B333", type: "random", table_id: "tier_7_endgame" },
+				{ id: "84B5B5DB59214174", type: "xp_levels", xp_levels: 8 }
+			]
 		},
 		{
 			id: "mek_102_infinite_smelting_enriching_factories",
 			title: "&6102. 17-Slot Infinite Smelting & Enriching Factories",
-			description: [
-				"&7Apply your &6Infinite Tier Installers&7 to create a &617-Slot Infinite Smelting Factory&7 and &617-Slot Infinite Enriching Factory&7!"
-			],
+			description: ["&7Apply your &6Infinite Tier Installers&7 to create a &617-Slot Infinite Smelting Factory&7 and &617-Slot Infinite Enriching Factory&7!"],
 			x: 15.0, y: 34.5,
 			dependencies: ["mek_024_installer_8_infinite"],
 			tasks: [
 				{ type: "item", item: "mekanism_extras:infinite_smelting_factory", count: 1 },
 				{ type: "item", item: "mekanism_extras:infinite_enriching_factory", count: 1 }
 			],
-			rewards: [ { type: "xp_levels", xp_levels: 8 } ]
+			rewards: [
+				{ id: "E782B70301536275", type: "item", item: "mekanism:upgrade_speed", count: 16 },
+				{ id: "643009225B3BF98D", type: "random", table_id: "tier_7_endgame" },
+				{ id: "4AAC4FE150C46B70", type: "xp_levels", xp_levels: 8 }
+			]
 		},
 		{
 			id: "mek_103_infinite_crushing_infusing_factories",
@@ -1976,14 +2075,16 @@
 				{ type: "item", item: "mekanism_extras:infinite_crushing_factory", count: 1 },
 				{ type: "item", item: "mekanism_extras:infinite_infusing_factory", count: 1 }
 			],
-			rewards: [ { type: "xp_levels", xp_levels: 8 } ]
+			rewards: [
+				{ id: "791C638EB719FE9A", type: "item", item: "mekanism:enriched_obsidian", count: 16 },
+				{ id: "C93A1128FE91D20A", type: "random", table_id: "tier_7_endgame" },
+				{ id: "99E17FFFA5DE4757", type: "xp_levels", xp_levels: 8 }
+			]
 		},
 		{
 			id: "mek_104_infinite_purifying_injecting_combining",
 			title: "&6104. 17-Slot Infinite Purifying, Injecting & Combining Factories",
-			description: [
-				"&7Complete the full set of &617-Slot Infinite Factories&7 by upgrading your Purification, Chemical Injection, and Combining Factories!"
-			],
+			description: ["&7Complete the full set of &617-Slot Infinite Factories&7 by upgrading your Purification, Chemical Injection, and Combining Factories!"],
 			x: 21.0, y: 34.5,
 			dependencies: ["mek_103_infinite_crushing_infusing_factories"],
 			tasks: [
@@ -1991,7 +2092,11 @@
 				{ type: "item", item: "mekanism_extras:infinite_injecting_factory", count: 1 },
 				{ type: "item", item: "mekanism_extras:infinite_combining_factory", count: 1 }
 			],
-			rewards: [ { type: "xp_levels", xp_levels: 10 } ]
+			rewards: [
+				{ id: "AFBD1F2855AFF66B", type: "item", item: "mekanism:upgrade_chemical", count: 16 },
+				{ id: "597A75204D11D6DD", type: "random", table_id: "tier_7_endgame" },
+				{ id: "3A8625E800DB52DB", type: "xp_levels", xp_levels: 10 }
+			]
 		},
 		{
 			id: "mek_105_grand_master_finale",
@@ -2013,12 +2118,10 @@
 			],
 			tasks: [ { type: "checkmark" } ],
 			rewards: [
-				{
-					type: "toast",
-					title: "105 Mekanism Quests Mastered!",
-					description: "You are the Supreme Overlord of Mekanism & Extras!"
-				},
-				{ type: "xp_levels", xp_levels: 25 }
+				{ id: "76B2E95F5C4B8020", type: "item", item: "mekanism:pellet_antimatter", count: 4 },
+				{ id: "1B2D08040E89F64A", type: "random", table_id: "tier_7_endgame" },
+				{ id: "8BB36F7756AB80DC", type: "toast", title: "105 Mekanism Quests Mastered!", description: "You are the Supreme Overlord of Mekanism & Extras!" },
+				{ id: "E2F4C83259C06198", type: "xp_levels", xp_levels: 25 }
 			]
 		}
 	]

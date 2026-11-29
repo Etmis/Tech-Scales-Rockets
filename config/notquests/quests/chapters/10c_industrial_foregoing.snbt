@@ -9,18 +9,19 @@
 			id: "if_01_welcome_pity_frame",
 			title: "&a&l1. Bio-Tech Foundations: Pity Machine Frame (Phase 0)",
 			description: [
-				"&7Welcome to the complete master guide for &aIndustrial Foregoing&7—built on one principle: &eif you can farm it, you can automate it&7!",
+				"&7Welcome to the complete master guide for &aIndustrial Foregoing&7—built on one core rule: &eif you can farm it, you can automate it&7!",
 				"",
-				"&6&lCraft the Industrial Foregoing Manual:",
-				"&7Combine a &fBook&7, a block of &6Dirt&7, and a piece of &cRedstone&7 to craft the in-game &aIndustrial Foregoing Manual&7, which lists every machine in the order you should build them.",
+				"&6&lCraft the In-Game Manual:",
+				"&7Combine a &fBook&7, &6Dirt&7, and &cRedstone&7 to craft the &aIndustrial Foregoing Manual&7, which documents every machine in progression order.",
 				"",
-				"&6&lThe 4 Machine Frame Tiers in Tech, Scales & Rockets:",
-				"&81. &aPity Machine Frame (Phase 0): &7Crafted in a Crafting Table (Osmium, Iron, Logs & Redstone). Unlocks Latex & &fPlastic&7.",
-				"&82. &bSimple Machine Frame (Phase 1B): &7Crafted in the Dissolution Chamber (Naga Scales & Carminite). Unlocks crop/animal farms & &dPink Slime&7.",
-				"&83. &dAdvanced Machine Frame (Phase 3): &7Crafted in the Dissolution Chamber (Allthemodium, Dragon Blood & Pink Slime). Unlocks the &bStasis Chamber&7 & &aHydroponic Beds&7.",
-				"&84. &6Supreme Machine Frame (Phase 4): &7Crafted in the Dissolution Chamber (Vibranium, Desh Plates & Ether Gas). Unlocks the &4Tier 4 Rocket Engine&7, &dTri-Realm Alloy Singularity&7 & &6Ore Laser Base&7!",
+				"&6&lThe 4 Machine Frame Tiers:",
+				"&8• &a1. Pity Machine Frame (Phase 0): &7Crafted in a Crafting Table (Logs, Iron, Osmium & Redstone Block). Unlocks Latex & &fPlastic&7.",
+				"&8• &b2. Simple Machine Frame (Phase 1B): &7Crafted in a Crafting Table (Pity Frame, Plastic, Naga Scales, Carminite, Fiery Tears, Basic Control Circuit & Steel). Unlocks the &bDissolution Chamber&7, crop/animal farms & &dPink Slime&7.",
+				"&8• &d3. Advanced Machine Frame (Phase 3): &7Crafted in the Dissolution Chamber (Allthemodium, Dragon Blood & Pink Slime). Unlocks the &bStasis Chamber&7 & &aHydroponic Beds&7.",
+				"&8• &64. Supreme Machine Frame (Phase 4): &7Crafted in the Dissolution Chamber (Vibranium, Desh Plates, Elite Circuit & Ether Gas). Unlocks the &4Tier 4 Calorite Engine&7, &dTri-Realm Alloy Singularity&7 & &6Ore Laser Base&7!",
 				"",
-				"&cPack Rules Reminder: &7Infinity Tools/Backpack, Mob Duplicator, Enchantment Factory/Applicator/Extractor, and Meat Feeder are removed to protect the core pillars of the modpack!"
+				"&c&lPack Rules:",
+				"&7Infinity Tools/Backpack/Nuke, Mob Duplicator, Enchantment Factory/Applicator/Extractor, and Meat Feeder are removed to protect our core progression pillars."
 			],
 			x: 0.0, y: 0.0,
 			size: 1.75,
@@ -28,8 +29,9 @@
 			dependencies: ["p0_steel_casing"],
 			tasks: [ { id: "IFT0000000000001", type: "item", item: "industrialforegoing:machine_frame_pity", count: 2 } ],
 			rewards: [
-				{ id: "IFR0000000000001", type: "item", item: "industrialforegoing:machine_frame_pity", count: 2 },
-				{ id: "IFR0000000000002", type: "xp", xp: 75 }
+				{ id: "EF91A2778216D815", type: "item", item: "industrialforegoing:dryrubber", count: 8 },
+				{ id: "49572671B543822E", type: "random", table_id: "tier_0_starter" },
+				{ id: "D2222DD2B0040143", type: "xp", xp: 75 }
 			]
 		},
 		{
@@ -55,7 +57,7 @@
 			id: "if_02_fluid_extractor",
 			title: "&22. Extract Latex: The Fluid Extractor",
 			description: [
-				"&7The &aFluid Extractor&7 (&findustrialforegoing:fluid_extractor&7) is your first real machine, pulling liquid &fLatex&7 out of any log placed in front of it.",
+				"&7The &aFluid Extractor&7 is your first real machine, pulling liquid &fLatex&7 out of any log placed in front of it.",
 				"",
 				"&ePro Tips for Maximum Latex:",
 				"&8• &7Each cycle takes ~5 seconds and slowly strips the log until it breaks.",
@@ -69,15 +71,16 @@
 				{ id: "IFT0000000000004", type: "item", item: "minecraft:acacia_log", count: 32 }
 			],
 			rewards: [
-				{ id: "IFR0000000000005", type: "item", item: "industrialforegoing:fluid_extractor", count: 2 },
-				{ id: "IFR0000000000006", type: "xp", xp: 100 }
+				{ id: "DAA0E262C377EEF0", type: "item", item: "mekanism:basic_mechanical_pipe", count: 8 },
+				{ id: "D1A52822372AF521", type: "random", table_id: "tier_0_starter" },
+				{ id: "2FEB0150A07F8C2D", type: "xp", xp: 100 }
 			]
 		},
 		{
 			id: "if_03_block_placer_wood_automation",
 			title: "&e3. Automating Log Placement: The Block Placer",
 			description: [
-				"&7A cheap way to keep your Fluid Extractors running hands-free is a &eBlock Placer&7 (&findustrialforegoing:block_placer&7) loaded with logs!",
+				"&7A cheap way to keep your Fluid Extractors running hands-free is a &eBlock Placer&7 loaded with logs!",
 				"",
 				"&7Point a few Fluid Extractors at a single spot and place one Block Placer facing that same spot—it automatically replaces each log the moment it breaks!"
 			],
@@ -93,7 +96,7 @@
 			id: "if_04_latex_processing_unit",
 			title: "&e4. Coagulating Latex: Latex Processing Unit",
 			description: [
-				"&7Pump your liquid &fLatex&7 into a &eLatex Processing Unit&7 (&findustrialforegoing:latex_processing_unit&7) along with &9Water&7 and &cFE Power&7, and it produces &fDry Rubber&7 (&findustrialforegoing:dryrubber&7) directly!",
+				"&7Pump your liquid &fLatex&7 into a &eLatex Processing Unit&7 along with &9Water&7 and &cFE Power&7, and it produces &fDry Rubber&7 directly!",
 				"",
 				"&8• &7Each piece of &fDry Rubber&7 costs &e750 mB of Latex&7 and &9500 mB of Water&7, so keep both tanks topped up!"
 			],
@@ -104,15 +107,16 @@
 				{ id: "IFT0000000000007", type: "item", item: "industrialforegoing:dryrubber", count: 8 }
 			],
 			rewards: [
-				{ id: "IFR0000000000009", type: "item", item: "industrialforegoing:dryrubber", count: 8 },
-				{ id: "IFR0000000000010", type: "xp", xp: 100 }
+				{ id: "311FB182E166E362", type: "item", item: "industrialforegoing:plastic", count: 8 },
+				{ id: "082B071FFD1F6BF3", type: "random", table_id: "tier_0_starter" },
+				{ id: "180751C8D6533965", type: "xp", xp: 100 }
 			]
 		},
 		{
 			id: "if_05_dry_rubber_and_plastic",
 			title: "&f&l5. Turn Latex into Plastic (Phase 0 Keystone!)",
 			description: [
-				"&7Smelt your &fDry Rubber&7 (&findustrialforegoing:dryrubber&7) in any Furnace or Energized Smelter and it becomes &bPlastic&7 (&findustrialforegoing:plastic&7)!",
+				"&7Smelt your &fDry Rubber&7 in any Furnace or Energized Smelter and it becomes &bPlastic&7!",
 				"",
 				"&6&lThe Single Most Important Material in the Mod:",
 				"&8• &dAE2 Fluix Glass Cables &7& &cMekanism Advanced Universal Cables &7(Phase 0)",
@@ -128,15 +132,16 @@
 				{ id: "IFT0000000000009", type: "item", item: "industrialforegoing:plastic", count: 32 }
 			],
 			rewards: [
-				{ id: "IFR0000000000011", type: "item", item: "industrialforegoing:plastic", count: 32 },
-				{ id: "IFR0000000000012", type: "xp_levels", xp_levels: 3 }
+				{ id: "5AB5F02A6377B5A1", type: "item", item: "industrialforegoing:machine_frame_pity", count: 2 },
+				{ id: "9242239676584CC1", type: "random", table_id: "tier_0_starter" },
+				{ id: "109051D29C45F5EA", type: "xp_levels", xp_levels: 3 }
 			]
 		},
 		{
 			id: "if_06_water_condensator",
 			title: "&96. Passive Water Source: The Water Condensator",
 			description: [
-				"&7Once you have your first few pieces of Plastic, place a &9Water Condensator&7 (&findustrialforegoing:water_condensator&7) next to a pool of water (with water source blocks on at least two horizontal sides).",
+				"&7Once you have your first few pieces of Plastic, place a &9Water Condensator&7 next to a pool of water (with water source blocks on at least two horizontal sides).",
 				"",
 				"&7It generates infinite Water passively without power and can push it straight into an adjacent &eLatex Processing Unit&7 so you never haul water buckets by hand!"
 			],
@@ -151,21 +156,23 @@
 		{
 			id: "if_07_block_breaker",
 			title: "&77. The Block Breaker (Block Automation)",
-			description: [
-				"&7Craft a &7Block Breaker&7 (&findustrialforegoing:block_breaker&7)! Powered with FE, it breaks any block in front of it—great for early Cobblestone generators or breaking transformed Starmetal Ore blocks."
-			],
+			description: ["&7Craft a &7Block Breaker&7! Powered with FE, it breaks any block in front of it—great for early Cobblestone generators or breaking transformed Starmetal Ore blocks."],
 			x: 7.5, y: -3.0,
 			dependencies: ["if_03_block_placer_wood_automation"],
 			tasks: [ { id: "IFT0000000000011", type: "item", item: "industrialforegoing:block_breaker", count: 1 } ],
-			rewards: [ { id: "IFR0000000000015", type: "xp", xp: 100 } ]
+			rewards: [
+				{ id: "13EFD537B190ED7C", type: "item", item: "mekanism:basic_logistical_transporter", count: 8 },
+				{ id: "2DD98DC2B338E035", type: "random", table_id: "tier_0_starter" },
+				{ id: "9CE4F696B5F0634B", type: "xp", xp: 100 }
+			]
 		},
 		{
 			id: "if_08_sewer_and_composter",
 			title: "&68. Sewer, Sewage & Fertilizer Loop",
 			description: [
 				"&7Tie your animal and plant farms together with a closed fertilizer loop:",
-				"&81. &7Place a &6Sewer&7 (&findustrialforegoing:sewer&7) beneath an animal pen—animals standing above it passively produce &6Sewage&7 into its tank.",
-				"&82. &7Pipe that Sewage into a &6Sewage Composter&7 (&findustrialforegoing:sewage_composter&7) and it becomes solid &6Fertilizer&7 (&findustrialforegoing:fertilizer&7) for your Plant Fertilizer!"
+				"&81. &7Place a &6Sewer&7 beneath an animal pen—animals standing above it passively produce &6Sewage&7 into its tank.",
+				"&82. &7Pipe that Sewage into a &6Sewage Composter&7 and it becomes solid &6Fertilizer&7 for your Plant Fertilizer!"
 			],
 			x: 10.0, y: -3.0,
 			dependencies: ["if_05_dry_rubber_and_plastic"],
@@ -175,8 +182,9 @@
 				{ id: "IFT0000000000014", type: "item", item: "industrialforegoing:fertilizer", count: 16 }
 			],
 			rewards: [
-				{ id: "IFR0000000000016", type: "item", item: "industrialforegoing:fertilizer", count: 32 },
-				{ id: "IFR0000000000017", type: "xp", xp: 125 }
+				{ id: "5091BA8B80B10E1F", type: "item", item: "industrialforegoing:plastic", count: 16 },
+				{ id: "DA09AB1BFA899431", type: "random", table_id: "tier_0_starter" },
+				{ id: "A381711579F07C6F", type: "xp", xp: 125 }
 			]
 		},
 		{
@@ -193,20 +201,24 @@
 				{ id: "IFT0000000000015", type: "item", item: "industrialforegoing:spores_recreator", count: 1 },
 				{ id: "IFT0000000000016", type: "item", item: "industrialforegoing:resourceful_furnace", count: 1 }
 			],
-			rewards: [ { id: "IFR0000000000018", type: "xp", xp: 125 } ]
+			rewards: [
+				{ id: "1F50850624C5FC3A", type: "item", item: "mekanism:enriched_carbon", count: 8 },
+				{ id: "7B845BDBB1A54C85", type: "random", table_id: "tier_0_starter" },
+				{ id: "675F6DFE12BD6580", type: "xp", xp: 125 }
+			]
 		},
 		{
 			id: "if_10_simple_machine_frame",
 			title: "&b&l10. Tier 2: The Simple Machine Frame (Phase 1B)",
 			description: [
-				"&7Once you defeat the Naga and climb the Dark Tower in the Twilight Forest (Phase 1B), you can craft the Tier 2 frame: the &bSimple Machine Frame&7!",
+				"&7Once you conquer the Naga and climb the Dark Tower in the Twilight Forest (Phase 1B), you can craft the Tier 2 chassis: the &bSimple Machine Frame&7!",
 				"",
-				"&6&lCustom KubeJS Recipe:",
+				"&6&lPack Recipe (Crafting Table):",
 				"&8• &aPity Machine Frame &7+ &fPlastic",
-				"&8• &aNaga Scales &7(&ftwilightforest:naga_scale&7)",
-				"&8• &cCarminite &7(&ftwilightforest:carminite&7)",
+				"&8• &aNaga Scales &7+ &cCarminite &7+ &6Fiery Tears",
+				"&8• &aBasic Control Circuit &7+ &fSteel Ingot",
 				"",
-				"&7The Simple Machine Frame is required for the &bDissolution Chamber&7, the &eMekanism Digital Miner&7, automated crop/animal farms, and &dPink Slime&7 production!"
+				"&eUnlocks: &7The &bDissolution Chamber&7, &eMekanism Digital Miner&7, automated crop & animal farms, and &dPink Slime&7 production!"
 			],
 			x: 10.5, y: 0.0,
 			size: 1.55,
@@ -214,15 +226,16 @@
 			dependencies: ["if_05_dry_rubber_and_plastic", "p1b_carminite"],
 			tasks: [ { id: "IFT0000000000017", type: "item", item: "industrialforegoing:machine_frame_simple", count: 2 } ],
 			rewards: [
-				{ id: "IFR0000000000019", type: "item", item: "industrialforegoing:machine_frame_simple", count: 2 },
-				{ id: "IFR0000000000020", type: "xp_levels", xp_levels: 3 }
+				{ id: "86FB5E0E975B5127", type: "item", item: "industrialforegoing:plastic", count: 16 },
+				{ id: "DAD1710B49031CC1", type: "random", table_id: "tier_1_twilight" },
+				{ id: "6A5E34BDA6FDE746", type: "xp_levels", xp_levels: 3 }
 			]
 		},
 		{
 			id: "if_11_dissolution_chamber",
 			title: "&b&l11. The Heart of Bio-Tech: The Dissolution Chamber!",
 			description: [
-				"&7Craft the &bDissolution Chamber&7 (&findustrialforegoing:dissolution_chamber&7), which draws ~90 FE/t while dissolving items in a fluid bath!",
+				"&7Craft the &bDissolution Chamber&7, which draws ~90 FE/t while dissolving items in a fluid bath!",
 				"",
 				"&6&lHow to Automate the Dissolution Chamber Without Jamming:",
 				"&7Because it only accepts &e1 item per slot&7 at a time and many recipes require two of the same ingredient, automating it without locking will cause stacks to pile into the wrong slot! &aClick the Padlock button&7 in its GUI to lock the recipe slots, or feed it via an &bItem Transporter&7 set to a regulation limit of 1 (or an AE2 Pattern Provider)!",
@@ -247,19 +260,15 @@
 			id: "if_12_range_addons_0_to_5",
 			title: "&a12. Expanding Work Area: Range Addons (Tier 0 to Tier 5)",
 			description: [
-				"&7Range Add-Ons fit into any machine with a working area (like the Plant Sower, Plant Gatherer, or Mob Slaughter Factory) and come in &e12 tiers (Tier 0 to Tier 11)&7!",
+				"&7Range Add-Ons expand the working footprint of area machines (Plant Sower, Plant Gatherer, Mob Slaughter Factory) across &e12 tiers (Tier 0 to Tier 11)&7!",
 				"",
-				"&7Press &eShow Working Area&7 inside a machine's GUI to see its bounding box. Craft &aRange Addon Tier 0&7 (&findustrialforegoing:range_addon_tier_0&7), &aTier 2&7 (&findustrialforegoing:range_addon_tier_2&7), and &6Tier 5&7 (&findustrialforegoing:range_addon_tier_5&7) inside your Dissolution Chamber using liquid &fLatex&7!"
+				"&6&lUsing Range Add-Ons:",
+				"&8• &7Click &eShow Working Area&7 inside a machine's GUI to preview its exact bounding box.",
+				"&8• &7Craft &aRange Addon Tier 2&7 and &6Range Addon Tier 5&7 inside your &bDissolution Chamber&7 using liquid &fLatex&7!"
 			],
 			x: 13.5, y: -3.0,
 			dependencies: ["if_11_dissolution_chamber"],
 			tasks: [
-				{
-					id: "IFT0000000000019",
-					type: "item",
-					item: { id: "industrialforegoing:range_addon_tier_0", count: 1, components: { "titanium:augments": { Range: 0.0f } } },
-					count: 1
-				},
 				{
 					id: "IFT0000000000020",
 					type: "item",
@@ -285,9 +294,7 @@
 		{
 			id: "if_13_range_addons_7_to_11",
 			title: "&b13. Massive Coverage: Range Addons (Tier 7 to Tier 11)",
-			description: [
-				"&7Need a single Plant Gatherer or Mob Crusher to cover a massive 25x25 hall? Craft high-tier &bRange Addons (Tier 7 to Tier 11)&7 (&findustrialforegoing:range_addon_tier_7&7 to &findustrialforegoing:range_addon_tier_11&7)!"
-			],
+			description: ["&7Need a single Plant Gatherer or Mob Crusher to cover a massive 25x25 hall? Craft high-tier &bRange Addons (Tier 7 to Tier 11)&7 (&findustrialforegoing:range_addon_tier_7&7 to &findustrialforegoing:range_addon_tier_11&7)!"],
 			x: 16.0, y: -3.0,
 			dependencies: ["if_12_range_addons_0_to_5"],
 			optional: true,
@@ -389,8 +396,8 @@
 			title: "&215. Automated Delight Farms: Plant Sower & Gatherer",
 			description: [
 				"&7Automate all your crops for the &612 Delight Mods&7 and Mekanism Bio-Fuel:",
-				"&8• &aPlant Sower (&findustrialforegoing:plant_sower&7): &7Place &aunderneath&7 pre-tilled, hydrated farmland! Its 9 colored filter slots map to the 9 quadrants above it. &eAlways lock the input with the Padlock button&7 so one fast-growing crop cannot fill every slot and crowd out the others!",
-				"&8• &2Plant Gatherer (&findustrialforegoing:plant_gatherer&7): &7Place &aat crop level&7 on the side of the field (with a Range Addon installed)! It harvests mature crops and trees while producing liquid &8Sludge&7 as a byproduct."
+				"&8• &aPlant Sower: &7Place &aunderneath&7 pre-tilled, hydrated farmland! Its 9 colored filter slots map to the 9 quadrants above it. &eAlways lock the input with the Padlock button&7 so one fast-growing crop cannot fill every slot and crowd out the others!",
+				"&8• &2Plant Gatherer: &7Place &aat crop level&7 on the side of the field (with a Range Addon installed)! It harvests mature crops and trees while producing liquid &8Sludge&7 as a byproduct."
 			],
 			x: 16.5, y: 0.0,
 			size: 1.35,
@@ -413,9 +420,7 @@
 		{
 			id: "if_16_plant_fertilizer",
 			title: "&616. Instant Crop Growth: The Plant Fertilizer",
-			description: [
-				"&7Place a &6Plant Fertilizer&7 (&findustrialforegoing:plant_fertilizer&7) facing your crop field and feed it either Bone Meal or &6Fertilizer&7 from your Sewage Composter—dramatically increasing crop yield from a fixed footprint!"
-			],
+			description: ["&7Place a &6Plant Fertilizer&7 facing your crop field and feed it either Bone Meal or &6Fertilizer&7 from your Sewage Composter—dramatically increasing crop yield from a fixed footprint!"],
 			x: 16.5, y: 2.5,
 			dependencies: ["if_15_plant_sower_gatherer", "if_08_sewer_and_composter"],
 			tasks: [ { id: "IFT0000000000029", type: "item", item: "industrialforegoing:plant_fertilizer", count: 1 } ],
@@ -428,14 +433,18 @@
 			id: "if_17_sludge_refiner",
 			title: "&817. Recycling Farm Sludge: The Sludge Refiner",
 			description: [
-				"&7Rather than throwing away the &8Sludge&7 from your Plant Gatherer, pipe it into a &8Sludge Refiner&7 (&findustrialforegoing:sludge_refiner&7)!",
+				"&7Rather than throwing away the &8Sludge&7 from your Plant Gatherer, pipe it into a &8Sludge Refiner&7!",
 				"",
 				"&7It converts waste Sludge into passive bulk building blocks: Dirt, Sand, Red Sand, Gravel, Clay, and Soul Sand!"
 			],
 			x: 19.5, y: 2.5,
 			dependencies: ["if_15_plant_sower_gatherer"],
 			tasks: [ { id: "IFT0000000000030", type: "item", item: "industrialforegoing:sludge_refiner", count: 1 } ],
-			rewards: [ { id: "IFR0000000000035", type: "xp_levels", xp_levels: 2 } ]
+			rewards: [
+				{ id: "1A96977D44BB435F", type: "item", item: "industrialforegoing:fertilizer", count: 32 },
+				{ id: "6FDFAC0F21D7E0D3", type: "random", table_id: "tier_1_twilight" },
+				{ id: "02640A54B70CF480", type: "xp_levels", xp_levels: 2 }
+			]
 		},
 		{
 			id: "if_18_animal_rancher_feeder_breeder",
@@ -462,7 +471,7 @@
 			id: "if_19_mob_imprisonment_tool",
 			title: "&d19. The Pokéball: Mob Imprisonment Tool (Boss Blacklist!)",
 			description: [
-				"&7Craft a &dMob Imprisonment Tool&7 (&findustrialforegoing:mob_imprisonment_tool&7) using Plastic and Ghast Tears!",
+				"&7Craft a &dMob Imprisonment Tool&7 using Plastic and Ghast Tears!",
 				"",
 				"&7Right-click any passive animal, Villager, or standard hostile mob to capture and move it!",
 				"",
@@ -475,22 +484,27 @@
 			dependencies: ["if_11_dissolution_chamber"],
 			tasks: [ { id: "IFT0000000000034", type: "item", item: "industrialforegoing:mob_imprisonment_tool", count: 1 } ],
 			rewards: [
-				{ id: "IFR0000000000038", type: "item", item: "industrialforegoing:mob_imprisonment_tool" },
-				{ id: "IFR0000000000039", type: "xp_levels", xp_levels: 3 }
+				{ id: "E8046C734A4D1825", type: "item", item: "industrialforegoing:plastic", count: 16 },
+				{ id: "64680C9FBEFDE912", type: "random", table_id: "tier_1_twilight" },
+				{ id: "9C51A3FC288C7C7B", type: "xp_levels", xp_levels: 3 }
 			]
 		},
 		{
 			id: "if_20_mob_crusher_essence",
 			title: "&a20. Mob Farming & Looting: The Mob Crusher",
 			description: [
-				"&7The &aMob Crusher&7 (&findustrialforegoing:mob_crusher&7) kills mobs in its working area while &ekeeping all normal mob drops&7 and storing up to 32,000 mB of liquid &aEssence&7!",
+				"&7The &aMob Crusher&7 kills mobs in its working area while &ekeeping all normal mob drops&7 and storing up to 32,000 mB of liquid &aEssence&7!",
 				"",
 				"&7You can toggle its GUI to either collect Essence or spend that experience on a &bLooting&7 effect for better drops!"
 			],
 			x: 22.5, y: 2.5,
 			dependencies: ["if_18_animal_rancher_feeder_breeder"],
 			tasks: [ { id: "IFT0000000000035", type: "item", item: "industrialforegoing:mob_crusher", count: 1 } ],
-			rewards: [ { id: "IFR0000000000040", type: "xp_levels", xp_levels: 3 } ]
+			rewards: [
+				{ id: "4DB57DCEE637874A", type: "item", item: { id: "industrialforegoing:range_addon_tier_4", count: 1, components: { "titanium:augments": { Range: 4.0f } } } },
+				{ id: "2E9B753643C55F5A", type: "random", table_id: "tier_1_twilight" },
+				{ id: "28533177F9EBD515", type: "xp_levels", xp_levels: 3 }
+			]
 		},
 		{
 			id: "if_21_mob_slaughter_factory_pink_slime",
@@ -499,7 +513,7 @@
 				"&7To progress to Phase 3 (&dAdvanced Machine Frame&7), you MUST produce liquid &dPink Slime&7!",
 				"",
 				"&6&lHow the Mob Slaughter Factory Works:",
-				"&81. &7The &dMob Slaughter Factory&7 (&findustrialforegoing:mob_slaughter_factory&7) kills mobs in its working area but gives &cno loot or Essence&7. Instead, it produces &6Liquid Meat&7 and &dPink Slime&7 fluid!",
+				"&81. &7The &dMob Slaughter Factory&7 kills mobs in its working area but gives &cno loot or Essence&7. Instead, it produces &6Liquid Meat&7 and &dPink Slime&7 fluid!",
 				"&82. &eHostile vs. Passive Mobs: &7Hostile mobs yield more &6Liquid Meat&7, while passive mobs with higher health (like &eCows&7 from your breeding pen!) give much more &dPink Slime&7!"
 			],
 			x: 22.5, y: 0.0,
@@ -519,7 +533,7 @@
 			id: "if_22_pink_slime_balls_ingots",
 			title: "&d22. Solid Pink Slime (Glass Pane Recipe) & Pink Slime Ingots",
 			description: [
-				"&7How do you get solid &dPink Slime&7 (&findustrialforegoing:pink_slime&7) and &dPink Slime Ingots&7 (&findustrialforegoing:pink_slime_ingot&7)?",
+				"&7How do you get solid &dPink Slime&7 and &dPink Slime Ingots&7?",
 				"&8• &dSolid Pink Slime: &7Combine &dPink Slime fluid&7 with a &fGlass Pane&7 inside the &bDissolution Chamber&7 to produce solid Pink Slime (which also releases &9Water&7 as a byproduct)!",
 				"&8• &dPink Slime Ingot: &7Infuse Iron Ingots + Gold Ingots + liquid Pink Slime inside your &bDissolution Chamber&7!"
 			],
@@ -530,15 +544,16 @@
 				{ id: "IFT0000000000039", type: "item", item: "industrialforegoing:pink_slime_ingot", count: 4 }
 			],
 			rewards: [
-				{ id: "IFR0000000000043", type: "item", item: "industrialforegoing:pink_slime_ingot", count: 4 },
-				{ id: "IFR0000000000044", type: "xp_levels", xp_levels: 4 }
+				{ id: "50519DE787EEE34A", type: "item", item: "industrialforegoing:plastic", count: 32 },
+				{ id: "005373982DFE1269", type: "random", table_id: "tier_2_allthemodium" },
+				{ id: "BCA6B56AD7C20671", type: "xp_levels", xp_levels: 4 }
 			]
 		},
 		{
 			id: "if_23_mechanical_dirt",
 			title: "&823. Instant Mob Spawning: Mechanical Dirt",
 			description: [
-				"&7Craft &8Mechanical Dirt&7 (&findustrialforegoing:mechanical_dirt&7) inside the Dissolution Chamber!",
+				"&7Craft &8Mechanical Dirt&7 inside the Dissolution Chamber!",
 				"",
 				"&7Fed with FE power + &6Liquid Meat&7 (from your Mob Slaughter Factory), Mechanical Dirt passively spawns random hostile mobs on top of itself in darkness—making your Slaughter Factory or Mob Crusher 100% self-sustaining!"
 			],
@@ -547,18 +562,19 @@
 			optional: true,
 			tasks: [ { id: "IFT0000000000040", type: "item", item: "industrialforegoing:mechanical_dirt", count: 4 } ],
 			rewards: [
-				{ id: "IFR0000000000045", type: "item", item: "industrialforegoing:mechanical_dirt", count: 4 },
-				{ id: "IFR0000000000046", type: "xp_levels", xp_levels: 3 }
+				{ id: "A8F9AD7B57807D4F", type: "item", item: "industrialforegoing:pink_slime_ingot", count: 4 },
+				{ id: "6F9EE573CC5508CC", type: "random", table_id: "tier_2_allthemodium" },
+				{ id: "C155A8971ACB3D55", type: "xp_levels", xp_levels: 3 }
 			]
 		},
 		{
 			id: "if_24_bioreactor_biofuel_gen",
 			title: "&224. Variety Power: Bioreactor & Biofuel Generator",
 			description: [
-				"&7The &2Bioreactor&7 (&findustrialforegoing:bioreactor&7) turns plant matter into &5Biofuel&7, but its efficiency depends entirely on &evariety&7!",
+				"&7The &2Bioreactor&7 turns plant matter into &5Biofuel&7, but its efficiency depends entirely on &evariety&7!",
 				"",
 				"&8• &7Filling its slots with &aup to 9 different items&7 (saplings, seeds, dyes, carrots, potatoes, wheat) pushes efficiency toward &a100%&7, while a single repeated item leaves it very low!",
-				"&8• &7Burn Biofuel in the &2Biofuel Generator&7 (&findustrialforegoing:biofuel_generator&7), which outputs &a160 FE/t&7 (~640,000 FE per bucket)!"
+				"&8• &7Burn Biofuel in the &2Biofuel Generator&7, which outputs &a160 FE/t&7 (~640,000 FE per bucket)!"
 			],
 			x: 16.5, y: 5.0,
 			dependencies: ["if_16_plant_fertilizer"],
@@ -567,14 +583,16 @@
 				{ id: "IFT0000000000041", type: "item", item: "industrialforegoing:bioreactor", count: 1 },
 				{ id: "IFT0000000000042", type: "item", item: "industrialforegoing:biofuel_generator", count: 1 }
 			],
-			rewards: [ { id: "IFR0000000000047", type: "xp_levels", xp_levels: 3 } ]
+			rewards: [
+				{ id: "4C818E1FED63679A", type: "item", item: "industrialforegoing:fertilizer", count: 32 },
+				{ id: "697C3B07007362FC", type: "random", table_id: "tier_1_twilight" },
+				{ id: "BCBCF6A40EF1E110", type: "xp_levels", xp_levels: 3 }
+			]
 		},
 		{
 			id: "if_25_pitiful_generator",
 			title: "&725. The Pitiful Generator (Mycelial Starter)",
-			description: [
-				"&7The &7Pitiful Generator&7 (&findustrialforegoing:pitiful_generator&7) burns coal or furnace fuel for 30 FE/t (storing 100,000 FE) and is required to craft the &cFurnace Mycelial Generator&7—the first of the 16 Mycelial Generators!"
-			],
+			description: ["&7The &7Pitiful Generator&7 burns coal or furnace fuel for 30 FE/t (storing 100,000 FE) and is required to craft the &cFurnace Mycelial Generator&7—the first of the 16 Mycelial Generators!"],
 			x: 19.5, y: 5.0,
 			dependencies: ["if_24_bioreactor_biofuel_gen"],
 			optional: true,
@@ -582,46 +600,57 @@
 				{ id: "IFT0000000000043", type: "item", item: "industrialforegoing:pitiful_generator", count: 1 },
 				{ id: "IFT0000000000044", type: "item", item: "industrialforegoing:mycelial_furnace", count: 1 }
 			],
-			rewards: [ { id: "IFR0000000000048", type: "xp_levels", xp_levels: 2 } ]
+			rewards: [
+				{ id: "FDE3BF316A4A0206", type: "item", item: "minecraft:coal", count: 32 },
+				{ id: "130B70B1DD2BDA16", type: "random", table_id: "tier_1_twilight" },
+				{ id: "8D06490214B750FB", type: "xp_levels", xp_levels: 2 }
+			]
 		},
 		{
 			id: "if_26_marine_fisher",
 			title: "&926. Automated Fishing for Roll Delight: Marine Fisher",
 			description: [
-				"&7Place a &9Marine Fisher&7 (&findustrialforegoing:marine_fisher&7) one block above a 3x3 pool of Water and supply it with FE!",
+				"&7Place a &9Marine Fisher&7 one block above a 3x3 pool of Water and supply it with FE!",
 				"",
 				"&7It catches endless Cod, Salmon, Pufferfish, and treasure for your &bRoll Delight&7 and &3Ocean's Delight&7 sushi kitchens!"
 			],
 			x: 22.5, y: 5.0,
 			dependencies: ["if_20_mob_crusher_essence"],
 			tasks: [ { id: "IFT0000000000045", type: "item", item: "industrialforegoing:marine_fisher", count: 1 } ],
-			rewards: [ { id: "IFR0000000000049", type: "xp_levels", xp_levels: 3 } ]
+			rewards: [
+				{ id: "164A6364597AEE32", type: "random", table_id: "delight_feast" },
+				{ id: "102E0B9D5F99454F", type: "xp_levels", xp_levels: 3 }
+			]
 		},
 		{
 			id: "if_27_mob_detector",
 			title: "&c27. Smart Automation: The Mob Detector",
-			description: [
-				"&7Craft a &cMob Detector&7 (&findustrialforegoing:mob_detector&7)! It outputs a Redstone signal based on how many mobs are present in front of it—great for controlling mob farms and Wither cages."
-			],
+			description: ["&7Craft a &cMob Detector&7! It outputs a Redstone signal based on how many mobs are present in front of it—great for controlling mob farms and Wither cages."],
 			x: 25.5, y: 5.0,
 			dependencies: ["if_26_marine_fisher"],
 			optional: true,
 			tasks: [ { id: "IFT0000000000046", type: "item", item: "industrialforegoing:mob_detector", count: 1 } ],
-			rewards: [ { id: "IFR0000000000050", type: "xp_levels", xp_levels: 2 } ]
+			rewards: [
+				{ id: "2D321874F81BCBE7", type: "item", item: "minecraft:redstone", count: 32 },
+				{ id: "2CE73A4B7F6D8AEB", type: "random", table_id: "tier_1_twilight" },
+				{ id: "03F03B31AD7DE46B", type: "xp_levels", xp_levels: 2 }
+			]
 		},
 		{
 			id: "if_28_fluid_collector_placer",
 			title: "&928. Fluid Collector & Fluid Placer",
-			description: [
-				"&7Craft a &9Fluid Placer&7 and &9Fluid Collector&7—essential for automating in-world fluid reactions like Astral Sorcery Liquid Starlight pools!"
-			],
+			description: ["&7Craft a &9Fluid Placer&7 and &9Fluid Collector&7—essential for automating in-world fluid reactions like Astral Sorcery Liquid Starlight pools!"],
 			x: 25.5, y: -3.0,
 			dependencies: ["if_22_pink_slime_balls_ingots"],
 			tasks: [
 				{ id: "IFT0000000000047", type: "item", item: "industrialforegoing:fluid_placer", count: 1 },
 				{ id: "IFT0000000000048", type: "item", item: "industrialforegoing:fluid_collector", count: 1 }
 			],
-			rewards: [ { id: "IFR0000000000051", type: "xp_levels", xp_levels: 3 } ]
+			rewards: [
+				{ id: "A73690031047BE38", type: "item", item: "mekanism:advanced_mechanical_pipe", count: 16 },
+				{ id: "03EE09865066C92E", type: "random", table_id: "tier_2_allthemodium" },
+				{ id: "26B4D5F1CEB748E2", type: "xp_levels", xp_levels: 3 }
+			]
 		},
 		{
 			id: "if_29_advanced_machine_frame",
@@ -629,14 +658,13 @@
 			description: [
 				"&7Once you enter &6The Other&7 in Phase 3 and slay Fire & Lightning Dragons, pump liquid &dPink Slime&7 into your &bDissolution Chamber&7 to forge the &dAdvanced Machine Frame&7!",
 				"",
-				"&6&lCustom KubeJS Dissolution Chamber Recipe:",
+				"&b&lDissolution Chamber Recipe:",
 				"&8• &bSimple Machine Frame &7+ &fPlastic",
-				"&8• &6Allthemodium Ingots &7(&fallthemodium:allthemodium_ingot&7)",
-				"&8• &cFire Dragon Blood &7(&ficeandfire:fire_dragon_blood&7)",
-				"&8• &9Lightning Dragon Blood &7(&ficeandfire:lightning_dragon_blood&7)",
-				"&8• &dLiquid Pink Slime &7(&findustrialforegoing:pink_slime&7)",
+				"&8• &6Allthemodium Ingots &7+ &cAdvanced Control Circuit",
+				"&8• &cFire Dragon Blood &7+ &9Lightning Dragon Blood",
+				"&8• &dFluid Input: &7500 mB &dPink Slime",
 				"",
-				"&aUnlocks the Stasis Chamber, Hydroponic Beds, Bio-Ore Multiplication & Wither Builder!"
+				"&eUnlocks: &7The &bStasis Chamber&7, &aHydroponic Beds&7, &6Bio-Ore Multiplication&7 & &8Wither Builder&7!"
 			],
 			x: 28.5, y: 0.0,
 			size: 1.65,
@@ -649,15 +677,16 @@
 			],
 			tasks: [ { id: "IFT0000000000049", type: "item", item: "industrialforegoing:machine_frame_advanced", count: 2 } ],
 			rewards: [
-				{ id: "IFR0000000000052", type: "item", item: "industrialforegoing:machine_frame_advanced", count: 2 },
-				{ id: "IFR0000000000053", type: "xp_levels", xp_levels: 5 }
+				{ id: "300015A6D6B2CDC2", type: "item", item: "industrialforegoing:pink_slime_ingot", count: 4 },
+				{ id: "26266ACDD2CF947D", type: "random", table_id: "tier_3_draconic" },
+				{ id: "71453642580C98AF", type: "xp_levels", xp_levels: 5 }
 			]
 		},
 		{
 			id: "if_30_stasis_chamber",
 			title: "&b&l30. Freezing Bosses in Time: The Stasis Chamber!",
 			description: [
-				"&7Using your new &dAdvanced Machine Frame&7, craft the &bStasis Chamber&7 (&findustrialforegoing:stasis_chamber&7)!",
+				"&7Using your new &dAdvanced Machine Frame&7, craft the &bStasis Chamber&7!",
 				"",
 				"&6&lHow the Stasis Chamber Works:",
 				"&7Place a Stasis Chamber and power it, then summon your &8Wither&7 directly above it so the Chamber freezes the boss in place in its &e3x3x3 working area&7 and stops it from powering up! It freezes the entity's AI, hides its boss bar, and heals it continuously.",
@@ -680,7 +709,7 @@
 			id: "if_31_hydroponic_bed",
 			title: "&a31. Hyper-Speed Agriculture: The Hydroponic Bed!",
 			description: [
-				"&7The &aHydroponic Bed&7 (&findustrialforegoing:hydroponic_bed&7) acts as compact high-tech farmland—plant any crop or sapling directly on top of it!",
+				"&7The &aHydroponic Bed&7 acts as compact high-tech farmland—plant any crop or sapling directly on top of it!",
 				"",
 				"&a&lHow It Works:",
 				"&81. &7Supply it with &9Water&7 and &cFE Power&7 to grow crops rapidly.",
@@ -693,15 +722,16 @@
 			dependencies: ["if_29_advanced_machine_frame"],
 			tasks: [ { id: "IFT0000000000051", type: "item", item: "industrialforegoing:hydroponic_bed", count: 4 } ],
 			rewards: [
-				{ id: "IFR0000000000057", type: "item", item: "industrialforegoing:hydroponic_bed", count: 2 },
-				{ id: "IFR0000000000058", type: "xp_levels", xp_levels: 4 }
+				{ id: "7832A9ABD6235B92", type: "item", item: "industrialforegoing:fertilizer", count: 64 },
+				{ id: "2918B6E6767435BB", type: "random", table_id: "tier_3_draconic" },
+				{ id: "07CD276E63389EEB", type: "xp_levels", xp_levels: 4 }
 			]
 		},
 		{
 			id: "if_32_simulated_hydroponic_bed",
 			title: "&a32. Zero-Cost Virtual Crops: Simulated Hydroponic Bed",
 			description: [
-				"&7The &aSimulated Hydroponic Bed&7 (&findustrialforegoing:simulated_hydroponic_bed&7) grows crops from stored &bHydroponic Simulation Processor&7 data!",
+				"&7The &aSimulated Hydroponic Bed&7 grows crops from stored &bHydroponic Simulation Processor&7 data!",
 				"",
 				"&6&lWhy the Simulated Hydroponic Bed is Endgame Perfection:",
 				"&8• &7It &aonly needs FE power&7 to run—no Water, no Ether Gas, and no physical plant entity on top!",
@@ -723,13 +753,17 @@
 					count: 1
 				}
 			],
-			rewards: [ { id: "IFR0000000000059", type: "xp_levels", xp_levels: 4 } ]
+			rewards: [
+				{ id: "F6472C3557DAC3F6", type: "item", item: { id: "industrialforegoing:efficiency_addon_tier_2", count: 1, components: { "titanium:augments": { Efficiency: 0.8f } } }, count: 2 },
+				{ id: "5D94DEA45CA1D86F", type: "random", table_id: "tier_4_cosmic" },
+				{ id: "70BEEE1D933F81C0", type: "xp_levels", xp_levels: 4 }
+			]
 		},
 		{
 			id: "if_33_wither_builder",
 			title: "&833. Automated Summoning: The Wither Builder",
 			description: [
-				"&7Craft a &8Wither Builder&7 (&findustrialforegoing:wither_builder&7)!",
+				"&7Craft a &8Wither Builder&7!",
 				"",
 				"&7Supply it with FE, 4x Soul Sand, and 3x Wither Skeleton Skulls (from your Phase 2 Culinary Ritual!)—it automatically constructs the Wither multiblock above itself!"
 			],
@@ -748,10 +782,10 @@
 				"&7Industrial Foregoing's biological ore multiplication chain turns 1 Raw Ore into &aup to 5x Ingots&7 (except Raw Unobtainium, which is locked to the Mekanism Combiner):",
 				"&81. &9Washing Factory: &7Combines Raw Ore with &6Liquid Meat&7 to make &6Raw Ore Meat&7.",
 				"&82. &eFermentation Station: &7Ferments that meat! Choose your multiplier:",
-				"   &8• &f2x Doubling: &7~5 seconds, no catalyst needed.",
-				"   &8• &a3x Tripling: &7~45 seconds.",
-				"   &8• &d4x Quadrupling: &7Requires &dPink Slime&7 (~2 minutes).",
-				"   &8• &35x Quintupling: &7Requires &3Ether Gas&7!",
+				" &8• &f2x Doubling: &7~5 seconds, no catalyst needed.",
+				" &8• &a3x Tripling: &7~45 seconds.",
+				" &8• &d4x Quadrupling: &7Requires &dPink Slime&7 (~2 minutes).",
+				" &8• &35x Quintupling: &7Requires &3Ether Gas&7!",
 				"&83. &bFluid Sieving Machine: &7Uses &eSand&7 to sieve Fermented Ore Meat into clean Ore Dusts, which you smelt in a &6Resourceful Furnace&7!"
 			],
 			x: 22.5, y: 10.0,
@@ -762,13 +796,17 @@
 				{ id: "IFT0000000000056", type: "item", item: "industrialforegoing:fermentation_station", count: 1 },
 				{ id: "IFT0000000000057", type: "item", item: "industrialforegoing:fluid_sieving_machine", count: 1 }
 			],
-			rewards: [ { id: "IFR0000000000062", type: "xp_levels", xp_levels: 4 } ]
+			rewards: [
+				{ id: "450B2CD2E5806284", type: "item", item: "mekanism:elite_mechanical_pipe", count: 16 },
+				{ id: "EC593A5E4DAEDBCD", type: "random", table_id: "tier_3_draconic" },
+				{ id: "9FF5F5DECDF0D4A3", type: "xp_levels", xp_levels: 4 }
+			]
 		},
 		{
 			id: "if_35_potion_brewer",
 			title: "&d35. Automated Alchemy: The Potion Brewer",
 			description: [
-				"&7The &dPotion Brewer&7 (&findustrialforegoing:potion_brewer&7) automates brewing end to end, running up to 6 steps in order from filling bottles with Water through Nether Wart and modifiers up to Dragon's Breath!",
+				"&7The &dPotion Brewer&7 automates brewing end to end, running up to 6 steps in order from filling bottles with Water through Nether Wart and modifiers up to Dragon's Breath!",
 				"",
 				"&7Lock the recipe and it churns out Splash or Lingering potions endlessly!"
 			],
@@ -776,13 +814,17 @@
 			dependencies: ["if_29_advanced_machine_frame"],
 			optional: true,
 			tasks: [ { id: "IFT0000000000058", type: "item", item: "industrialforegoing:potion_brewer", count: 1 } ],
-			rewards: [ { id: "IFR0000000000063", type: "xp_levels", xp_levels: 3 } ]
+			rewards: [
+				{ id: "44D095D2CD83C0CE", type: "item", item: "minecraft:blaze_rod", count: 8 },
+				{ id: "919A68FBCB306226", type: "random", table_id: "tier_3_draconic" },
+				{ id: "A8A7CE33EBFDDEF8", type: "xp_levels", xp_levels: 3 }
+			]
 		},
 		{
 			id: "if_36_material_stonework_factory",
 			title: "&736. All-in-One Cobbleworks: Material StoneWork Factory!",
 			description: [
-				"&7The &7Material StoneWork Factory&7 (&findustrialforegoing:material_stonework_factory&7) chains vanilla stone-processing steps into a single block!",
+				"&7The &7Material StoneWork Factory&7 chains vanilla stone-processing steps into a single block!",
 				"",
 				"&7Given Water and Lava, you define each of its 4 sequential stages as &eSmelting&7, &eCrushing&7, or &eCrafting&7—turning Cobblestone into Stone, Smooth Stone, Gravel, Sand, Glass, or Silicon automatically!"
 			],
@@ -804,10 +846,12 @@
 			id: "if_37_fluid_laser_base_optics",
 			title: "&3&l37. Wither Milking Step 1: The Fluid Laser Base (Phase 4)",
 			description: [
-				"&6&lCustom KubeJS Recipe – Fluid Laser Base:",
-				"&7Requires &aVibranium Ingots&7 (&fallthemodium:vibranium_ingot&7) + &fAstral Sorcery Glass Lenses&7 (&fastralsorcery:glass_lens&7)!",
+				"&7The &bFluid Laser Base&7 is the centerpiece of Phase 4 Wither Milking—it collects fluids whenever powered &bLaser Drills&7 point at it within a 3x3x3 range.",
 				"",
-				"&7The &bFluid Laser Base&7 does no work on its own until &bLaser Drills&7 point at it from within their 3x3x3 range!"
+				"&6&lPack Recipe:",
+				"&8• &dAdvanced Machine Frame &7+ &fPlastic &7+ &fBucket",
+				"&8• &aVibranium Ingots &7+ &bElite Control Circuits",
+				"&8• &fAstral Sorcery Glass Lens"
 			],
 			x: 13.5, y: 10.0,
 			size: 1.5,
@@ -823,7 +867,7 @@
 			id: "if_38_laser_drills_and_purple_lens",
 			title: "&538. Wither Milking Step 2: Laser Drills & Purple Laser Lens",
 			description: [
-				"&7Craft at least &b4x Laser Drills&7 (&findustrialforegoing:laser_drill&7) and &51x Purple Laser Lens&7 (&findustrialforegoing:purple_laser_lens&7) inside your Dissolution Chamber!",
+				"&7Craft at least &b4x Laser Drills&7 and &51x Purple Laser Lens&7 inside your Dissolution Chamber!",
 				"",
 				"&eAiming Your Laser Drills:",
 				"&7Laser Drills draw ~1,000 FE per operation and their facing depends on the direction you are looking when you place them. When placed within the 3x3x3 range of your Fluid Laser Base, you will see &bparticle beams&7 traveling from each drill into the base!"
@@ -837,68 +881,65 @@
 				{ id: "IFT0000000000062", type: "item", item: "industrialforegoing:purple_laser_lens", count: 1 }
 			],
 			rewards: [
-				{ id: "IFR0000000000068", type: "item", item: "industrialforegoing:laser_drill", count: 4 },
-				{ id: "IFR0000000000069", type: "xp_levels", xp_levels: 5 }
+				{ id: "3E0A29CCEBB4C128", type: "item", item: { id: "industrialforegoing:speed_addon_tier_2", count: 1, components: { "titanium:augments": { Speed: 3.0f } } }, count: 2 },
+				{ id: "1D5BA3F0BD051A69", type: "random", table_id: "tier_4_cosmic" },
+				{ id: "5BE9F9BAFFD0CF7D", type: "xp_levels", xp_levels: 5 }
 			]
 		},
 		{
 			id: "if_39_extracting_ether_gas",
 			title: "&3&l39. Wither Milking Step 3: Pipe-Fed Ether Gas Extraction!",
 			description: [
-				"&6&lComplete Wither Milking Setup Guide:",
-				"&81. &7Power your &bStasis Chamber&7 on the floor (with backup power so it never turns off!).",
-				"&82. &7Set your &bFluid Laser Base&7 a few blocks above the Stasis Chamber and insert the &5Purple Laser Lens&7 (&findustrialforegoing:purple_laser_lens&7).",
-				"&83. &7Ring the base with powered &bLaser Drills&7 fitted with Tier 2 Speed/Processing Add-Ons.",
-				"&84. &7Summon &8The Wither&7 directly above the Stasis Chamber! The Chamber freezes it in place and your Fluid Laser Base steadily fills with &3Ether Gas&7—pipe it directly out into your tanks or Dissolution Chamber!",
+				"&6&lComplete Wither Milking Setup:",
+				"&81. &7Power your &bStasis Chamber&7 on the floor with dedicated backup energy so it never shuts off.",
+				"&82. &7Place your &bFluid Laser Base&7 a few blocks above the Stasis Chamber and insert the &5Purple Laser Lens&7.",
+				"&83. &7Aim powered &bLaser Drills&7 (loaded with Tier 2 Speed & Processing Add-Ons) into the base.",
+				"&84. &7Summon &8The Wither&7 directly above the Stasis Chamber—it stays frozen while your base extracts &3Ether Gas&7 straight into pipes or tanks!",
 				"",
-				"&eWhere Piped Ether Gas is Used:",
+				"&6&lWhere Piped Ether Gas Is Used:",
 				"&8• &6Supreme Machine Frames &7(Phase 4)",
-				"&8• &bMekanism Elite Tier Installers (7 Slots)",
-				"&8• &4Tier 4 Calorite Rocket Engine &7(2,000 mB piped directly into the Dissolution Chamber!)",
-				"&8• &dTri-Realm Alloy Singularity &7(Phase 7 Divine Smithing!)"
+				"&8• &4Tier 4 Calorite Rocket Engine &7(2,000 mB in the Dissolution Chamber)",
+				"&8• &aHydroponic Beds &7(automatic harvesting & replanting) & &35x Bio-Ore Quintupling",
+				"&8• &dTri-Realm Alloy Singularity &7(Phase 7 Divine Smithing)"
 			],
 			x: 7.5, y: 10.0,
 			size: 1.65,
 			shape: "octagon",
 			dependencies: ["if_38_laser_drills_and_purple_lens"],
 			tasks: [
-				{ id: "IFT0000000000063", type: "item", item: "industrialforegoing:fluid_laser_base", count: 1 },
-				{ id: "IFT0000000000064", type: "item", item: "industrialforegoing:purple_laser_lens", count: 1 }
+				{ id: "IFT0000000000063", type: "checkmark" }
 			],
 			rewards: [
-				{ id: "IFR0000000000070", type: "item", item: "mekanism:elite_fluid_tank" },
-				{
-					id: "IFR0000000000071",
-					type: "toast",
-					title: "Wither Milked!",
-					description: "You have automated Ether Gas extraction!"
-				},
-				{ id: "IFR0000000000072", type: "xp_levels", xp_levels: 6 }
+				{ id: "D381B90F6C5DDC4A", type: "item", item: "mekanism:elite_fluid_tank" },
+				{ id: "8C242C894E540122", type: "random", table_id: "tier_4_cosmic" },
+				{ id: "479929DBC40A5D2F", type: "toast", title: "Wither Milked!", description: "You have automated Ether Gas extraction!" },
+				{ id: "75CA3E2CA9B7DC47", type: "xp_levels", xp_levels: 6 }
 			]
 		},
 		{
 			id: "if_40_nether_lava_laser_drilling",
 			title: "&640. Bonus Fluid Laser Trick: Infinite Lava",
-			description: [
-				"&7Did you know a second &bFluid Laser Base&7 placed in &cThe Nether&7 with an &6Orange Laser Lens&7 (&findustrialforegoing:orange_laser_lens&7) drills infinite &6Lava&7 out of thin air without causing any world block updates?"
-			],
+			description: ["&7Did you know a second &bFluid Laser Base&7 placed in &cThe Nether&7 with an &6Orange Laser Lens&7 drills infinite &6Lava&7 out of thin air without causing any world block updates?"],
 			x: 7.5, y: 13.0,
 			dependencies: ["if_39_extracting_ether_gas"],
 			optional: true,
 			tasks: [ { id: "IFT0000000000065", type: "item", item: "industrialforegoing:orange_laser_lens", count: 1 } ],
-			rewards: [ { id: "IFR0000000000073", type: "xp_levels", xp_levels: 3 } ]
+			rewards: [
+				{ id: "441FA427779AD98F", type: "item", item: "mekanism:ultimate_fluid_tank" },
+				{ id: "4B2044BDF9F74B5D", type: "random", table_id: "tier_4_cosmic" },
+				{ id: "BA1CB9481CE2D7A8", type: "xp_levels", xp_levels: 3 }
+			]
 		},
 		{
 			id: "if_41_supreme_machine_frame",
 			title: "&6&l41. Tier 4: The Supreme Machine Frame (Phase 4)!",
 			description: [
-				"&7Pipe liquid &3Ether Gas&7 directly into your &bDissolution Chamber&7 along with lunar &6Desh Plates&7 to forge the highest tier of Industrial Foregoing chassis: the &6Supreme Machine Frame&7!",
+				"&7Pipe liquid &3Ether Gas&7 into your &bDissolution Chamber&7 along with lunar &6Desh Plates&7 to forge the highest tier chassis: the &6Supreme Machine Frame&7!",
 				"",
-				"&6&lCustom KubeJS Dissolution Chamber Recipe:",
+				"&b&lDissolution Chamber Recipe:",
 				"&8• &dAdvanced Machine Frame &7+ &fPlastic",
-				"&8• &aVibranium Ingots &7(&fallthemodium:vibranium_ingot&7)",
-				"&8• &6Desh Plates &7(&fad_astra:desh_plate&7 from the Moon)",
-				"&8• &3Piped Liquid Ether Gas &7(&findustrialforegoing:ether_gas&7)"
+				"&8• &aVibranium Ingots &7+ &6Desh Plates &7+ &bElite Control Circuit",
+				"&8• &3Fluid Input: &7500 mB &3Ether Gas"
 			],
 			x: 4.0, y: 10.0,
 			size: 1.65,
@@ -906,8 +947,9 @@
 			dependencies: ["if_39_extracting_ether_gas", "p4_moon_desh"],
 			tasks: [ { id: "IFT0000000000066", type: "item", item: "industrialforegoing:machine_frame_supreme", count: 2 } ],
 			rewards: [
-				{ id: "IFR0000000000074", type: "item", item: "industrialforegoing:machine_frame_supreme", count: 2 },
-				{ id: "IFR0000000000075", type: "xp_levels", xp_levels: 6 }
+				{ id: "709B0546E43CADF9", type: "item", item: { id: "industrialforegoing:processing_addon_tier_2", count: 1, components: { "titanium:augments": { Processing: 3.0f } } }, count: 2 },
+				{ id: "F89C02DF1B78B056", type: "random", table_id: "tier_4_cosmic" },
+				{ id: "D3AAEBC9EBDEF746", type: "xp_levels", xp_levels: 6 }
 			]
 		},
 		{
@@ -915,36 +957,43 @@
 			title: "&b41B. 100% Bucket-Free Space Program (Dissolution Chamber!)",
 			description: [
 				"&7In &6Tech, Scales & Rockets&7, the &bDissolution Chamber&7 replaces Ad Astra's deleted Fuel Refinery and Cryo Freezer:",
-				"&81. &6Rocket Fuel (&fad_astra:fuel&6): &7Pipe in &9Liquid Ethylene&7 (from Mekanism Rotary Condensentrator) + &dDragon's Breath&7 + &cFire/Lightning Dragon Blood&7.",
-				"&82. &bCryo Fuel (&fad_astra:cryo_fuel&b): &7Pipe in &bLiquid Starlight&7 (Astral Sorcery) + &bIce Shards&7 + &5Ostrum Dust&7.",
-				"&83. &4Tier 4 Calorite Engine: &7Combine &5Ostrum Plates&7, &cFire &9& Lightning Dragonsteel&7, &bIce Shards&7, and a &6Supreme Machine Frame&7 flooded with &32,000 mB of piped Ether Gas / Cryo Fuel&7!"
+				"&81. &6Rocket Fuel: &7Pipe in &9Liquid Ethylene&7 (from Mekanism Rotary Condensentrator) + &dDragon's Breath&7 + &cFire &9& Lightning Dragon Blood&7 + &2Bio-Fuel&7.",
+				"&82. &bCryo Fuel: &7Pipe in &bLiquid Starlight&7 (Astral Sorcery) + &b4x Ice Shards&7 + &5Ostrum Ingot&7.",
+				"&83. &4Tier 4 Calorite Engine: &7Combine &5Ostrum Plates&7, &cFire &9& Lightning Dragonsteel&7, &bIce Shards&7, and a &6Supreme Machine Frame&7 flooded with &32,000 mB of piped Ether Gas&7!"
 			],
 			x: 4.0, y: 7.0,
 			size: 1.45,
 			shape: "rsquare",
 			dependencies: ["if_41_supreme_machine_frame"],
 			tasks: [ { id: "IFT0000000000067", type: "item", item: "ad_astra:calorite_engine", count: 1 } ],
-			rewards: [ { id: "IFR0000000000076", type: "xp_levels", xp_levels: 5 } ]
+			rewards: [
+				{ id: "996DDCE911BA95FC", type: "item", item: "ad_astra:rocket_fin", count: 4 },
+				{ id: "53FA2D6FDA755385", type: "random", table_id: "tier_4_cosmic" },
+				{ id: "D11B9A7A021EB016", type: "xp_levels", xp_levels: 5 }
+			]
 		},
 		{
 			id: "if_41c_tri_realm_alloy_singularity",
 			title: "&d41C. Phase 7 Synthesis: Tri-Realm Alloy Singularity!",
 			description: [
-				"&7In Phase 7, your &bDissolution Chamber&7 performs the penultimate step of Divine Smithing: synthesizing the &dTri-Realm Alloy Singularity&7 (&fkubejs:tri_realm_alloy_singularity&7)!",
+				"&7In Phase 7, your &bDissolution Chamber&7 performs the penultimate step of Divine Smithing: synthesizing the &dTri-Realm Alloy Singularity&7!",
 				"",
-				"&6&lDissolution Chamber Recipe:",
-				"&8• &7All 3 Dual ATM Alloys (&6Allthemodium-Vibranium&7, &aVibranium-Unobtainium&7, &dUnobtainium-Allthemodium&7)",
-				"&8• &dPellet of Antimatter &7(Mekanism) & &aEntro Ingot &7(ExtendedAE)",
-				"&8• &6The Allthemodium Carrot &7(Delight)",
-				"&8• &4Witherite Ingot &7(The Harbinger) & &dCataclysmic Flux",
-				"&8• &3Piped Liquid Input: &32,000 mB of Ether Gas&7!"
+				"&b&lDissolution Chamber Recipe:",
+				"&8• &7All 3 Dual Alloys (&6Vibranium-Allthemodium&7, &aUnobtainium-Vibranium&7, &dUnobtainium-Allthemodium&7)",
+				"&8• &dPellet of Antimatter &7+ &aEntro Ingot",
+				"&8• &6The Allthemodium Carrot &7+ &4Witherite Ingot &7+ &dCataclysmic Flux",
+				"&8• &3Fluid Input: &72,000 mB &3Ether Gas"
 			],
 			x: 1.0, y: 7.0,
 			size: 1.5,
 			shape: "hexagon",
 			dependencies: ["if_41b_bucket_free_aerospace_synthesis"],
 			tasks: [ { id: "IFT0000000000068", type: "item", item: "kubejs:tri_realm_alloy_singularity", count: 1 } ],
-			rewards: [ { id: "IFR0000000000077", type: "xp_levels", xp_levels: 8 } ]
+			rewards: [
+				{ id: "34604F7C58243770", type: "item", item: "apotheosis:godforged_pearl", count: 2 },
+				{ id: "72706DF62F5C3A8D", type: "random", table_id: "tier_7_endgame" },
+				{ id: "FC6A6E9670F888C2", type: "xp_levels", xp_levels: 8 }
+			]
 		},
 		{
 			id: "if_42_mycelial_generators_set1",
@@ -966,7 +1015,11 @@
 				{ id: "IFT0000000000076", type: "item", item: "industrialforegoing:mycelial_potion", count: 1 },
 				{ id: "IFT0000000000077", type: "item", item: "industrialforegoing:mycelial_disenchantment", count: 1 }
 			],
-			rewards: [ { id: "IFR0000000000080", type: "xp_levels", xp_levels: 4 } ]
+			rewards: [
+				{ id: "32C15A11E6AD5198", type: "random", table_id: "delight_feast" },
+				{ id: "584D91D88DEF3DF9", type: "random", table_id: "tier_5_cataclysm" },
+				{ id: "ED26AD9E8BEAC303", type: "xp_levels", xp_levels: 4 }
+			]
 		},
 		{
 			id: "if_43_mycelial_generators_set2",
@@ -986,7 +1039,11 @@
 				{ id: "IFT0000000000080", type: "item", item: "industrialforegoing:mycelial_frosty", count: 1 },
 				{ id: "IFT0000000000081", type: "item", item: "industrialforegoing:mycelial_halitosis", count: 1 }
 			],
-			rewards: [ { id: "IFR0000000000081", type: "xp_levels", xp_levels: 4 } ]
+			rewards: [
+				{ id: "27D67BC7FFBE9093", type: "item", item: "minecraft:ender_pearl", count: 16 },
+				{ id: "DC2589A8B3F13907", type: "random", table_id: "tier_5_cataclysm" },
+				{ id: "D439DF39A302DE45", type: "xp_levels", xp_levels: 4 }
+			]
 		},
 		{
 			id: "if_44_mycelial_generators_set3",
@@ -1006,7 +1063,11 @@
 				{ id: "IFT0000000000084", type: "item", item: "industrialforegoing:mycelial_netherstar", count: 1 },
 				{ id: "IFT0000000000085", type: "item", item: "industrialforegoing:mycelial_death", count: 1 }
 			],
-			rewards: [ { id: "IFR0000000000082", type: "xp_levels", xp_levels: 4 } ]
+			rewards: [
+				{ id: "5200FC30AED8EA73", type: "item", item: "minecraft:nether_star" },
+				{ id: "04FB8D4DEA5B06B1", type: "random", table_id: "tier_5_cataclysm" },
+				{ id: "134EB40E92C21E4A", type: "xp_levels", xp_levels: 4 }
+			]
 		},
 		{
 			id: "if_45_mycelial_generators_set4_reactor",
@@ -1015,7 +1076,7 @@
 				"&8• &cRocket Mycelial: &7Consumes Firework Rockets.",
 				"&8• &4Crimed Mycelial: &7Consumes Nether Wart + Warped/Crimson Fungi.",
 				"&8• &6Meatallurgic Mycelial: &7Consumes Liquid Meat + any Metal Ingot.",
-				"&8• &dThe Mycelial Reactor (&findustrialforegoing:mycelial_reactor&7): &7Produces a staggering &a25,000,000 FE/t&7 when all 16 Mycelial Generators around it are actively producing power at the same time!",
+				"&8• &dThe Mycelial Reactor: &7Produces a staggering &a25,000,000 FE/t&7 when all 16 Mycelial Generators around it are actively producing power at the same time!",
 				"",
 				"&eCrucial Tip – Drain Every Buffer:",
 				"&7A Mycelial Generator that fills its internal energy buffer counts as idle and stops the Mycelial Reactor! Constantly drain power out of all 16 generators into a high-capacity buffer like your &aMekanism Induction Matrix&7!"
@@ -1031,22 +1092,25 @@
 				{ id: "IFT0000000000088", type: "item", item: "industrialforegoing:mycelial_meatallurgic", count: 1 },
 				{ id: "IFT0000000000089", type: "item", item: "industrialforegoing:mycelial_reactor", count: 1 }
 			],
-			rewards: [ { id: "IFR0000000000083", type: "xp_levels", xp_levels: 8 } ]
+			rewards: [
+				{ id: "8A8F821BBDF9CEFC", type: "item", item: "mekanism_extras:cosmic_universal_cable", count: 16 },
+				{ id: "A4F19EB270309F15", type: "random", table_id: "tier_7_endgame" },
+				{ id: "C9AED63757B813C2", type: "xp_levels", xp_levels: 8 }
+			]
 		},
 		{
 			id: "if_46_ore_laser_base_unlock",
 			title: "&6&l46. The Endgame Quarry: Ore Laser Base (Phase 7 Finale!)",
 			description: [
-				"&7In Phase 7, after synthesizing &dAntimatter&7 and slaying &4The Harbinger&7, you unlock the ultimate mining machine in the modpack: the &6Ore Laser Base&7 (&findustrialforegoing:ore_laser_base&7)!",
+				"&7In Phase 7, after synthesizing &dAntimatter&7 and slaying &4The Harbinger&7, you unlock the ultimate void quarry: the &6Ore Laser Base&7!",
 				"",
-				"&6&lCustom KubeJS Recipe:",
-				"&8• &eMekanism Digital Miner &7(from Phase 1B)",
-				"&8• &6Supreme Machine Frame &7(from Phase 4)",
-				"&8• &fAstral Sorcery Glass Lenses &7(&fastralsorcery:glass_lens&7)",
-				"&8• &dUnobtainium Ingots&7, &4Witherite Ingot &7& &dPellet of Antimatter&7!",
+				"&6&lPack Recipe:",
+				"&8• &eMekanism Digital Miner &7+ &6Supreme Machine Frame",
+				"&8• &fAstral Sorcery Glass Lenses",
+				"&8• &dUnobtainium Ingots &7+ &4Witherite Ingot &7+ &dPellet of Antimatter",
 				"",
 				"&a&lHow Lenses & Weights Work:",
-				"&7The Ore Laser Base generates ores out of thin air when powered by surrounding &bLaser Drills&7! Each colored &bLaser Lens&7 biases the output toward certain ores, and stacking multiple lenses of one color raises the odds of that ore (while mixing colors produces a broad spread of Overworld, Nether, Space, and Divine ores at once)!"
+				"&7Powered &bLaser Drills&7 aim into the Ore Laser Base to conjure ores from thin air. Colored &bLaser Lenses&7 bias the ore table—stack one color for targeted mining (e.g., &dMagenta&7 for Unobtainium, &aLime&7 for Vibranium, &eYellow&7 for Allthemodium) or mix colors for everything at once!"
 			],
 			x: 0.0, y: 10.0,
 			size: 1.75,
@@ -1062,51 +1126,55 @@
 		{
 			id: "if_47_laser_lens_white_gray",
 			title: "&f47. Laser Lenses: White & Light Gray (Iron, Osmium & Quartz)",
-			description: [
-				"&7Craft &fWhite&7 (&findustrialforegoing:white_laser_lens&7) and &7Light Gray Laser Lenses&7 (&findustrialforegoing:light_gray_laser_lens&7) to bias your Ore Laser Base toward Iron, Osmium, Tin, and Nether Quartz!"
-			],
+			description: ["&7Craft &fWhite&7 and &7Light Gray Laser Lenses&7 to bias your Ore Laser Base toward Iron, Osmium, Tin, and Nether Quartz!"],
 			x: 0.0, y: 19.0,
 			dependencies: ["if_46_ore_laser_base_unlock"],
 			tasks: [
 				{ id: "IFT0000000000091", type: "item", item: "industrialforegoing:white_laser_lens", count: 1 },
 				{ id: "IFT0000000000092", type: "item", item: "industrialforegoing:light_gray_laser_lens", count: 1 }
 			],
-			rewards: [ { id: "IFR0000000000087", type: "xp_levels", xp_levels: 3 } ]
+			rewards: [
+				{ id: "2B83C89D5B792182", type: "item", item: "mekanism:ingot_osmium", count: 16 },
+				{ id: "BCB57FEBB4CB2324", type: "random", table_id: "tier_7_endgame" },
+				{ id: "36CF3A30FCF790E5", type: "xp_levels", xp_levels: 3 }
+			]
 		},
 		{
 			id: "if_48_laser_lens_yellow_orange",
 			title: "&e48. Laser Lenses: Yellow & Orange (Gold, Desh & Allthemodium!)",
-			description: [
-				"&7Craft &eYellow&7 (&findustrialforegoing:yellow_laser_lens&7) and &6Orange Laser Lenses&7 (&findustrialforegoing:orange_laser_lens&7) to bias your Ore Laser Base toward Gold, Copper, Glowstone, &6Desh&7, and &6Allthemodium&7!"
-			],
+			description: ["&7Craft &eYellow&7 and &6Orange Laser Lenses&7 to bias your Ore Laser Base toward Gold, Copper, Glowstone, &6Desh&7, and &6Allthemodium&7!"],
 			x: 3.0, y: 19.0,
 			dependencies: ["if_47_laser_lens_white_gray"],
 			tasks: [
 				{ id: "IFT0000000000093", type: "item", item: "industrialforegoing:yellow_laser_lens", count: 1 },
 				{ id: "IFT0000000000094", type: "item", item: "industrialforegoing:orange_laser_lens", count: 1 }
 			],
-			rewards: [ { id: "IFR0000000000088", type: "xp_levels", xp_levels: 3 } ]
+			rewards: [
+				{ id: "32A6923B507922FA", type: "item", item: "allthemodium:allthemodium_ingot", count: 2 },
+				{ id: "CF75BABCF0763C57", type: "random", table_id: "tier_7_endgame" },
+				{ id: "D0AC6790A30DC09A", type: "xp_levels", xp_levels: 3 }
+			]
 		},
 		{
 			id: "if_49_laser_lens_red_brown",
 			title: "&c49. Laser Lenses: Red & Brown (Redstone, Debris & Calorite!)",
-			description: [
-				"&7Craft &cRed&7 (&findustrialforegoing:red_laser_lens&7) and &6Brown Laser Lenses&7 (&findustrialforegoing:brown_laser_lens&7) to bias your Ore Laser Base toward Redstone, &8Ancient Debris&7, &5Ostrum&7, and &4Calorite&7!"
-			],
+			description: ["&7Craft &cRed&7 and &6Brown Laser Lenses&7 to bias your Ore Laser Base toward Redstone, &8Ancient Debris&7, &5Ostrum&7, and &4Calorite&7!"],
 			x: 6.0, y: 19.0,
 			dependencies: ["if_48_laser_lens_yellow_orange"],
 			tasks: [
 				{ id: "IFT0000000000095", type: "item", item: "industrialforegoing:red_laser_lens", count: 1 },
 				{ id: "IFT0000000000096", type: "item", item: "industrialforegoing:brown_laser_lens", count: 1 }
 			],
-			rewards: [ { id: "IFR0000000000089", type: "xp_levels", xp_levels: 4 } ]
+			rewards: [
+				{ id: "A5471BFC6F3EDE1C", type: "item", item: "ad_astra:calorite_ingot", count: 4 },
+				{ id: "236479D1F96703B8", type: "random", table_id: "tier_7_endgame" },
+				{ id: "037CD0BD7D1C78D1", type: "xp_levels", xp_levels: 4 }
+			]
 		},
 		{
 			id: "if_50_laser_lens_lightblue_cyan_blue",
 			title: "&b50. Laser Lenses: Light Blue, Cyan & Blue (Diamonds, Lapis & Fluorite)",
-			description: [
-				"&7Craft &bLight Blue&7 (&findustrialforegoing:light_blue_laser_lens&7), &3Cyan&7 (&findustrialforegoing:cyan_laser_lens&7), and &9Blue Laser Lenses&7 (&findustrialforegoing:blue_laser_lens&7) to bias your Ore Laser Base toward Diamonds, Lapis Lazuli, Fluorite, and Certus/Aquamarine!"
-			],
+			description: ["&7Craft &bLight Blue&7, &3Cyan&7, and &9Blue Laser Lenses&7 to bias your Ore Laser Base toward Diamonds, Lapis Lazuli, Fluorite, and Certus/Aquamarine!"],
 			x: 9.0, y: 19.0,
 			dependencies: ["if_49_laser_lens_red_brown"],
 			tasks: [
@@ -1114,42 +1182,48 @@
 				{ id: "IFT0000000000098", type: "item", item: "industrialforegoing:cyan_laser_lens", count: 1 },
 				{ id: "IFT0000000000099", type: "item", item: "industrialforegoing:blue_laser_lens", count: 1 }
 			],
-			rewards: [ { id: "IFR0000000000090", type: "xp_levels", xp_levels: 4 } ]
+			rewards: [
+				{ id: "FFB845189F1A1BCD", type: "item", item: "mekanism:fluorite_gem", count: 32 },
+				{ id: "681FAA724A00887A", type: "random", table_id: "tier_7_endgame" },
+				{ id: "23870C51169F747A", type: "xp_levels", xp_levels: 4 }
+			]
 		},
 		{
 			id: "if_51_laser_lens_lime_green",
 			title: "&a51. Laser Lenses: Lime & Green (Uranium, Emeralds & Vibranium!)",
-			description: [
-				"&7Craft &aLime&7 (&findustrialforegoing:lime_laser_lens&7) and &2Green Laser Lenses&7 (&findustrialforegoing:green_laser_lens&7) to bias your Ore Laser Base toward Uranium, Emeralds, and &aVibranium&7!"
-			],
+			description: ["&7Craft &aLime&7 and &2Green Laser Lenses&7 to bias your Ore Laser Base toward Uranium, Emeralds, and &aVibranium&7!"],
 			x: 12.0, y: 19.0,
 			dependencies: ["if_50_laser_lens_lightblue_cyan_blue"],
 			tasks: [
 				{ id: "IFT0000000000100", type: "item", item: "industrialforegoing:lime_laser_lens", count: 1 },
 				{ id: "IFT0000000000101", type: "item", item: "industrialforegoing:green_laser_lens", count: 1 }
 			],
-			rewards: [ { id: "IFR0000000000091", type: "xp_levels", xp_levels: 4 } ]
+			rewards: [
+				{ id: "C96003345D69154B", type: "item", item: "allthemodium:vibranium_nugget", count: 9 },
+				{ id: "4D9A022426D49485", type: "random", table_id: "tier_7_endgame" },
+				{ id: "ED007F42906EFB3B", type: "xp_levels", xp_levels: 4 }
+			]
 		},
 		{
 			id: "if_52_laser_lens_magenta_purple",
 			title: "&d52. Laser Lenses: Magenta & Purple (Unobtainium!)",
-			description: [
-				"&7Craft &dMagenta&7 (&findustrialforegoing:magenta_laser_lens&7) and &5Purple Laser Lenses&7 (&findustrialforegoing:purple_laser_lens&7) to bias your Ore Laser Base toward &dUnobtainium&7!"
-			],
+			description: ["&7Craft &dMagenta&7 and &5Purple Laser Lenses&7 to bias your Ore Laser Base toward &dUnobtainium&7!"],
 			x: 15.0, y: 19.0,
 			dependencies: ["if_51_laser_lens_lime_green"],
 			tasks: [
 				{ id: "IFT0000000000102", type: "item", item: "industrialforegoing:magenta_laser_lens", count: 1 },
 				{ id: "IFT0000000000103", type: "item", item: "industrialforegoing:purple_laser_lens", count: 1 }
 			],
-			rewards: [ { id: "IFR0000000000092", type: "xp_levels", xp_levels: 5 } ]
+			rewards: [
+				{ id: "53CC506FA446F3DD", type: "item", item: "allthemodium:unobtainium_ingot", count: 2 },
+				{ id: "FCCF1BDF8C2C972C", type: "random", table_id: "tier_7_endgame" },
+				{ id: "D6669D9ECB05E0B5", type: "xp_levels", xp_levels: 5 }
+			]
 		},
 		{
 			id: "if_53_max_laser_drill_array",
 			title: "&653. The 32-Drill Overdrive Array",
-			description: [
-				"&7Want your Ore Laser Base to generate dozens of ores per second? Surround it with &b32x Laser Drills&7 (stacked around its 3x3x3 neighborhood) and use your &bMachine Settings Copier&7 to clone &cSpeed Addon Tier 2&7 and &bProcessing Addon Tier 2&7 into every drill!"
-			],
+			description: ["&7Want your Ore Laser Base to generate dozens of ores per second? Surround it with &b32x Laser Drills&7 (stacked around its 3x3x3 neighborhood) and use your &bMachine Settings Copier&7 to clone &cSpeed Addon Tier 2&7 and &bProcessing Addon Tier 2&7 into every drill!"],
 			x: 18.0, y: 19.0,
 			dependencies: ["if_52_laser_lens_magenta_purple"],
 			tasks: [
@@ -1172,15 +1246,16 @@
 				}
 			],
 			rewards: [
-				{ id: "IFR0000000000093", type: "item", item: "industrialforegoing:laser_drill", count: 8 },
-				{ id: "IFR0000000000094", type: "xp_levels", xp_levels: 6 }
+				{ id: "F5A875F86D5D4D8F", type: "item", item: { id: "industrialforegoing:efficiency_addon_tier_2", count: 1, components: { "titanium:augments": { Efficiency: 0.8f } } }, count: 4 },
+				{ id: "915EA2EDC7A2DC43", type: "random", table_id: "tier_7_endgame" },
+				{ id: "6800763A94797D53", type: "xp_levels", xp_levels: 6 }
 			]
 		},
 		{
 			id: "if_54_conveyor_belts_upgrades",
 			title: "&854. Industrial Conveyor Belts (Glowstone & Plastic Upgrades)",
 			description: [
-				"&7Conveyors (&findustrialforegoing:conveyor&7) move items, entities, and fluids horizontally across the ground!",
+				"&7Conveyors move items, entities, and fluids horizontally across the ground!",
 				"",
 				"&ePro Tips:",
 				"&8• &eGlowstone Upgrade: &7Dyeing/upgrading a Conveyor with Glowstone makes items and mobs travel much faster!",
@@ -1191,13 +1266,17 @@
 			dependencies: ["if_05_dry_rubber_and_plastic"],
 			optional: true,
 			tasks: [ { id: "IFT0000000000107", type: "item", item: "industrialforegoing:conveyor", count: 16 } ],
-			rewards: [ { id: "IFR0000000000095", type: "xp_levels", xp_levels: 2 } ]
+			rewards: [
+				{ id: "1E51290847F6989B", type: "item", item: "industrialforegoing:plastic", count: 16 },
+				{ id: "D0BA3F5EF79ED475", type: "random", table_id: "tier_0_starter" },
+				{ id: "D45D6DDC7BCBA768", type: "xp_levels", xp_levels: 2 }
+			]
 		},
 		{
 			id: "if_55_transporters_world",
 			title: "&b55. Item & Fluid Transporters (1-Item Regulation)",
 			description: [
-				"&7Craft &bItem Transporters&7 (&findustrialforegoing:item_transporter_type&7) and &9Fluid Transporters&7 (&findustrialforegoing:fluid_transporter_type&7)—they push items or fluids across a 1-block gap!",
+				"&7Craft &bItem Transporters&7 and &9Fluid Transporters&7—they push items or fluids across a 1-block gap!",
 				"",
 				"&eDissolution Chamber Trick: &7An Item Transporter set to a &eregulation limit of 1&7 forces exactly 1 item into each locked slot of a Dissolution Chamber so stacks never jam!"
 			],
@@ -1208,26 +1287,30 @@
 				{ id: "IFT0000000000108", type: "item", item: "industrialforegoing:item_transporter_type", count: 2 },
 				{ id: "IFT0000000000109", type: "item", item: "industrialforegoing:fluid_transporter_type", count: 2 }
 			],
-			rewards: [ { id: "IFR0000000000096", type: "xp_levels", xp_levels: 3 } ]
+			rewards: [
+				{ id: "6BA01495ABECC566", type: "item", item: "industrialforegoing:plastic", count: 16 },
+				{ id: "24C1D9B461F8F7BE", type: "random", table_id: "tier_1_twilight" },
+				{ id: "9BF2E4C18D894739", type: "xp_levels", xp_levels: 3 }
+			]
 		},
 		{
 			id: "if_56_fluid_sieving_essence",
 			title: "&a56. Liquid Essence & Loot Filtering",
-			description: [
-				"&7Have excess green &aEssence&7 from your Mob Crusher or Resourceful Furnace? Bucket or pipe it into your AE2 network or use an &bEnchantment Sorter&7 to filter enchanted mob-farm drops!"
-			],
+			description: ["&7Have excess green &aEssence&7 from your Mob Crusher or Resourceful Furnace? Bucket or pipe it into your AE2 network or use an &bEnchantment Sorter&7 to filter enchanted mob-farm drops!"],
 			x: 19.5, y: 13.0,
 			dependencies: ["if_20_mob_crusher_essence"],
 			optional: true,
 			tasks: [ { id: "IFT0000000000110", type: "item", item: "industrialforegoing:essence_bucket", count: 1 } ],
-			rewards: [ { id: "IFR0000000000097", type: "xp_levels", xp_levels: 3 } ]
+			rewards: [
+				{ id: "1F5573916CBCEFCD", type: "item", item: "minecraft:experience_bottle", count: 32 },
+				{ id: "FD5C9301D253703E", type: "random", table_id: "tier_1_twilight" },
+				{ id: "8B4CE9180D788735", type: "xp_levels", xp_levels: 3 }
+			]
 		},
 		{
 			id: "if_57_all_four_frames_mastered",
 			title: "&657. The Four Pillars of Bio-Tech: All 4 Machine Frames",
-			description: [
-				"&7Hold all four tiers of Industrial Foregoing Machine Frames—&aPity&7, &bSimple&7, &dAdvanced&7, and &6Supreme&7—symbolizing your journey from Phase 0 tree-tapping to Phase 4 Wither-milking!"
-			],
+			description: ["&7Hold all four tiers of Industrial Foregoing Machine Frames—&aPity&7, &bSimple&7, &dAdvanced&7, and &6Supreme&7—symbolizing your journey from Phase 0 tree-tapping to Phase 4 Wither-milking!"],
 			x: 25.5, y: 16.0,
 			size: 1.4,
 			shape: "hexagon",
@@ -1244,8 +1327,9 @@
 				{ id: "IFT0000000000114", type: "item", item: "industrialforegoing:machine_frame_supreme", count: 1 }
 			],
 			rewards: [
-				{ id: "IFR0000000000098", type: "item", item: "industrialforegoing:machine_frame_supreme", count: 2 },
-				{ id: "IFR0000000000099", type: "xp_levels", xp_levels: 6 }
+				{ id: "A46A6D7A9FF63D63", type: "item", item: { id: "industrialforegoing:processing_addon_tier_2", count: 1, components: { "titanium:augments": { Processing: 3.0f } } }, count: 4 },
+				{ id: "DADC50D53C39581C", type: "random", table_id: "tier_5_cataclysm" },
+				{ id: "EDB4023A67964A4A", type: "xp_levels", xp_levels: 6 }
 			]
 		},
 		{
@@ -1271,13 +1355,10 @@
 				{ id: "IFT0000000000116", type: "item", item: "kubejs:tri_realm_alloy_singularity", count: 1 }
 			],
 			rewards: [
-				{
-					id: "IFR0000000000100",
-					type: "toast",
-					title: "Bio-Tech Quests Mastered!",
-					description: "You are a Grand Bio-Engineer of Industrial Foregoing!"
-				},
-				{ id: "IFR0000000000101", type: "xp_levels", xp_levels: 20 }
+				{ id: "ECE4AE050707B421", type: "item", item: "apotheosis:godforged_pearl", count: 3 },
+				{ id: "8852B279EC3A7557", type: "random", table_id: "tier_7_endgame" },
+				{ id: "51FB07445E28B606", type: "toast", title: "Bio-Tech Quests Mastered!", description: "You are a Grand Bio-Engineer of Industrial Foregoing!" },
+				{ id: "D3F92A019C6FEF7B", type: "xp_levels", xp_levels: 20 }
 			]
 		}
 	]

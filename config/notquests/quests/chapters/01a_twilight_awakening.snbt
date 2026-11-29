@@ -95,7 +95,7 @@
 			description: [
 				"&7Notice those massive dome-shaped hills dotting the forest? Those are &6Hollow Hills&7!",
 				"",
-				"&7Inside, ratusan of stalactites hang from the ceiling made of Iron, Gold, Redstone, Diamond, and Emerald ores—along with chests containing &aLive Roots&7 for &2Ironwood&7!"
+				"&7Inside, hundreds of stalactites hang from the ceiling made of Iron, Gold, Redstone, Diamond, and Emerald ores—along with chests containing &aLive Roots&7 for &2Ironwood&7!"
 			],
 			x: 2.5, y: -2.0,
 			dependencies: ["B6D835A0B7D747DF"],
@@ -104,7 +104,7 @@
 				{ id: "P1AT000000000004", type: "item", item: "twilightforest:ironwood_ingot", count: 4 }
 			],
 			rewards: [
-				{ id: "P1AR000000000005", type: "item", item: "twilightforest:ironwood_ingot", count: 4 },
+				{ id: "P1AR000000000005", type: "random", table_id: "tier_1_twilight" },
 				{ id: "P1AR000000000006", type: "xp", xp: 100 }
 			]
 		},
@@ -132,7 +132,7 @@
 				"",
 				"&eCombat Tip: &7Block its charge attack with a &fShield&7 at the right moment to stun it and deal massive counter-damage!",
 				"",
-				"&aImportant: &7Kill multiple Nagas if you can! You will need plenty of &aNaga Scales&7 for Basic Tier Installers, Simple Machine Frames, your Jetpack, Nature's Compass, and Enchanting Shelves. (&2Naga Scale Armor&7 is also unlocked as an optional early-game stepping stone before Netherite!)."
+				"&aImportant: &7Kill multiple Nagas if you can! You will need plenty of &aNaga Scales&7 for Basic Tier Installers, your Jetpack, Nature's Compass, Enchanting Shelves, and Phase 1B Simple Machine Frames. (&2Naga Scale Armor&7 is also unlocked as an optional early-game stepping stone before Netherite!)."
 			],
 			x: 8.0, y: 0.0,
 			size: 1.5,
@@ -143,7 +143,7 @@
 				{ id: "BC45C57E42B8395B", type: "item", item: "twilightforest:naga_scale", count: 8 }
 			],
 			rewards: [
-				{ id: "DB542A35B9994236", type: "item", item: "twilightforest:naga_scale", count: 6 },
+				{ id: "DB542A35B9994236", type: "item", item: "mekanism:basic_control_circuit", count: 4 },
 				{ id: "04B4BA6D0700389D", type: "random", table_id: "tier_1_twilight" },
 				{ id: "2350E756BD550D65", type: "xp_levels", xp_levels: 3 }
 			]
@@ -254,7 +254,7 @@
 			dependencies: ["p1a_slay_naga"],
 			tasks: [ { id: "568585828668FBA6", type: "item", item: "mekanism:basic_tier_installer", count: 2 } ],
 			rewards: [
-				{ id: "783B20B07B0C1F30", type: "item", item: "mekanism:basic_tier_installer", count: 2 },
+				{ id: "783B20B07B0C1F30", type: "item", item: "mekanism:upgrade_energy", count: 4 },
 				{ id: "C14CD9EE12CD2190", type: "item", item: "mekanism:upgrade_speed", count: 4 },
 				{ id: "C550D13B4BD2B3D1", type: "xp_levels", xp_levels: 3 }
 			]
@@ -337,9 +337,9 @@
 		},
 		{
 			id: "P1AQ000000000009",
-			title: "&aBasic Purifying Factory & Gas Upgrades",
+			title: "&aBasic Purifying Factory & Chemical Upgrades",
 			description: [
-				"&7Apply a Basic Tier Installer to your Purification Chamber to turn it into a &a3-Slot Basic Purifying Factory&7, and install &eGas Upgrades&7 to dramatically reduce its Oxygen consumption!"
+				"&7Apply a Basic Tier Installer to your Purification Chamber to turn it into a &a3-Slot Basic Purifying Factory&7, and install &eChemical Upgrades&7 to dramatically reduce its Oxygen consumption!"
 			],
 			x: 12.5, y: -5.0,
 			dependencies: ["E76C5015D51500E2"],
@@ -349,7 +349,7 @@
 				{ id: "P1AT000000000014", type: "item", item: "mekanism:upgrade_chemical", count: 4 }
 			],
 			rewards: [
-				{ id: "P1AR000000000017", type: "item", item: "mekanism:upgrade_chemical", count: 4 },
+				{ id: "P1AR000000000017", type: "random", table_id: "mekanism_engineering" },
 				{ id: "P1AR000000000018", type: "xp", xp: 150 }
 			]
 		},
@@ -369,7 +369,7 @@
 			dependencies: ["p1a_welcome_twilight"],
 			tasks: [ { id: "2EB97B68CE5CCE31", type: "item", item: "astralsorcery:aquamarine", count: 16 } ],
 			rewards: [
-				{ id: "E5EA705F4ECBD228", type: "item", item: "astralsorcery:aquamarine", count: 12 },
+				{ id: "E5EA705F4ECBD228", type: "item", item: "minecraft:gold_ingot", count: 6 },
 				{ id: "08D176CAAC7425BE", type: "xp", xp: 100 }
 			]
 		},
@@ -379,13 +379,13 @@
 			description: [
 				"&7Gather plenty of &fRaw Marble&7 and &8Sooty Marble&7 (crafted from Marble and Coal)!",
 				"",
-				"&7Your future Starlight, Celestial, Attunement, and Iridescent Altars will require hundreds of Marble Bricks, Pillars, Chiseled Marble, and Sooty Marble blocks."
+				"&7Your future Resonating Crafting Table, Luminous Crafting Altar, Attunement Altar, and Iridescent Crafting Altar will require hundreds of Marble Bricks, Pillars, Chiseled Marble, and Sooty Marble blocks."
 			],
 			x: 0.0, y: 4.0,
 			dependencies: ["073FFF5F68D7572A"],
 			tasks: [ { id: "P1AT000000000015", type: "item", item: "astralsorcery:marble_raw", count: 32 } ],
 			rewards: [
-				{ id: "P1AR000000000019", type: "item", item: "astralsorcery:marble_raw", count: 32 },
+				{ id: "P1AR000000000019", type: "item", item: "astralsorcery:sooty_marble_raw", count: 16 },
 				{ id: "P1AR000000000020", type: "xp", xp: 75 }
 			]
 		},
@@ -447,7 +447,7 @@
 			optional: true,
 			tasks: [ { id: "P1AT000000000016", type: "item", item: "astralsorcery:illumination_powder", count: 8 } ],
 			rewards: [
-				{ id: "P1AR000000000021", type: "item", item: "astralsorcery:illumination_powder", count: 8 },
+				{ id: "P1AR000000000021", type: "item", item: "astralsorcery:nocturnal_powder", count: 4 },
 				{ id: "P1AR000000000022", type: "xp", xp: 100 }
 			]
 		},
@@ -490,7 +490,7 @@
 			dependencies: ["9EC4475F9EC9F97D"],
 			tasks: [ { id: "P1AT000000000017", type: "item", item: "astralsorcery:glass_lens", count: 4 } ],
 			rewards: [
-				{ id: "P1AR000000000023", type: "item", item: "astralsorcery:glass_lens", count: 2 },
+				{ id: "P1AR000000000023", type: "random", table_id: "astral_starlight" },
 				{ id: "P1AR000000000024", type: "xp", xp: 125 }
 			]
 		},
@@ -521,7 +521,7 @@
 			optional: true,
 			tasks: [ { id: "P1AT000000000018", type: "item", item: "apothic_enchanting:infused_hellshelf", count: 1 } ],
 			rewards: [
-				{ id: "P1AR000000000025", type: "item", item: "apothic_enchanting:infused_hellshelf" },
+				{ id: "P1AR000000000025", type: "random", table_id: "apothic_arcana" },
 				{ id: "P1AR000000000026", type: "xp_levels", xp_levels: 2 }
 			]
 		},
@@ -538,7 +538,7 @@
 			dependencies: ["23A3351B690B4B9E"],
 			tasks: [ { id: "FBA5115EEDE6B6F6", type: "item", item: "apothic_enchanting:seashelf", count: 2 } ],
 			rewards: [
-				{ id: "32837A780BE00C66", type: "item", item: "apothic_enchanting:seashelf" },
+				{ id: "32837A780BE00C66", type: "item", item: "apothic_enchanting:scrap_tome", count: 2 },
 				{ id: "7E72B47D78D6F04F", type: "xp_levels", xp_levels: 3 }
 			]
 		},
@@ -558,26 +558,26 @@
 				{ id: "P1AT000000000020", type: "item", item: "apothic_enchanting:library", count: 1 }
 			],
 			rewards: [
-				{ id: "P1AR000000000027", type: "item", item: "apothic_enchanting:infused_seashelf" },
+				{ id: "P1AR000000000027", type: "item", item: "minecraft:experience_bottle", count: 16 },
 				{ id: "P1AR000000000028", type: "xp_levels", xp_levels: 2 }
 			]
 		},
 		{
 			id: "P1AQ000000000015",
-			title: "&dApotheosis Reforging & Gem Sockets",
+			title: "&dApotheosis World Tiers & Gem Dust",
 			description: [
-				"&7Remember that your &bSacred Armor & Weapons&7 retain all &dApotheosis Gems&7 and &6Affixes&7 across every single Smithing Table upgrade from Diamond to Unobtainium/ATM Alloy!",
+				"&7Your &bSacred Armor & Weapons&7 retain all &dApotheosis Gems&7 and &6Affixes&7 across every single Smithing Table upgrade from Diamond to Unobtainium/ATM Alloy!",
 				"",
-				"&7Build a &8Salvaging Table&7, &6Reforging Table&7, and &bGem Cutting Table&7 to socket high-tier Gems into your gear early!"
+				"&6&lPhase-Scaled Apotheosis Progression:",
+				"&7In this pack, Apotheosis scales alongside the storyline so you never trivialize bosses early. Drop a vanilla &fAnvil&7 onto unwanted Gems to crush them into &bGem Dust&7 now—then unlock &7Salvaging & Frontier&7 in Phase 1B, &eSimple Reforging&7 in Phase 2, &bGem Cutting & Ascent&7 in Phase 3, &6Mythic Reforging & Summit&7 in Phase 5, and &dAugmenting & Creative Flight&7 in Phase 7!"
 			],
-			x: 12.5, y: 4.0,
+			x: 12.5, y: 5.75,
 			dependencies: ["5B1FB8CCA9458D02"],
 			tasks: [
-				{ id: "P1AT000000000021", type: "item", item: "apotheosis:salvaging_table", count: 1 },
-				{ id: "P1AT000000000022", type: "item", item: "apotheosis:reforging_table", count: 1 }
+				{ id: "P1AT000000000021", type: "item", item: "apotheosis:gem_dust", count: 4 }
 			],
 			rewards: [
-				{ id: "P1AR000000000029", type: "item", item: "apotheosis:gem_dust", count: 4 },
+				{ id: "P1AR000000000029", type: "random", table_id: "apothic_arcana" },
 				{ id: "P1AR000000000030", type: "xp_levels", xp_levels: 2 }
 			]
 		},
@@ -649,7 +649,7 @@
 			optional: true,
 			tasks: [ { id: "P1AT000000000025", type: "item", item: "twilightforest:steeleaf_ingot", count: 8 } ],
 			rewards: [
-				{ id: "P1AR000000000033", type: "item", item: "twilightforest:steeleaf_ingot", count: 8 },
+				{ id: "P1AR000000000033", type: "item", item: "minecraft:book", count: 8 },
 				{ id: "P1AR000000000034", type: "xp", xp: 100 }
 			]
 		},
@@ -755,7 +755,7 @@
 			description: [
 				"&7Want extra protection while flying? Combine your Mekanism Jetpack with Steel Dust and Bronze/Diamonds to upgrade it into an &6Armored Jetpack&7!",
 				"",
-				"&cNote: &7Keep a regular Jetpack or craft a spare later—you will need a Mekanism Jetpack in Phase 7 to forge the &eAngel Ring&7!"
+				"&aTip: &7Your Jetpack fits inside your Curios Back slot so you can fly freely until you unlock true Mythic &eCreative Flight&7 via Apotheosis in the endgame!"
 			],
 			x: 20.5, y: 2.0,
 			dependencies: ["p1a_jetpack"],

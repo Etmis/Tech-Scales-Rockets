@@ -47,7 +47,7 @@ ServerEvents.tags('entity_type', event => {
 })
 
 // ============================================================================
-// 2. OCHRANA UNOBTAINIA PŘED AUTO-SMELT, IF WASHING A MEKANISM 2x-5x LINKOU
+// 2. OCHRANA UNOBTAINIA + GASTRONOMICKÉ TAGY PRO 12 DELIGHT MÓDŮ
 // ============================================================================
 ServerEvents.tags('item', event => {
     const unobtainiumOres = [
@@ -67,10 +67,26 @@ ServerEvents.tags('item', event => {
     event.remove('c:raw_materials/unobtainium', unobtainiumRaws)
     event.remove('c:storage_blocks/raw_unobtainium', 'allthemodium:raw_unobtainium_block')
     event.remove('c:storage_blocks', 'allthemodium:raw_unobtainium_block')
+
+    // Gastronomické tagy pro napojení Cocktails Delight, Roll Delight a Twilight Delight
+    event.add('kubejs:cocktails_delight_drink', [
+        /^brewincompatdelight:(?!.*(seed|crop|crate|bag)).*/,
+        /^cocktailsdelight:(?!.*(seed|crop|crate|bag)).*/
+    ])
+
+    event.add('kubejs:roll_delight_sushi', [
+        /^roll_delight:.*roll$/,
+        /^rolldelight:.*roll$/
+    ])
+
+    event.add('kubejs:twilight_delight_feast', [
+        'twilightforest:meef_stroganoff',
+        /^twilightdelight:(aurora_pie|torchberry_pie|fiery_snakes|lily_chicken|meef_wrap).*/
+    ])
 })
 
 // ============================================================================
-// 3. BLACKLIST BLOKŮ PRO DIGITAL MINER, CARDBOARD BOX A ASTRAL MINERALIS
+// 3. BLACKLIST BLOKŮ PRO DIGITAL MINER, CARDBOARD BOX A PŘESOUVÁNÍ
 // ============================================================================
 ServerEvents.tags('block', event => {
     const protectedOres = [

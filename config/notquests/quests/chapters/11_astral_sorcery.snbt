@@ -11,9 +11,12 @@
 			description: [
 				"&7Welcome to the complete 60-quest guide to &9Astral Sorcery 2.0&7 for NeoForge 1.21.1!",
 				"",
-				"&6&lWhat Changed from Old 1.12 / 1.16 Astral Sorcery:",
+				"&6&l1.21.1 Altar Progression:",
+				"&8• &bIlluminated Crafting Table &7-> &9Resonating Crafting Table &7-> &eLuminous Crafting Altar &7-> &dIridescent Crafting Altar",
+				"",
+				"&6&lWhat Changed in Astral Sorcery 2.0:",
 				"&8• &cRemoved: &7Collector Crystals, Spectral Relays, Ritual Pedestals, Grindstones, Telescopes, and Mantles of the Stars.",
-				"&8• &aAdded in 2.0: &7Natural &eFocal Points&7 in the Overworld, the &eAstrolabe&7, the &9Starmetal Chisel&7, &bFocus Relays&7 (auto-linking!), &dLumen & Lumen Alchemy Arrays&7, &dGear Lumen Binding&7, and &6Shooting Star Artifacts&7!"
+				"&8• &aAdded: &7Natural &eFocal Points&7 in the Overworld, the &eAstrolabe&7, the &9Starmetal Chisel&7, &bFocus Relays&7 (auto-linking!), &dLumen & Lumen Alchemy Arrays&7, &dGear Lumen Binding&7, and &6Shooting Star Artifacts&7!"
 			],
 			x: 0.0, y: 0.0,
 			size: 1.75,
@@ -37,7 +40,7 @@
 			dependencies: ["ast_01_welcome"],
 			tasks: [ { type: "item", item: "astralsorcery:aquamarine", count: 16 } ],
 			rewards: [
-				{ type: "item", item: "astralsorcery:aquamarine", count: 16 },
+				{ id: "567FD1010A29A228", type: "item", item: "astralsorcery:marble_raw", count: 32 },
 				{ type: "xp", xp: 75 }
 			]
 		},
@@ -56,7 +59,7 @@
 				{ type: "item", item: "astralsorcery:sooty_marble_raw", count: 16 }
 			],
 			rewards: [
-				{ type: "item", item: "astralsorcery:marble_raw", count: 64 },
+				{ id: "F7F8466192FFF8AB", type: "item", item: "astralsorcery:aquamarine", count: 16 },
 				{ type: "xp", xp: 75 }
 			]
 		},
@@ -71,7 +74,10 @@
 			x: 2.5, y: -2.5,
 			dependencies: ["ast_02_aquamarine_shale"],
 			tasks: [ { type: "item", item: "astralsorcery:tome", count: 1 } ],
-			rewards: [ { type: "xp", xp: 75 } ]
+			rewards: [
+				{ id: "5DC846F178D67480", type: "random", table_id: "astral_starlight" },
+				{ type: "xp", xp: 75 }
+			]
 		},
 		{
 			id: "ast_05_constellation_papers",
@@ -139,7 +145,7 @@
 				{ type: "item", item: "minecraft:ender_pearl", count: 1 }
 			],
 			rewards: [
-				{ type: "item", item: "minecraft:ender_pearl", count: 4 },
+				{ id: "25F7094A026D19FA", type: "random", table_id: "astral_starlight" },
 				{ type: "xp_levels", xp_levels: 2 }
 			]
 		},
@@ -183,7 +189,10 @@
 			shape: "pentagon",
 			dependencies: ["ast_08_illuminated_crafting_table"],
 			tasks: [ { type: "item", item: "astralsorcery:wand", count: 1 } ],
-			rewards: [ { type: "xp_levels", xp_levels: 3 } ]
+			rewards: [
+				{ id: "6F6B3CD737EFCEDC", type: "item", item: "astralsorcery:illumination_powder", count: 8 },
+				{ type: "xp_levels", xp_levels: 3 }
+			]
 		},
 		{
 			id: "ast_10_mining_rock_crystal",
@@ -227,7 +236,7 @@
 				{ type: "item", item: "astralsorcery:starmetal_ingot", count: 8 }
 			],
 			rewards: [
-				{ type: "item", item: "astralsorcery:starmetal_ingot", count: 8 },
+				{ id: "09FE6E5B04D0C84C", type: "item", item: "minecraft:iron_ore", count: 16 },
 				{ type: "xp_levels", xp_levels: 4 }
 			]
 		},
@@ -251,7 +260,7 @@
 				{ type: "item", item: "astralsorcery:stardust", count: 8 }
 			],
 			rewards: [
-				{ type: "item", item: "astralsorcery:stardust", count: 8 },
+				{ id: "013C2A959C20812A", type: "item", item: "astralsorcery:starmetal_ingot", count: 4 },
 				{ type: "xp_levels", xp_levels: 3 }
 			]
 		},
@@ -271,7 +280,10 @@
 				{ type: "item", item: "minecraft:glowstone", count: 4 },
 				{ type: "item", item: "minecraft:sea_lantern", count: 4 }
 			],
-			rewards: [ { type: "xp_levels", xp_levels: 2 } ]
+			rewards: [
+				{ id: "BC1031D02AEE9269", type: "random", table_id: "astral_starlight" },
+				{ type: "xp_levels", xp_levels: 2 }
+			]
 		},
 		{
 			id: "ast_14_the_lightwell",
@@ -283,7 +295,7 @@
 				"&8• &cKeep the Air Above Clear: &7Never place a block directly above the Lightwell basin, or it will instantly shatter the catalyst inside! Pipe Liquid Starlight out from &aunderneath&7.",
 				"&8• &bAquamarine: &a0.35 rate &7(Best early-game catalyst!).",
 				"&8• &9Resonating Gem: &a0.50 rate &7(Highest production rate and lasts the longest!).",
-				"&8• &bPhase 4 Cryo Fuel Role: &7In Phase 4, you will pipe &bLiquid Starlight&7 directly into your &bIF Dissolution Chamber&7 with Ice Shards and Ostrum Dust to synthesize bucket-free &bAd Astra Cryo Fuel&7!"
+				"&8• &bPhase 4 Cryo Fuel Role: &7In Phase 4, you will pipe &bLiquid Starlight&7 directly into your &bIF Dissolution Chamber&7 with Ice Shards and an Ostrum Ingot to synthesize bucket-free &bAd Astra Cryo Fuel&7!"
 			],
 			x: 15.0, y: 3.5,
 			size: 1.4,
@@ -310,7 +322,7 @@
 			dependencies: ["ast_14_the_lightwell"],
 			tasks: [ { type: "item", item: "astralsorcery:infused_wood", count: 16 } ],
 			rewards: [
-				{ type: "item", item: "astralsorcery:infused_wood", count: 16 },
+				{ id: "807B4DDF66D80381", type: "item", item: "astralsorcery:aquamarine", count: 16 },
 				{ type: "xp_levels", xp_levels: 2 }
 			]
 		},
@@ -331,7 +343,7 @@
 				{ type: "item", item: "astralsorcery:resonating_gem", count: 4 }
 			],
 			rewards: [
-				{ type: "item", item: "astralsorcery:resonating_gem", count: 4 },
+				{ id: "86B7ADB651FF1C82", type: "item", item: "astralsorcery:marble_runed", count: 8 },
 				{ type: "xp_levels", xp_levels: 3 }
 			]
 		},
@@ -339,7 +351,7 @@
 			id: "ast_17_glass_lens_optics",
 			title: "&f17. Precision Optics: Glass Lenses!",
 			description: [
-				"&7Craft &fGlass Lenses&7 (&fastralsorcery:glass_lens&7) using Aquamarine, Glass, and crystal power!",
+				"&7Craft &fGlass Lenses&7 using Aquamarine, Glass, and crystal power!",
 				"",
 				"&6&lWhy Glass Lenses Are Crucial in Tech, Scales & Rockets:",
 				"&8• &9Mekanism Advanced Solar Generators &7(Phase 1A)",
@@ -354,7 +366,7 @@
 			dependencies: ["ast_16_resonating_gems_powders"],
 			tasks: [ { type: "item", item: "astralsorcery:glass_lens", count: 4 } ],
 			rewards: [
-				{ type: "item", item: "astralsorcery:glass_lens", count: 4 },
+				{ id: "9C670943B81A5B74", type: "item", item: "astralsorcery:resonating_gem", count: 4 },
 				{ type: "xp_levels", xp_levels: 4 }
 			]
 		},
@@ -375,7 +387,7 @@
 			dependencies: ["ast_12_starmetal_chisel_stardust", "ast_14_the_lightwell"],
 			tasks: [ { type: "item", item: "astralsorcery:celestial_crystal", count: 2 } ],
 			rewards: [
-				{ type: "item", item: "astralsorcery:celestial_crystal", count: 2 },
+				{ id: "4FA95BFA224BA827", type: "item", item: "astralsorcery:stardust", count: 12 },
 				{ type: "xp_levels", xp_levels: 5 }
 			]
 		},
@@ -416,7 +428,10 @@
 				{ type: "item", item: "minecraft:end_stone", count: 16 },
 				{ type: "item", item: "minecraft:emerald_ore", count: 2 }
 			],
-			rewards: [ { type: "xp_levels", xp_levels: 3 } ]
+			rewards: [
+				{ id: "DAA4E78491CA765B", type: "random", table_id: "astral_starlight" },
+				{ type: "xp_levels", xp_levels: 3 }
+			]
 		},
 		{
 			id: "ast_21_focus_relays_and_chalice",
@@ -442,25 +457,28 @@
 		},
 		{
 			id: "ast_22_altar_tier2_resonating_table",
-			title: "&922. Altar Tier 2: The Starlight / Resonating Crafting Table",
+			title: "&922. Altar Tier 2: Resonating Crafting Table",
 			description: [
-				"&7Craft the &9Resonating Crafting Table&7 directly on top of your Illuminated Crafting Table (using 4x Marble Pillars, 1x Crystal, 2x Runed Marble, and 1x Bucket of Liquid Starlight)!",
+				"&7Upgrade your &bIlluminated Crafting Table&7 in-place into the &9Resonating Crafting Table&7 (using 4x Marble Pillars, 1x Crystal, 2x Runed Marble, and 1x Bucket of Liquid Starlight)!",
 				"",
-				"&eStructure Tip (Build the Big Ring Early!):",
-				"&7Right-click the Resonating Crafting Table with your &9Resonating Wand&7 to see ghost blocks of the Sooty Marble floor, Runed Marble border, and ring of &bFocus Relays&7. Build the &asecond, raised outer ring of relays&7 right away—most Tier 2 recipes (including the &6Teleport Pad&7) and all Tier 3 recipes require it!"
+				"&e&lStructure Tip (Build the Big Ring Early!):",
+				"&7Right-click the Resonating Crafting Table with your &9Resonating Wand&7 to preview the Sooty Marble floor, Runed Marble border, and ring of &bFocus Relays&7. Build the &asecond, raised outer ring of relays&7 right away—Phase 2's &6Teleport Pad&7 and all Tier 3 recipes require it!"
 			],
 			x: 2.5, y: 3.5,
 			size: 1.45,
 			shape: "pentagon",
 			dependencies: ["ast_21_focus_relays_and_chalice"],
 			tasks: [ { type: "item", item: "astralsorcery:altar_resonance", count: 1 } ],
-			rewards: [ { type: "xp_levels", xp_levels: 4 } ]
+			rewards: [
+				{ id: "F7F5184348F17AA8", type: "item", item: "astralsorcery:marble_runed", count: 8 },
+				{ type: "xp_levels", xp_levels: 4 }
+			]
 		},
 		{
 			id: "ast_23_ground_items_in_altar_crafts",
 			title: "&b23. How Ground-Dropped Altar Ingredients Work",
 			description: [
-				"&7From the Resonating Crafting Table onward, many recipes in your Tome show items that must be &ethrown on the ground right next to the altar&7 (in addition to items inside the altar grid and on the Focus Relays)!",
+				"&7From the &9Resonating Crafting Table&7 onward, many recipes in your Tome show items that must be &ethrown on the ground right next to the altar&7 (in addition to items inside the altar grid and on the Focus Relays)!",
 				"",
 				"&7Prepare &b3x Stardust&7, &9Resonating Gems&7, and &b3x Liquid Starlight Buckets&7 (in your Chalice) to upgrade to Tier 3!"
 			],
@@ -471,13 +489,16 @@
 				{ type: "item", item: "astralsorcery:resonating_gem", count: 2 },
 				{ type: "item", item: "astralsorcery:marble_runed", count: 8 }
 			],
-			rewards: [ { type: "xp_levels", xp_levels: 2 } ]
+			rewards: [
+				{ id: "6181F92FD27BDDC7", type: "random", table_id: "astral_starlight" },
+				{ type: "xp_levels", xp_levels: 2 }
+			]
 		},
 		{
 			id: "ast_24_altar_tier3_luminous_altar",
-			title: "&e24. Altar Tier 3: The Celestial / Luminous Crafting Altar",
+			title: "&e24. Altar Tier 3: Luminous Crafting Altar",
 			description: [
-				"&7Upgrade your Resonating Crafting Table in-place into the &eLuminous Crafting Altar&7!",
+				"&7Upgrade your &9Resonating Crafting Table&7 in-place into the &eLuminous Crafting Altar&7!",
 				"",
 				"&6&lUpgrade Recipe:",
 				"&8• &7Inside Altar: &9Resonating Gem&7, &6Gold / Allthemodium&7, and &fRuned Marble&7.",
@@ -499,12 +520,12 @@
 		},
 		{
 			id: "ast_25_altar_tier4_iridescent_altar",
-			title: "&d&l25. Altar Tier 4: The Iridescent Crafting Altar!",
+			title: "&d&l25. Altar Tier 4: Iridescent Crafting Altar!",
 			description: [
 				"&7The ultimate altar of Astral Sorcery 2.0 (best built on your &bOrbital Space Station&7 in Phase 4 where the stars never set)!",
 				"",
 				"&6&lUpgrade Recipe & Structure:",
-				"&8• &7Build the widest Marble ring with four tall corner pillars around your Luminous Crafting Altar.",
+				"&8• &7Build the widest Marble ring with four tall corner pillars around your &eLuminous Crafting Altar&7.",
 				"&8• &7Ingredients: &bCelestial Crystal&7, &fGlass Lens&7, and &9Starmetal&7.",
 				"&8• &7Lumen Requirement: &d200 of each of the 5 basic Lumens &7(&aAevitas, Armara, Discidia, Evorsio, Vicio&7) beamed from nearby &dLumen Arrays&7!",
 				"&8• &7Focus Requirement: &bArmara Starlight&7 + an &bArmara Attuned Crystal&7 in the focus slot!",
@@ -519,6 +540,7 @@
 			dependencies: ["ast_24_altar_tier3_luminous_altar", "ast_43_lumen_arrays_filaments"],
 			tasks: [ { type: "item", item: "astralsorcery:altar_radiance", count: 1 } ],
 			rewards: [
+				{ id: "3715C0BE356E3271", type: "random", table_id: "tier_5_cataclysm" },
 				{
 					type: "toast",
 					title: "Iridescent Altar Unlocked!",
@@ -529,13 +551,14 @@
 		},
 		{
 			id: "ast_26_attunement_altar",
-			title: "&926. The Attunement Altar & Attuned Crystals",
+			title: "&926. The Attunement Altar & Attuned Crystals (Phase 3)",
 			description: [
-				"&7Craft the &9Attunement Altar&7 on your Tier 2/3 Altar and place it in the center of a wide &8Sooty Marble&7 floor under an open sky.",
+				"&6&lPack Recipe (Phase 3 – Requires The Other):",
+				"&8• &7Craft the &9Attunement Altar&7 using &b1x Aquamarine&7, &f2x Dragon Bones&7, &91x Starmetal Ingot&7, and &63x Allthemodium Ingots&7, then place it at the center of a wide &8Sooty Marble&7 floor under an open sky.",
 				"",
 				"&6&lHow to Attune Yourself (Or a Crystal):",
-				"&81. &7Hold one of the &e5 Major Constellation Papers&7 near the Attunement Altar at night—glowing blue markers will show you where to place &bFocus Relays&7 on the Sooty Marble floor!",
-				"&82. &7When that constellation is in the night sky, the relays will ignite with starlight.",
+				"&81. &7Hold one of the &e5 Major Constellation Papers&7 near the Attunement Altar at night—glowing blue markers show where to place &bFocus Relays&7 on the Sooty Marble floor!",
+				"&82. &7When that constellation is in the night sky, the relays ignite with starlight.",
 				"&83. &aPlayer Attunement: &7Stand on the Attunement Altar (without sneaking) to attune yourself and unlock the &630-Level Perk Tree&7 in your Tome!",
 				"&84. &bCrystal Attunement: &7Drop a &fRock Crystal&7 or &bCelestial Crystal&7 onto the altar to turn it into an &bAttuned Crystal&7!"
 			],
@@ -547,7 +570,10 @@
 				{ type: "item", item: "astralsorcery:attunement_altar", count: 1 },
 				{ type: "item", item: "astralsorcery:sooty_marble_raw", count: 64 }
 			],
-			rewards: [ { type: "xp_levels", xp_levels: 4 } ]
+			rewards: [
+				{ id: "75105A5074E02DB2", type: "item", item: "astralsorcery:rock_crystal", count: 2 },
+				{ type: "xp_levels", xp_levels: 4 }
+			]
 		},
 		{
 			id: "ast_27_major_1_aevitas",
@@ -566,7 +592,10 @@
 				{ type: "item", item_tag: "minecraft:saplings", count: 16 },
 				{ type: "item", item: "astralsorcery:rock_crystal", count: 1 }
 			],
-			rewards: [ { type: "xp_levels", xp_levels: 2 } ]
+			rewards: [
+				{ id: "D4A0E5BF17EBBE0B", type: "item", item: "astralsorcery:illumination_powder", count: 8 },
+				{ type: "xp_levels", xp_levels: 2 }
+			]
 		},
 		{
 			id: "ast_28_major_2_armara",
@@ -585,7 +614,10 @@
 				{ type: "item", item: "minecraft:shield", count: 1 },
 				{ type: "item", item: "astralsorcery:celestial_crystal", count: 1 }
 			],
-			rewards: [ { type: "xp_levels", xp_levels: 2 } ]
+			rewards: [
+				{ id: "3693C40AB78BF22F", type: "item", item: "astralsorcery:marble_pillar", count: 8 },
+				{ type: "xp_levels", xp_levels: 2 }
+			]
 		},
 		{
 			id: "ast_29_major_3_discidia",
@@ -604,7 +636,10 @@
 				{ type: "item", item: "minecraft:arrow", count: 32 },
 				{ type: "item", item: "astralsorcery:rock_crystal", count: 1 }
 			],
-			rewards: [ { type: "xp_levels", xp_levels: 2 } ]
+			rewards: [
+				{ id: "443AB629AE98AB87", type: "item", item: "astralsorcery:stardust", count: 6 },
+				{ type: "xp_levels", xp_levels: 2 }
+			]
 		},
 		{
 			id: "ast_30_major_4_evorsio",
@@ -623,7 +658,10 @@
 				{ type: "item", item: "minecraft:stone", count: 64 },
 				{ type: "item", item: "astralsorcery:rock_crystal", count: 1 }
 			],
-			rewards: [ { type: "xp_levels", xp_levels: 2 } ]
+			rewards: [
+				{ id: "523B54547FE05EDB", type: "item", item: "astralsorcery:resonating_gem", count: 4 },
+				{ type: "xp_levels", xp_levels: 2 }
+			]
 		},
 		{
 			id: "ast_31_major_5_vicio",
@@ -642,7 +680,10 @@
 				{ type: "item", item: "minecraft:feather", count: 16 },
 				{ type: "item", item: "astralsorcery:rock_crystal", count: 1 }
 			],
-			rewards: [ { type: "xp_levels", xp_levels: 2 } ]
+			rewards: [
+				{ id: "38F7071011056B38", type: "item", item: "astralsorcery:infused_wood", count: 16 },
+				{ type: "xp_levels", xp_levels: 2 }
+			]
 		},
 		{
 			id: "ast_32_seven_minor_constellations",
@@ -657,7 +698,10 @@
 			x: 18.0, y: 9.5,
 			dependencies: ["ast_22_altar_tier2_resonating_table"],
 			tasks: [ { type: "item", item: "astralsorcery:constellation_paper", count: 5 } ],
-			rewards: [ { type: "xp_levels", xp_levels: 3 } ]
+			rewards: [
+				{ id: "6DEC5103FCA3C5C8", type: "random", table_id: "astral_starlight" },
+				{ type: "xp_levels", xp_levels: 3 }
+			]
 		},
 		{
 			id: "ast_33_dynamism_gems_intro",
@@ -678,7 +722,10 @@
 				{ type: "item", item: "astralsorcery:illumination_powder", count: 6 },
 				{ type: "item", item: "astralsorcery:rock_crystal", count: 6 }
 			],
-			rewards: [ { type: "xp_levels", xp_levels: 3 } ]
+			rewards: [
+				{ id: "3AEE0284F50A47DC", type: "item", item: "astralsorcery:stardust", count: 8 },
+				{ type: "xp_levels", xp_levels: 3 }
+			]
 		},
 		{
 			id: "ast_34_ilium_fengarum_ourium_gems",
@@ -694,15 +741,18 @@
 			x: 6.0, y: 12.5,
 			dependencies: ["ast_33_dynamism_gems_intro"],
 			tasks: [ { type: "xp", value: 10 } ],
-			rewards: [ { type: "xp_levels", xp_levels: 12 } ]
+			rewards: [
+				{ id: "D9224042D7427DD7", type: "random", table_id: "astral_starlight" },
+				{ type: "xp_levels", xp_levels: 12 }
+			]
 		},
 		{
 			id: "ast_35_resetting_perks_shifting_stars",
 			title: "&d35. Perk Seals, Nullifiers & Iridescent Shifting Stars",
 			description: [
 				"&7Want to customize or respec your Perk Tree?",
-				"&8• &7Perk Seal (&fastralsorcery:perk_seal&7): &7Drag onto a perk in the GUI to temporarily toggle its effect OFF without losing the node.",
-				"&8• &eShifting Star (&fastralsorcery:shifting_star&7): &7Hold right-click to completely wipe your constellation attunement and Perk XP.",
+				"&8• &7Perk Seal: &7Drag onto a perk in the GUI to temporarily toggle its effect OFF without losing the node.",
+				"&8• &eShifting Star: &7Hold right-click to completely wipe your constellation attunement and Perk XP.",
 				"&8• &dIridescent Shifting Star: &7Switches your attunement to a new major constellation while &akeeping 100% of your Perk Level and XP&7!"
 			],
 			x: 9.0, y: 12.5,
@@ -711,7 +761,10 @@
 				{ type: "item", item: "astralsorcery:perk_seal", count: 2 },
 				{ type: "item", item: "astralsorcery:shifting_star", count: 1 }
 			],
-			rewards: [ { type: "xp_levels", xp_levels: 3 } ]
+			rewards: [
+				{ id: "0A5A013512A74D32", type: "item", item: "astralsorcery:celestial_crystal", count: 1 },
+				{ type: "xp_levels", xp_levels: 3 }
+			]
 		},
 		{
 			id: "ast_36_lumen_intro_flowers",
@@ -756,7 +809,10 @@
 				{ type: "item", item: "astralsorcery:starmetal_ingot", count: 10 },
 				{ type: "item", item: "astralsorcery:glass_lens", count: 5 }
 			],
-			rewards: [ { type: "xp_levels", xp_levels: 4 } ]
+			rewards: [
+				{ id: "5530445CD249A018", type: "item", item: "astralsorcery:resonating_gem", count: 4 },
+				{ type: "xp_levels", xp_levels: 4 }
+			]
 		},
 		{
 			id: "ast_38_lumen_alchemy_tier1",
@@ -765,7 +821,7 @@
 				"&7To create mixed types of Lumen, craft a &dLumen Alchemy Array&7! (&cNote: Lumen Filaments do NOT work for feeding a Lumen Alchemy Array—the input arrays must be placed close enough to see the Alchemy Array directly!&7)",
 				"",
 				"&6&lTier 1 Mixed Lumens (Gather the 4 Catalyst Items!):",
-				"&8• &aVirel Lumen: &7Aevitas + Vicio &8(Catalyst: &aVivid / Illumination Powder&8)",
+				"&8• &aVirel Lumen: &7Aevitas + Vicio &8(Catalyst: &aIllumination Powder&8)",
 				"&8• &eSolyn Lumen: &7Aevitas + Armara &8(Catalyst: &eIllumination Powder&8)",
 				"&8• &cCaldor Lumen: &7Armara + Discidia + Evorsio &8(Catalyst: &fNether Quartz&8)",
 				"&8• &8Nullae Lumen: &7Evorsio + Vicio &8(Catalyst: &8Nocturnal Powder&8)"
@@ -777,7 +833,10 @@
 				{ type: "item", item: "astralsorcery:nocturnal_powder", count: 8 },
 				{ type: "item", item: "minecraft:quartz", count: 16 }
 			],
-			rewards: [ { type: "xp_levels", xp_levels: 4 } ]
+			rewards: [
+				{ id: "C67C070A2D9FD56A", type: "random", table_id: "astral_starlight" },
+				{ type: "xp_levels", xp_levels: 4 }
+			]
 		},
 		{
 			id: "ast_39_lumen_alchemy_tier2",
@@ -799,7 +858,7 @@
 				{ type: "item", item: "astralsorcery:stardust", count: 8 }
 			],
 			rewards: [
-				{ type: "item", item: "minecraft:echo_shard", count: 2 },
+				{ id: "8265AA128A4AAE4F", type: "item", item: "astralsorcery:celestial_crystal", count: 2 },
 				{ type: "xp_levels", xp_levels: 5 }
 			]
 		},
@@ -809,7 +868,7 @@
 			description: [
 				"&7The pinnacle of Lumen Alchemy! Surround a central &dLumen Alchemy Array&7 with arrays supplying &3Hyle + Dynamis + Aion + Akasha&7 and feed it &dArtifact Shards&7 (made by striking a dropped Shooting Star Artifact with your &9Starmetal Chisel&7)!",
 				"",
-				"&7This produces &6Prismatic Lumen&7—required (600 Prismatic Lumen per craft) on the Iridescent Crafting Altar to enhance your Sacred Armor and Weapons with settled Artifacts!"
+				"&7This produces &6Prismatic Lumen&7—required (600 Prismatic Lumen per craft) on the &dIridescent Crafting Altar&7 to enhance your Sacred Armor and Weapons with settled Artifacts!"
 			],
 			x: 14.0, y: 16.0,
 			size: 1.5,
@@ -819,7 +878,10 @@
 				{ type: "item", item: "astralsorcery:chisel", count: 1 },
 				{ type: "item", item: "astralsorcery:stardust", count: 16 }
 			],
-			rewards: [ { type: "xp_levels", xp_levels: 6 } ]
+			rewards: [
+				{ id: "A1DD79E66109C2EE", type: "random", table_id: "tier_4_cosmic" },
+				{ type: "xp_levels", xp_levels: 6 }
+			]
 		},
 		{
 			id: "ast_41_lumen_crystallizer",
@@ -845,7 +907,10 @@
 				{ type: "item", item: "minecraft:stone", count: 1 },
 				{ type: "item", item: "minecraft:feather", count: 1 }
 			],
-			rewards: [ { type: "xp_levels", xp_levels: 4 } ]
+			rewards: [
+				{ id: "49E2B7DDD668BCDA", type: "item", item: "astralsorcery:stardust", count: 8 },
+				{ type: "xp_levels", xp_levels: 4 }
+			]
 		},
 		{
 			id: "ast_42_binding_lumen_to_gear",
@@ -868,13 +933,16 @@
 				{ type: "item", item: "astralsorcery:stardust", count: 5 },
 				{ type: "item", item: "astralsorcery:liquid_starlight_bucket", count: 1 }
 			],
-			rewards: [ { type: "xp_levels", xp_levels: 5 } ]
+			rewards: [
+				{ id: "43205A97E369D854", type: "random", table_id: "astral_starlight" },
+				{ type: "xp_levels", xp_levels: 5 }
+			]
 		},
 		{
 			id: "ast_43_lumen_arrays_filaments",
 			title: "&b43. Feeding 200×5 Lumen to the Iridescent Altar",
 			description: [
-				"&7Arrange 5 Lumen Arrays (&aAevitas, Armara, Discidia, Evorsio, Vicio&7) with line-of-sight (or &bLumen Filaments&7) around your Luminous Crafting Altar so each holds at least &d200 Lumen&7, and prepare a &bCelestial Crystal&7, &fGlass Lens&7, and &9Starmetal Ingots&7 to upgrade to the &dTier 4 Iridescent Crafting Altar&7!"
+				"&7Arrange 5 Lumen Arrays (&aAevitas, Armara, Discidia, Evorsio, Vicio&7) with line-of-sight (or &bLumen Filaments&7) around your &eLuminous Crafting Altar&7 so each holds at least &d200 Lumen&7, and prepare a &bCelestial Crystal&7, &fGlass Lens&7, and &9Starmetal Ingots&7 to upgrade to the &dTier 4 Iridescent Crafting Altar&7!"
 			],
 			x: 0.0, y: 12.5,
 			dependencies: ["ast_37_lumen_arrays_filaments"],
@@ -883,7 +951,10 @@
 				{ type: "item", item: "astralsorcery:glass_lens", count: 1 },
 				{ type: "item", item: "astralsorcery:starmetal_ingot", count: 4 }
 			],
-			rewards: [ { type: "xp_levels", xp_levels: 4 } ]
+			rewards: [
+				{ id: "6350C99EF008EBD0", type: "item", item: "astralsorcery:marble_runed", count: 16 },
+				{ type: "xp_levels", xp_levels: 4 }
+			]
 		},
 		{
 			id: "ast_44_shooting_stars",
@@ -902,7 +973,10 @@
 				{ type: "item", item: "minecraft:diamond", count: 2 },
 				{ type: "item", item: "minecraft:emerald", count: 2 }
 			],
-			rewards: [ { type: "xp_levels", xp_levels: 3 } ]
+			rewards: [
+				{ id: "E50D2E458A482E1C", type: "item", item: "astralsorcery:stardust", count: 8 },
+				{ type: "xp_levels", xp_levels: 3 }
+			]
 		},
 		{
 			id: "ast_45_awakening_and_settling_artifacts",
@@ -918,7 +992,10 @@
 			x: 17.5, y: 19.0,
 			dependencies: ["ast_44_shooting_stars"],
 			tasks: [ { type: "checkmark" } ],
-			rewards: [ { type: "xp_levels", xp_levels: 4 } ]
+			rewards: [
+				{ id: "0C49543D368D7876", type: "random", table_id: "astral_starlight" },
+				{ type: "xp_levels", xp_levels: 4 }
+			]
 		},
 		{
 			id: "ast_46_artifact_gear_enhancement",
@@ -943,6 +1020,7 @@
 				{ type: "item", item: "astralsorcery:celestial_crystal", count: 1 }
 			],
 			rewards: [
+				{ id: "BF708DF20B5C90AE", type: "random", table_id: "tier_5_cataclysm" },
 				{ type: "toast", title: "Artifact Enhancement Mastered!", description: "Your Sacred Gear transcends mortal limits!" },
 				{ type: "xp_levels", xp_levels: 8 }
 			]
@@ -961,7 +1039,10 @@
 				{ type: "item", item: "astralsorcery:crystal_pickaxe", count: 1 },
 				{ type: "item", item: "astralsorcery:crystal_sword", count: 1 }
 			],
-			rewards: [ { type: "xp_levels", xp_levels: 3 } ]
+			rewards: [
+				{ id: "521D4A068E9E7783", type: "item", item: "astralsorcery:stardust", count: 8 },
+				{ type: "xp_levels", xp_levels: 3 }
+			]
 		},
 		{
 			id: "ast_48_iridescent_crystal_pickaxe",
@@ -978,7 +1059,10 @@
 				{ type: "item", item: "astralsorcery:crystal_pickaxe", count: 1 },
 				{ type: "item", item: "astralsorcery:celestial_crystal", count: 1 }
 			],
-			rewards: [ { type: "xp_levels", xp_levels: 4 } ]
+			rewards: [
+				{ id: "D8DBD783F4AD8889", type: "random", table_id: "astral_starlight" },
+				{ type: "xp_levels", xp_levels: 4 }
+			]
 		},
 		{
 			id: "ast_49_iridescent_crystal_axe",
@@ -992,7 +1076,10 @@
 			dependencies: ["ast_48_iridescent_crystal_pickaxe"],
 			optional: true,
 			tasks: [ { type: "item", item: "astralsorcery:crystal_axe", count: 1 } ],
-			rewards: [ { type: "xp_levels", xp_levels: 4 } ]
+			rewards: [
+				{ id: "7574899AF04FB3EC", type: "item", item: "astralsorcery:infused_wood", count: 16 },
+				{ type: "xp_levels", xp_levels: 4 }
+			]
 		},
 		{
 			id: "ast_50_iridescent_crystal_shovel",
@@ -1006,7 +1093,10 @@
 			dependencies: ["ast_49_iridescent_crystal_axe"],
 			optional: true,
 			tasks: [ { type: "item", item: "astralsorcery:crystal_shovel", count: 1 } ],
-			rewards: [ { type: "xp_levels", xp_levels: 4 } ]
+			rewards: [
+				{ id: "0D746BD3AD29BF47", type: "item", item: "astralsorcery:aquamarine", count: 16 },
+				{ type: "xp_levels", xp_levels: 4 }
+			]
 		},
 		{
 			id: "ast_51_iridescent_crystal_sword",
@@ -1029,15 +1119,18 @@
 				{ type: "item", item: "astralsorcery:crystal_sword", count: 1 },
 				{ type: "item", item: "astralsorcery:celestial_crystal", count: 1 }
 			],
-			rewards: [ { type: "xp_levels", xp_levels: 5 } ]
+			rewards: [
+				{ id: "B1A915266369DAC4", type: "random", table_id: "tier_3_draconic" },
+				{ type: "xp_levels", xp_levels: 5 }
+			]
 		},
 		{
 			id: "ast_52_formation_and_conversion_wands",
 			title: "&e52. Builder's Best Friends: Formation & Conversion Wands",
 			description: [
 				"&7Crafted right on the Tier 1 &bIlluminated Crafting Table&7:",
-				"&8• &eFormation Wand (&fastralsorcery:architect_wand&7): &7Builds long lines, walls, floors, and spheres out of blocks from your inventory!",
-				"&8• &bConversion Wand (&fastralsorcery:exchange_wand&7): &7Swaps connected blocks in the world of one type for another in a single click!"
+				"&8• &eFormation Wand: &7Builds long lines, walls, floors, and spheres out of blocks from your inventory!",
+				"&8• &bConversion Wand: &7Swaps connected blocks in the world of one type for another in a single click!"
 			],
 			x: 0.0, y: 25.0,
 			dependencies: ["ast_08_illuminated_crafting_table"],
@@ -1046,15 +1139,18 @@
 				{ type: "item", item: "astralsorcery:architect_wand", count: 1 },
 				{ type: "item", item: "astralsorcery:exchange_wand", count: 1 }
 			],
-			rewards: [ { type: "xp_levels", xp_levels: 2 } ]
+			rewards: [
+				{ id: "FAE768B2039FF1B5", type: "item", item: "astralsorcery:marble_raw", count: 64 },
+				{ type: "xp_levels", xp_levels: 2 }
+			]
 		},
 		{
 			id: "ast_53_traversal_and_impulsion_wands",
 			title: "&b53. Mobility Wands: Traversal & Impulsion Wands",
 			description: [
 				"&7Crafted on the Tier 2 &9Resonating Crafting Table&7:",
-				"&8• &fTraversal Wand (&fastralsorcery:blink_wand&7): &7Launches you through the air or carries you toward where you are looking!",
-				"&8• &3Impulsion Wand (&fastralsorcery:grappling_wand&7): &7Works like a starlight grappling hook that pulls you to blocks—or yanks mobs toward you!"
+				"&8• &fTraversal Wand: &7Launches you through the air or carries you toward where you are looking!",
+				"&8• &3Impulsion Wand: &7Works like a starlight grappling hook that pulls you to blocks—or yanks mobs toward you!"
 			],
 			x: 3.0, y: 25.0,
 			dependencies: ["ast_22_altar_tier2_resonating_table"],
@@ -1063,38 +1159,47 @@
 				{ type: "item", item: "astralsorcery:blink_wand", count: 1 },
 				{ type: "item", item: "astralsorcery:grappling_wand", count: 1 }
 			],
-			rewards: [ { type: "xp_levels", xp_levels: 3 } ]
+			rewards: [
+				{ id: "E14E0BF935612EDC", type: "item", item: "minecraft:ender_pearl", count: 8 },
+				{ type: "xp_levels", xp_levels: 3 }
+			]
 		},
 		{
 			id: "ast_54_cave_illuminator",
 			title: "&e54. Automatic Underground Lighting: The Cave Illuminator",
 			description: [
-				"&7Craft a &eCave Illuminator&7 (&fastralsorcery:cave_illuminator&7) on your Illuminated Crafting Table and place it at the surface above your base!",
+				"&7Craft a &eCave Illuminator&7 on your Illuminated Crafting Table and place it at the surface above your base!",
 				"",
 				"&7It automatically places invisible yellow starlight flares throughout every dark cave system beneath it in a wide radius—preventing underground mob spawns and lighting up caves for you!"
 			],
 			x: 6.0, y: 25.0,
 			dependencies: ["ast_08_illuminated_crafting_table"],
 			tasks: [ { type: "item", item: "astralsorcery:cave_illuminator", count: 1 } ],
-			rewards: [ { type: "xp_levels", xp_levels: 3 } ]
+			rewards: [
+				{ id: "A031FE3ED78E4EF5", type: "item", item: "astralsorcery:illumination_powder", count: 16 },
+				{ type: "xp_levels", xp_levels: 3 }
+			]
 		},
 		{
 			id: "ast_55_tree_beacon",
 			title: "&255. Phantom Forestry: The Tree Beacon",
 			description: [
-				"&7Craft a &2Tree Beacon&7 (&fastralsorcery:tree_beacon&7) on your Resonating Crafting Table! Plant trees around it—it turns them into ghostly green shadow-trees and continuously harvests their wood and leaves without breaking the actual trees!"
+				"&7Craft a &2Tree Beacon&7 on your Resonating Crafting Table! Plant trees around it—it turns them into ghostly green shadow-trees and continuously harvests their wood and leaves without breaking the actual trees!"
 			],
 			x: 9.0, y: 25.0,
 			dependencies: ["ast_22_altar_tier2_resonating_table"],
 			optional: true,
 			tasks: [ { type: "item", item: "astralsorcery:tree_beacon", count: 1 } ],
-			rewards: [ { type: "xp_levels", xp_levels: 3 } ]
+			rewards: [
+				{ id: "8785C35EB9B3CB7D", type: "random", table_id: "astral_starlight" },
+				{ type: "xp_levels", xp_levels: 3 }
+			]
 		},
 		{
 			id: "ast_56_celestial_gateway",
 			title: "&956. Starlight Teleportation: The Celestial Gateway",
 			description: [
-				"&7Craft &9Celestial Gateways&7 (&fastralsorcery:celestial_gateway&7) on your Resonating Crafting Table and place them on multi-block Sooty Marble platforms under open sky across different bases or dimensions!",
+				"&7Craft &9Celestial Gateways&7 on your Resonating Crafting Table and place them on multi-block Sooty Marble platforms under open sky across different bases or dimensions!",
 				"",
 				"&7Standing on a Celestial Gateway displays glowing stars in the dome around you corresponding to every other Gateway you have built—look at a star and sneak to teleport there!"
 			],
@@ -1102,13 +1207,16 @@
 			dependencies: ["ast_22_altar_tier2_resonating_table"],
 			optional: true,
 			tasks: [ { type: "item", item: "astralsorcery:celestial_gateway", count: 2 } ],
-			rewards: [ { type: "xp_levels", xp_levels: 4 } ]
+			rewards: [
+				{ id: "18E012747CA0CD80", type: "item", item: "astralsorcery:sooty_marble_raw", count: 32 },
+				{ type: "xp_levels", xp_levels: 4 }
+			]
 		},
 		{
 			id: "ast_57_resplendent_prism",
 			title: "&d57. Curios Enchantment Booster: The Resplendent Prism!",
 			description: [
-				"&7Craft the &dResplendent Prism&7 (&fastralsorcery:enchantment_amulet&7) on your &eLuminous Crafting Altar (Tier 3)&7 and equip it in your Curios Necklace/Charm slot!",
+				"&7Craft the &dResplendent Prism&7 on your &eLuminous Crafting Altar (Tier 3)&7 and equip it in your Curios Necklace/Charm slot!",
 				"",
 				"&6&lWhy Every Player Should Wear a Resplendent Prism:",
 				"&7It rolls random &a+1 to +2 bonus levels to existing enchantments&7 across all of your equipped armor and weapons (and can even be enhanced further on the Tier 4 Iridescent Altar with a Settled Artifact)!"
@@ -1118,19 +1226,25 @@
 			shape: "pentagon",
 			dependencies: ["ast_24_altar_tier3_luminous_altar"],
 			tasks: [ { type: "item", item: "astralsorcery:enchantment_amulet", count: 1 } ],
-			rewards: [ { type: "xp_levels", xp_levels: 5 } ]
+			rewards: [
+				{ id: "4C9738C3E680BAE7", type: "random", table_id: "apothic_arcana" },
+				{ type: "xp_levels", xp_levels: 5 }
+			]
 		},
 		{
 			id: "ast_58_illumination_wand",
 			title: "&e58. Colored Starlight: The Illumination Wand",
 			description: [
-				"&7Attune a crystal to the minor constellation &eLucerna&7 and craft an &eIllumination Wand&7 (&fastralsorcery:illumination_wand&7)—it places permanent, non-solid colored starlight lights anywhere and can make blocks blast-resistant!"
+				"&7Attune a crystal to the minor constellation &eLucerna&7 and craft an &eIllumination Wand&7—it places permanent, non-solid colored starlight lights anywhere and can make blocks blast-resistant!"
 			],
 			x: 18.0, y: 22.0,
 			dependencies: ["ast_32_seven_minor_constellations"],
 			optional: true,
 			tasks: [ { type: "item", item: "astralsorcery:illumination_wand", count: 1 } ],
-			rewards: [ { type: "xp_levels", xp_levels: 3 } ]
+			rewards: [
+				{ id: "9F9675968CC49E0E", type: "item", item: "astralsorcery:illumination_powder", count: 16 },
+				{ type: "xp_levels", xp_levels: 3 }
+			]
 		},
 		{
 			id: "ast_59_astral_progression_integrations",
@@ -1138,10 +1252,10 @@
 			description: [
 				"&7Verify that you have crafted all key Astral Sorcery ingredients required across the Main Storyline:",
 				"&8• &bAquamarine & Illumination Powder: &7Phase 1A Seashelves & Phase 1B ME Controller.",
-				"&8• &9Starmetal Ingots: &7Phase 2 Teleport Pad, AE2 Quantum Rings, Phase 5 Necklace of the Desert & Phase 7 Cosmic Alloy Smithing Template.",
+				"&8• &9Starmetal Ingots: &7Phase 2 Teleport Pad, AE2 Quantum Rings, Phase 3 Attunement Altar, Phase 5 Necklace of the Desert & Phase 7 Cosmic Alloy Smithing Template.",
 				"&8• &fGlass Lenses: &7Phase 1A Advanced Solar Gen, Phase 4 Fluid Laser Base, Tier 1 Rocket, Solar Neutron Activators & Phase 7 Ore Laser Base.",
 				"&8• &bLiquid Starlight: &7Phase 4 bucket-free Cryo Fuel synthesis in the IF Dissolution Chamber.",
-				"&8• &bCelestial Crystals: &7Phase 5 Void Eye (Ender Guardian), Phase 6 Unobtainium Template & Phase 7 Angel Ring!"
+				"&8• &bCelestial Crystals: &7Phase 5 Void Eye (Ender Guardian), Phase 6 Unobtainium Template & Phase 7 Apotheosis Augmenting Table!"
 			],
 			x: 21.0, y: 22.0,
 			size: 1.4,
@@ -1154,7 +1268,7 @@
 				{ type: "item", item: "astralsorcery:celestial_crystal", count: 2 }
 			],
 			rewards: [
-				{ type: "item", item: "astralsorcery:celestial_crystal", count: 2 },
+				{ id: "B4B05AC416CE3018", type: "random", table_id: "tier_5_cataclysm" },
 				{ type: "xp_levels", xp_levels: 6 }
 			]
 		},
@@ -1179,6 +1293,7 @@
 			],
 			tasks: [ { type: "item", item: "astralsorcery:celestial_crystal", count: 4 } ],
 			rewards: [
+				{ id: "AE9F98EE5DCAEC1E", type: "random", table_id: "tier_7_endgame" },
 				{ type: "toast", title: "60 Astral Quests Mastered!", description: "You are the Grand Archmage of Astral Sorcery 2.0!" },
 				{ type: "xp_levels", xp_levels: 20 }
 			]

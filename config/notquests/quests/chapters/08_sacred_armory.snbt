@@ -34,10 +34,15 @@
 			id: "arm_cosmetic_and_elytra",
 			title: "&dCosmetic Armor Trophies & Curios Slots",
 			description: [
-				"&7Want to wear badass Dragonsteel, Ignitium, or Cursium armor without losing the godlike protection of your Sacred Armor?",
+				"&7Want to wear Dragonsteel, Ignitium, or Cursium armor without losing the godlike protection of your Sacred Armor?",
 				"",
-				"&8• &eCosmetic Armor Reworked: &7Open your inventory and click the small armor icon to access 4 visual-only Cosmetic Armor slots! Place any crafted 0-stat Ice and Fire or Cataclysm armor there to show off your boss trophies!",
-				"&8• &bElytra & Jetpack (Curios): &7Your Elytra or Mekanism Jetpack goes into your Curios Back slot (or Angel Ring in Ring slot), so you never have to unequip your Sacred Chestplate!"
+				"&d&lCosmetic Armor Reworked:",
+				"&8• &7Open your inventory and click the small armor icon to access &d4 visual-only Cosmetic Armor slots&7.",
+				"&8• &7Place any crafted 0-stat Ice and Fire or Cataclysm armor there to show off your boss trophies!",
+				"",
+				"&b&lElytra & Jetpack (Curios):",
+				"&8• &7Your Elytra or Mekanism Jetpack equips into your &bCurios Back slot&7, so you never unequip your Sacred Chestplate.",
+				"&8• &7In Phase 7, roll permanent &eCreative Flight&7 directly onto your Mythic Unobtainium Chestplate via the &dAugmenting Table&7!"
 			],
 			x: 0.0, y: -2.5,
 			shape: "rsquare",
@@ -101,7 +106,7 @@
 			dependencies: ["arm_tier1_diamond", "0C7C80BC93C9A6BE"],
 			tasks: [ { id: "ARMT000000000009", type: "item", item: "minecraft:netherite_upgrade_smithing_template", count: 1 } ],
 			rewards: [
-				{ id: "ARMR000000000009", type: "item", item: "minecraft:netherite_upgrade_smithing_template" },
+				{ id: "ARMR000000000009", type: "item", item: "minecraft:diamond", count: 7 },
 				{ id: "ARMR000000000010", type: "xp", xp: 100 }
 			]
 		},
@@ -142,7 +147,7 @@
 				{ id: "ARMT000000000014", type: "item", item: "allthemodium:allthemodium_upgrade_smithing_template", count: 1 }
 			],
 			rewards: [
-				{ id: "ARMR000000000013", type: "item", item: "allthemodium:allthemodium_upgrade_smithing_template" },
+				{ id: "ARMR000000000013", type: "item", item: "allthemodium:allthemodium_nugget", count: 6 },
 				{ id: "ARMR000000000014", type: "xp_levels", xp_levels: 3 }
 			]
 		},
@@ -177,14 +182,14 @@
 			description: [
 				"&7Find a large two-sided &8Bastion Remnant&7 in the Nether (with lava lakes and a central bridge), place a block underneath the &8Suspicious Soul Sand&7 sticking out of the Blackstone walls/bridges, and brush it for the &aVibranium Upgrade Smithing Template&7!",
 				"",
-				"&6&lCustom KubeJS Duplication (Requires The Other):",
-				"&7To duplicate the Vibranium Template for all 8 pieces of your gear, combine &a1x Vibranium Template + 5x Allthemodium Ingots + 2x Dragon Bones + 1x Ancient Stone (from The Other)&7!"
+				"&6&lTemplate Duplication (Requires The Other):",
+				"&8• &7Combine &a1x Vibranium Template + 5x Allthemodium Ingots + 2x Dragon Bones + 1x Ancient Stone (from The Other)&7 to duplicate templates for all 8 pieces of your gear!"
 			],
 			x: 18.5, y: 0.0,
 			dependencies: ["arm_tier3_allthemodium", "p3_mine_vibranium"],
 			tasks: [ { id: "ARMT000000000019", type: "item", item: "allthemodium:vibranium_upgrade_smithing_template", count: 1 } ],
 			rewards: [
-				{ id: "ARMR000000000017", type: "item", item: "allthemodium:vibranium_upgrade_smithing_template" },
+				{ id: "ARMR000000000017", type: "item", item: "allthemodium:allthemodium_ingot", count: 5 },
 				{ id: "ARMR000000000018", type: "xp_levels", xp_levels: 4 }
 			]
 		},
@@ -195,7 +200,7 @@
 				"&7Upgrade your Allthemodium Armor into &aVibranium Armor&7 (32 Defense, 9 Toughness/piece, 0.8 Knockback Resistance/piece, 105 Enchantability)!",
 				"",
 				"&bHermetic Space Preparation (Phase 4):",
-				"&7In Phase 4, you will decompose crafted Ad Astra Space Suits into &bSpace Enchanted Books&7 (&9Space Breathing, Acid Rain Resistance, Thermal/Cryo Protection, Gravity Normalizing&7) and apply them directly onto this &aVibranium Armor&7 to fight Ice Dragons on Glacio and the 6 Cataclysm Titans!"
+				"&7In Phase 4, you will decompose crafted Ad Astra Space Suits (&fSpace Suit ➔ Netherite Space Suit ➔ Jet Suit&7) into &bSpace Enchanted Books&7 (&9Space Breathing, Acid Rain Proof, Space Fire Proof, Gravity Normalizing&7) and apply them directly onto this &aVibranium Armor&7 to conquer Venus, Glacio, and the 6 Cataclysm Titans!"
 			],
 			x: 21.5, y: 0.0,
 			size: 1.5,
@@ -218,7 +223,7 @@
 			description: [
 				"&7In &6Tech, Scales & Rockets&7, standard crafting recipes for Giselle Space Enchantments are disabled!",
 				"",
-				"&7Instead, craft a standard &fAd Astra Space Suit&7 once as an intermediate, then decompose it in the &bIF Dissolution Chamber / Altar&7 into &bSpace Breathing&7 & &bGravity Normalizing&7 Enchanted Books and apply them directly to your &aVibranium Armor&7!"
+				"&7Instead, craft all 4 pieces of a standard &fAd Astra Space Suit&7 once as an intermediate, then combine them in a &fCrafting Table&7 with Aquamarine, Illumination Powder, and a Book to bind &bSpace Breathing&7 for your &aVibranium Helmet&7!"
 			],
 			x: 20.5, y: 1.75,
 			dependencies: ["arm_tier4_vibranium", "765E9198DEA62531"],
@@ -229,7 +234,7 @@
 				{ id: "ARMT000000000027", type: "item", item: "ad_astra:space_boots", count: 1 }
 			],
 			rewards: [
-				{ id: "ARMR000000000021", type: "item", item: "ad_astra:oxygen_tank" },
+				{ id: "ARMR000000000021", type: "item", item: "ad_astra:gas_tank" },
 				{ id: "ARMR000000000022", type: "xp_levels", xp_levels: 3 }
 			]
 		},
@@ -237,9 +242,9 @@
 			id: "arm_hermetic_step2_netherite_jetsuit",
 			title: "&4Hermetic Seal 2: Netherite & Jet Suit Enchants",
 			description: [
-				"&7Craft the &8Netherite Space Suit&7 and &4Jet Suit&7 using Ostrum and Calorite, then decompose them in the Dissolution Chamber / Altar to extract &6Space Fire Proof&7 and &aAcid Rain Proof&7 Enchanted Books for your &aSacred Vibranium Armor&7!",
+				"&7Craft the &8Netherite Space Suit&7 pieces to extract &aAcid Rain Proof&7 (Helmet + Pants) and &6Space Fire Proof&7 (Boots + Fire Dragonsteel), then upgrade your saved &8Netherite Space Suit&7 chestplate with Venusian &4Calorite&7 into the &4Jet Suit&7 and decompose it into &dGravity Normalizing&7!",
 				"",
-				"&7Your Vibranium Armor is now 100% hermetically sealed for Venus and Glacio—and those space enchantments will carry over onto your &dUnobtainium Armor&7 in Phase 6!"
+				"&7Your Vibranium Armor is now 100% hermetically sealed for Venus and Glacio—and those space enchantments carry over onto your &dUnobtainium Armor&7 in Phase 6!"
 			],
 			x: 22.5, y: 1.75,
 			dependencies: ["arm_hermetic_step1_space_suit", "F8BB6EE9EB71D928"],
@@ -258,13 +263,13 @@
 			description: [
 				"&7First, conquer the &cTrial Spawner&7 inside the diamond-shaped Library of an &6ATM Dungeon in The Other&7 to claim your first &dUnobtainium Upgrade Smithing Template&7!",
 				"",
-				"&6&lCustom KubeJS Astral Altar Duplication (1 -> 3 Templates):",
-				"&7Because vanilla Crafting Table duplication is disabled, multiply your template on the &dAstral Sorcery Altar&7 using:",
+				"&6&lIridescent Altar Duplication (1 -> 3 Templates):",
+				"&7Because vanilla Crafting Table duplication is disabled, multiply your template on the &dIridescent Crafting Altar (Tier 4)&7 using:",
 				"&8• &d1x Unobtainium Upgrade Smithing Template &7(from the Trial Spawner)",
-				"&8• &eAncient Metal Ingots &7(Ancient Remnant)",
-				"&8• &8Monstrous Horn &7(Netherite Monstrosity)",
-				"&8• &6Piglich Hearts &7(&fallthemodium:piglich_heart&7 from The Other)",
-				"&8• &bCelestial Crystal &7& &9Starmetal Ingots &7(Astral Sorcery)"
+				"&8• &e4x Ancient Metal Ingots &7(Ancient Remnant)",
+				"&8• &81x Monstrous Horn &7(Netherite Monstrosity)",
+				"&8• &62x Piglich Hearts &7(from Pigliches in The Other)",
+				"&8• &b1x Celestial Crystal &7& &94x Starmetal Ingots &7(on Focus Relays) + &bLiquid Starlight&7 & Powders"
 			],
 			x: 25.0, y: 0.0,
 			size: 1.35,
@@ -274,7 +279,7 @@
 				{ id: "ARMT000000000030", type: "item", item: "allthemodium:unobtainium_upgrade_smithing_template", count: 3 }
 			],
 			rewards: [
-				{ id: "ARMR000000000025", type: "item", item: "allthemodium:unobtainium_upgrade_smithing_template", count: 2 },
+				{ id: "ARMR000000000025", type: "random", table_id: "tier_5_cataclysm" },
 				{ id: "ARMR000000000026", type: "xp_levels", xp_levels: 6 }
 			]
 		},
@@ -409,8 +414,12 @@
 			title: "&dDivine Smithing Catalysts: Template & Singularity",
 			description: [
 				"&7Once you slay &4The Harbinger&7 in Phase 7 for &4Witherite Ingots&7, forge the two custom catalysts required for the final tool evolution:",
-				"&81. &6Cosmic Alloy Smithing Template (Iridescent Altar): &7Unobtainium Template + Starmetal + Fire, Lightning & Ice Dragonsteel + Desh, Ostrum & Calorite + Witherite Ingot.",
-				"&82. &dTri-Realm Alloy Singularity (IF Dissolution Chamber): &7All 3 Dual ATM Alloys + 2,000 mB Ether Gas + Pellet of Antimatter + Entro Ingot + The Allthemodium Carrot + Witherite Ingot + Cataclysmic Flux."
+				"",
+				"&6&l1. Cosmic Alloy Smithing Template (Iridescent Altar):",
+				"&8• &7Unobtainium Template + &9Starmetal &7+ &cFire&7, &9Lightning &7& &bIce Dragonsteel &7+ &6Desh&7, &5Ostrum &7& &4Calorite &7+ &4Witherite Ingot &7+ &d4x Cataclysmic Flux &7(Focus Relays) + &bLiquid Starlight&7.",
+				"",
+				"&d&l2. Tri-Realm Alloy Singularity (IF Dissolution Chamber):",
+				"&8• &7All 3 Dual ATM Alloys + &32,000 mB Ether Gas &7+ &dPellet of Antimatter &7+ &aEntro Ingot &7+ &6The Allthemodium Carrot &7+ &4Witherite Ingot &7+ &dCataclysmic Flux&7."
 			],
 			x: 30.5, y: -2.5,
 			size: 1.4,
@@ -421,7 +430,7 @@
 				{ id: "ARMT000000000056", type: "item", item: "kubejs:tri_realm_alloy_singularity", count: 1 }
 			],
 			rewards: [
-				{ id: "ARMR000000000040", type: "item", item: "kubejs:cosmic_alloy_smithing_template", count: 3 },
+				{ id: "ARMR000000000040", type: "random", table_id: "tier_7_endgame" },
 				{ id: "ARMR000000000041", type: "xp_levels", xp_levels: 8 }
 			]
 		},
@@ -444,6 +453,7 @@
 				{ id: "ARMT000000000060", type: "item", item: "allthemodium:alloy_shovel", count: 1 }
 			],
 			rewards: [
+				{ id: "D4B7FBE233411A6D", type: "random", table_id: "tier_7_endgame" },
 				{
 					id: "ARMR000000000042",
 					type: "toast",
@@ -480,7 +490,10 @@
 			dependencies: ["arm_cosmetic_dragon_scale", "p3_fire_dragonforge"],
 			optional: true,
 			tasks: [ { id: "ARMT000000000062", type: "item", item: "iceandfire:dragonsteel_fire_chestplate", count: 1 } ],
-			rewards: [ { id: "ARMR000000000046", type: "xp_levels", xp_levels: 3 } ]
+			rewards: [
+				{ id: "8DCAC0FD5311E23E", type: "random", table_id: "tier_3_draconic" },
+				{ id: "ARMR000000000046", type: "xp_levels", xp_levels: 3 }
+			]
 		},
 		{
 			id: "arm_cosmetic_cataclysm",
@@ -492,13 +505,16 @@
 			dependencies: ["arm_cosmetic_dragonsteel", "010D00D471244C85"],
 			optional: true,
 			tasks: [ { id: "ARMT000000000063", type: "item", item: "cataclysm:ignitium_chestplate", count: 1 } ],
-			rewards: [ { id: "ARMR000000000047", type: "xp_levels", xp_levels: 4 } ]
+			rewards: [
+				{ id: "4D79A34C37C642E6", type: "random", table_id: "tier_5_cataclysm" },
+				{ id: "ARMR000000000047", type: "xp_levels", xp_levels: 4 }
+			]
 		},
 		{
 			id: "arm_bp_leather",
 			title: "&6Backpack Step 1: Leather Backpack",
 			description: [
-				"&7Your &eSophisticated Backpack&7 grows alongside your Sacred Armor from Phase 0 to Phase 7 (since Industrial Foregoing's Infinity Backpack is removed)!",
+				"&7Your &eSophisticated Backpack&7 grows alongside your Sacred Armor from Leather up to Netherite and &dStack Upgrade Tier 4&7 (since Industrial Foregoing's Infinity Backpack is removed)!",
 				"",
 				"&7Craft a Leather &6Backpack&7 in Phase 0."
 			],
@@ -597,7 +613,10 @@
 				{ id: "ARMT000000000071", type: "item", item: "sophisticatedbackpacks:advanced_feeding_upgrade", count: 1 },
 				{ id: "ARMT000000000072", type: "item", item: "sophisticatedbackpacks:advanced_compacting_upgrade", count: 1 }
 			],
-			rewards: [ { id: "ARMR000000000060", type: "xp_levels", xp_levels: 2 } ]
+			rewards: [
+				{ id: "010D40EA9F2E117B", type: "item", item: "sophisticatedbackpacks:upgrade_base", count: 2 },
+				{ id: "ARMR000000000060", type: "xp_levels", xp_levels: 2 }
+			]
 		},
 		{
 			id: "arm_bp_everlasting_tank",
@@ -605,13 +624,16 @@
 			description: [
 				"&7Install a &cTank Upgrade&7, &eBattery Upgrade&7, or &dEverlasting Upgrade&7 (using a Nether Star so your backpack can never despawn or be destroyed!).",
 				"",
-				"&cPack Rule Reminder: &7If you use a Smelting/Auto-Smelting upgrade, remember that &dRaw Unobtainium&7 is strictly blacklisted and can only be smelted inside the Mekanism Combiner!"
+				"&cPack Rule Reminder: &7If you use a Smelting/Auto-Smelting upgrade, remember that &dRaw Unobtainium&7 is strictly blacklisted and can only be fused inside the Mekanism Combiner!"
 			],
 			x: 11.5, y: -7.0,
 			dependencies: ["arm_bp_netherite"],
 			optional: true,
 			tasks: [ { id: "ARMT000000000073", type: "item", item: "sophisticatedbackpacks:everlasting_upgrade", count: 1 } ],
-			rewards: [ { id: "ARMR000000000061", type: "xp_levels", xp_levels: 3 } ]
+			rewards: [
+				{ id: "1F1BE0AD886A1877", type: "random", table_id: "tier_2_allthemodium" },
+				{ id: "ARMR000000000061", type: "xp_levels", xp_levels: 3 }
+			]
 		},
 		{
 			id: "arm_bp_stack_1_2",
@@ -626,7 +648,7 @@
 				{ id: "ARMT000000000075", type: "item", item: "sophisticatedbackpacks:stack_upgrade_tier_2", count: 1 }
 			],
 			rewards: [
-				{ id: "ARMR000000000062", type: "item", item: "sophisticatedbackpacks:stack_upgrade_tier_2" },
+				{ id: "ARMR000000000062", type: "item", item: "minecraft:diamond", count: 4 },
 				{ id: "ARMR000000000063", type: "xp_levels", xp_levels: 2 }
 			]
 		},
@@ -645,33 +667,19 @@
 				{ id: "ARMT000000000077", type: "item", item: "sophisticatedbackpacks:stack_upgrade_tier_4", count: 1 }
 			],
 			rewards: [
-				{ id: "ARMR000000000064", type: "item", item: "sophisticatedbackpacks:stack_upgrade_tier_4" },
+				{ id: "ARMR000000000064", type: "random", table_id: "tier_3_draconic" },
 				{ id: "ARMR000000000065", type: "xp_levels", xp_levels: 4 }
 			]
-		},
-		{
-			id: "arm_bp_infinity",
-			title: "&d&lThe Crown Jewel: Backpack Infinity Upgrade (Phase 7)",
-			description: [
-				"&7After cooking &6The Allthemodium Apple&7, slaying &4The Harbinger&7, and synthesizing &dAntimatter&7 in Phase 7, combine them with an Unobtainium Block and Stack Upgrade Tier 4 to craft the &dInfinity Upgrade&7 (&fsophisticatedbackpacks:infinity_upgrade&7)!",
-				"",
-				"&7Every single item stack inside your backpack becomes infinite!"
-			],
-			x: 21.5, y: -5.0,
-			size: 1.5,
-			shape: "gear",
-			dependencies: ["arm_bp_stack_3_4", "p7_allthemodium_apple"],
-			tasks: [ { id: "ARMT000000000078", type: "item", item: "sophisticatedbackpacks:infinity_upgrade", count: 1 } ],
-			rewards: [ { id: "ARMR000000000066", type: "xp_levels", xp_levels: 10 } ]
 		},
 		{
 			id: "arm_bhc_amulet_canister",
 			title: "&cVitality Alchemy: Heart Amulet & Canisters",
 			description: [
-				"&7With &eBaubley Heart Canisters&7 and &eColorful Hearts&7, you can expand your health pool from 10 Hearts (1 row) all the way to &c50 Hearts (5 full color-coded rows)&7!",
+				"&7With &eBaubley Heart Canisters&7 and &eColorful Hearts&7, expand your health pool from 10 Hearts (1 row) all the way to &c50 Hearts (5 full color-coded rows)&7!",
 				"",
-				"&6&lCustom KubeJS Canister Recipe:",
-				"&7Combine &bOsmium&7, &fIron&7, and &cCarminite&7 (from the Twilight Forest Dark Tower) to forge empty &7Canisters&7 (&fbhc:canister&7), and craft a &cHeart Amulet&7 to hold them in your Curios slot!"
+				"&6&lPack Recipe – Empty Canister (Phase 1B):",
+				"&8• &7Combine &bOsmium Ingot&7, &fIron Ingots&7, and &cCarminite&7 (Twilight Forest Dark Tower) to forge empty &7Canisters&7.",
+				"&8• &7Craft a &cHeart Amulet&7 and equip it in your Curios slot to hold your Heart Canisters!"
 			],
 			x: 3.5, y: 4.0,
 			size: 1.35,
@@ -682,7 +690,7 @@
 				{ id: "ARMT000000000080", type: "item", item: "bhc:heart_amulet", count: 1 }
 			],
 			rewards: [
-				{ id: "ARMR000000000067", type: "item", item: "bhc:canister", count: 4 },
+				{ id: "ARMR000000000067", type: "item", item: "bhc:red_heart", count: 4 },
 				{ id: "ARMR000000000068", type: "xp_levels", xp_levels: 2 }
 			]
 		},
@@ -690,7 +698,7 @@
 			id: "arm_bhc_red_prep",
 			title: "&cRed Canister Catalyst: Mead & Red Hearts",
 			description: [
-				"&7Slay standard hostile mobs to collect &cRed Hearts&7 (&fbhc:red_heart&7), ferment &eMead&7 inside a Brewin' And Chewin' Keg, and obtain &6Meef Stroganoff&7 from the Twilight Labyrinth!"
+				"&7Slay standard hostile mobs to collect &cRed Hearts&7, ferment &eMead&7 inside a Brewin' And Chewin' Keg, and obtain &6Meef Stroganoff&7 (or another Twilight Delight feast) from the Twilight Labyrinth!"
 			],
 			x: 5.5, y: 5.5,
 			dependencies: ["arm_bhc_amulet_canister"],
@@ -699,7 +707,7 @@
 				{ id: "ARMT000000000082", type: "item", item: "brewinandchewin:mead", count: 1 }
 			],
 			rewards: [
-				{ id: "ARMR000000000069", type: "item", item: "brewinandchewin:mead", count: 2 },
+				{ id: "ARMR000000000069", type: "random", table_id: "delight_feast" },
 				{ id: "ARMR000000000070", type: "xp", xp: 100 }
 			]
 		},
@@ -707,11 +715,11 @@
 			id: "arm_bhc_red_1",
 			title: "&c2nd Row (Phase 1B): Red Heart Canister",
 			description: [
-				"&6&lCustom KubeJS Recipe – Red Heart Canister:",
-				"&8• &7Empty Canister (&fbhc:canister&7) & &cRed Heart &7(dropped by standard hostile mobs)",
-				"&8• &6Meef Stroganoff &7(&ftwilightforest:meef_stroganoff&7 from Minoshroom / Twilight Flavors & Delight)",
-				"&8• &cCarminite &7(&ftwilightforest:carminite&7)",
-				"&8• &eMead &7(&fbrewinandchewin:mead&7 from the Keg)"
+				"&6&lPack Recipe – Red Heart Canister:",
+				"&8• &7Empty Canister & &c2x Red Hearts &7(dropped by standard hostile mobs)",
+				"&8• &62x Meef Stroganoff &7(or Twilight Delight feast)",
+				"&8• &cCarminite &7& &f2x Bones",
+				"&8• &eMead &7(fermented in your Keg)"
 			],
 			x: 7.5, y: 4.0,
 			size: 1.35,
@@ -742,7 +750,7 @@
 			id: "arm_bhc_yellow_prep",
 			title: "&6Yellow Canister Catalyst: Bloody Mary & Dragon Bones",
 			description: [
-				"&7Slay bosses (such as the Wither or Twilight guardians) for &eYellow Hearts&7 (&fbhc:yellow_heart&7), gather &fDragon Bones&7 in The Other, and ferment &cBloody Mary&7 in your Keg!"
+				"&7Slay bosses (such as the Wither or Twilight guardians) for &eYellow Hearts&7, gather &fDragon Bones&7 in The Other, and ferment &cBloody Mary&7 in your Keg!"
 			],
 			x: 10.5, y: 4.0,
 			dependencies: ["arm_bhc_red_1", "p3_slay_fire_dragon"],
@@ -751,7 +759,7 @@
 				{ id: "ARMT000000000086", type: "item", item: "brewinandchewin:bloody_mary", count: 1 }
 			],
 			rewards: [
-				{ id: "ARMR000000000075", type: "item", item: "brewinandchewin:bloody_mary", count: 2 },
+				{ id: "ARMR000000000075", type: "item", item: "iceandfire:dragonbone", count: 6 },
 				{ id: "ARMR000000000076", type: "xp_levels", xp_levels: 3 }
 			]
 		},
@@ -759,11 +767,10 @@
 			id: "arm_bhc_yellow_1",
 			title: "&63rd Row (Phase 3): Orange / Yellow Heart Canister",
 			description: [
-				"&6&lCustom KubeJS Recipe – Orange / Yellow Heart Canister:",
-				"&8• &cRed Heart Canister &7& &eYellow Heart &7(dropped by bosses like the Wither)",
-				"&8• &fDragon Bone &7(&ficeandfire:dragonbone&7)",
-				"&8• &6Allthemodium Ingot &7(&fallthemodium:allthemodium_ingot&7)",
-				"&8• &cBloody Mary / Cocktail &7(&fbrewinandchewin:bloody_mary&7 / &dCocktails Delight&7)"
+				"&6&lPack Recipe – Orange / Yellow Heart Canister:",
+				"&8• &cRed Heart Canister &7& &e2x Yellow Hearts &7(dropped by bosses like the Wither)",
+				"&8• &f3x Dragon Bones &7& &6Allthemodium Ingot",
+				"&8• &cBloody Mary &7& &dCocktails Delight Drink"
 			],
 			x: 12.5, y: 4.0,
 			size: 1.35,
@@ -792,7 +799,7 @@
 			id: "arm_bhc_green_prep",
 			title: "&aGreen Canister Catalyst: Dragon Leg & Space Metals",
 			description: [
-				"&7Slay the Ender Dragon for &aGreen Hearts&7 (&fbhc:green_heart&7), cook &5Dragon Leg with Sauce&7 (&fends_delight:dragon_leg_with_sauce&7), and bring back &6Desh&7 and &5Ostrum&7 from the Moon and Mars!"
+				"&7Slay the Ender Dragon for &aGreen Hearts&7, cook &5Dragon Leg with Sauce&7 (End's Delight), and bring back &6Desh&7 and &5Ostrum&7 from the Moon and Mars!"
 			],
 			x: 15.5, y: 4.0,
 			dependencies: ["arm_bhc_yellow_1", "E5CEF073E0A3D7E8"],
@@ -801,7 +808,7 @@
 				{ id: "ARMT000000000090", type: "item", item: "ends_delight:dragon_leg_with_sauce", count: 1 }
 			],
 			rewards: [
-				{ id: "ARMR000000000081", type: "item", item: "ends_delight:dragon_leg_with_sauce" },
+				{ id: "ARMR000000000081", type: "item", item: "ad_astra:desh_ingot", count: 4 },
 				{ id: "ARMR000000000082", type: "xp_levels", xp_levels: 4 }
 			]
 		},
@@ -809,11 +816,10 @@
 			id: "arm_bhc_green_1",
 			title: "&a4th Row (Phase 4): Green Heart Canister",
 			description: [
-				"&6&lCustom KubeJS Recipe – Green Heart Canister:",
-				"&8• &eYellow Heart Canister &7& &aGreen Heart &7(dropped by the Ender Dragon)",
-				"&8• &6Desh Ingot &7(&fad_astra:desh_ingot&7 – Moon)",
-				"&8• &5Ostrum Ingot &7(&fad_astra:ostrum_ingot&7 – Mars)",
-				"&8• &5Dragon Leg with Sauce &7(&fends_delight:dragon_leg_with_sauce&7)"
+				"&6&lPack Recipe – Green Heart Canister:",
+				"&8• &eYellow Heart Canister &7& &a2x Green Hearts &7(dropped by the Ender Dragon)",
+				"&8• &64x Desh Ingots &7(Moon) & &5Ostrum Ingot &7(Mars)",
+				"&8• &5Dragon Leg with Sauce &7(End's Delight)"
 			],
 			x: 17.5, y: 4.0,
 			size: 1.35,
@@ -842,7 +848,7 @@
 			id: "arm_bhc_blue_prep",
 			title: "&9Soul Heart Amulet & Blue Canister Prep",
 			description: [
-				"&7Upgrade your Heart Amulet into the &6Soul Heart Amulet&7 (&fbhc:soul_heart_amulet&7) and prepare &bGuardian Soup&7 (&foceansdelight:guardian_soup&7) alongside &9Blue Hearts&7 (&fbhc:blue_heart&7)!"
+				"&7Upgrade your Heart Amulet into the &6Soul Heart Amulet&7 and prepare &bGuardian Soup&7 alongside &9Blue Hearts&7!"
 			],
 			x: 20.5, y: 4.0,
 			dependencies: ["arm_bhc_green_1", "30D6B532FF1866E0"],
@@ -859,12 +865,10 @@
 			id: "arm_bhc_blue_1",
 			title: "&95th Row (Phase 6): Blue Heart Canister",
 			description: [
-				"&6&lCustom KubeJS Recipe – Blue Heart Canister:",
-				"&8• &aGreen Heart Canister &7& &9Blue Heart &7(dropped by Warden / Evoker / Cataclysm bosses)",
-				"&8• &bCursium Ingot &7(&fcataclysm:cursium_ingot&7 – Maledictus)",
-				"&8• &6Ignitium Ingot &7(&fcataclysm:ignitium_ingot&7 – Ignis)",
-				"&8• &5Void Core &7(&fcataclysm:void_core&7 – Ender Guardian)",
-				"&8• &bUltimate Seafood & Pizza Feast &7(&foceansdelight:guardian_soup&7, &bRoll Delight&7 & &cFarmer's Pizzeria&7)"
+				"&6&lPack Recipe – Blue Heart Canister:",
+				"&8• &aGreen Heart Canister &7& &92x Blue Hearts &7(Warden / Evoker / Cataclysm bosses)",
+				"&8• &bCursium Ingot &7(Maledictus), &6Ignitium Ingot &7(Ignis) & &5Void Core &7(Ender Guardian)",
+				"&8• &bUltimate Seafood & Pizza Feast &7(Guardian Soup, Roll Delight sushi & Abyssal Marinara Pizza)"
 			],
 			x: 22.5, y: 4.0,
 			size: 1.35,
@@ -888,6 +892,7 @@
 			dependencies: ["arm_bhc_blue_1", "arm_bhc_red_10", "arm_bhc_yellow_10", "arm_bhc_green_10"],
 			tasks: [ { id: "ARMT000000000096", type: "item", item: "bhc:blue_heart_canister", count: 10 } ],
 			rewards: [
+				{ id: "61E381E50B493673", type: "random", table_id: "tier_5_cataclysm" },
 				{
 					id: "ARMR000000000091",
 					type: "toast",
@@ -905,15 +910,16 @@
 				"&7You have perfected every single pillar of the Sacred Armory:",
 				"&8• &dFull Unobtainium Sacred Armor &7(Hermetically Sealed & Mythic Reforged)",
 				"&8• &6Full ATM Alloy Weapons & Tools &7(Sword, Pickaxe, Axe & Shovel)",
-				"&8• &dNetherite Backpack with the Creative Infinity Upgrade",
+				"&8• &dNetherite Backpack with Tier 4 Stack Upgrades",
 				"&8• &9All 40 Baubley Heart Canisters (50 Full Hearts)!"
 			],
 			x: 33.5, y: 0.0,
 			size: 2.0,
 			shape: "octagon",
-			dependencies: ["arm_tier5_unobtainium", "arm_tools_atm_alloy_finale", "arm_bp_infinity", "arm_bhc_blue_10"],
+			dependencies: ["arm_tier5_unobtainium", "arm_tools_atm_alloy_finale", "arm_bp_stack_3_4", "arm_bhc_blue_10"],
 			tasks: [ { id: "ARMT000000000097", type: "checkmark" } ],
 			rewards: [
+				{ id: "3FAB33F7511F279F", type: "random", table_id: "tier_7_endgame" },
 				{
 					id: "ARMR000000000093",
 					type: "toast",

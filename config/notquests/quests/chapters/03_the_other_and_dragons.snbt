@@ -12,7 +12,7 @@
 				"&7Place a &6Teleport Pad&7 inside &cThe Nether&7 and Sneak + Right-Click with empty hands to step into &6The Other&7! (&eAlways bring a second Teleport Pad to get back home!&7)",
 				"",
 				"&c&lExtreme Danger Warning:",
-				"&7This dimension is crawling with ancient structures, &6Pigliches (9,999 HP)&7, and Tier 4–5 &cFire&7 and &9Lightning Dragons&7 whose &cHealth and Attack Damage have been DOUBLED (2x)&7 in the pack configuration!",
+				"&7This dimension is crawling with ancient structures, &6Pigliches (9,999 HP)&7, and Tier 4–5 &cFire&7 and &9Lightning Dragons&7 whose &cHealth (1,500 HP = 3x) and Bite Attack (30 DMG)&7 have been heavily boosted in the pack configuration!",
 				"",
 				"&7Do not engage a dragon without enchanted &6Allthemodium&7 or &aVibranium&7 armor and plenty of healing!"
 			],
@@ -52,13 +52,13 @@
 				"&81. &7In &cThe Nether&7, locate a large two-sided &8Bastion Remnant&7 separated by Lava Lakes in the center with a bridge connecting the two halves (your Allthemodium Armor makes Piglins neutral!).",
 				"&82. &7Look for a block of &8Suspicious Soul Sand&7 sticking out among the Blackstone on bridges, walls, or near small chests.",
 				"&83. &cIMPORTANT: &7Place a solid block &aunderneath&7 the Suspicious Soul Sand before brushing it so the template cannot fall into the lava below!",
-				"&84. &eCustom KubeJS Duplication: &7To duplicate the template in a Crafting Table, combine &a1x Vibranium Template + 5x Allthemodium Ingots + 2x Dragon Bones + 1x Ancient Stone (from The Other)&7!"
+				"&84. &eTemplate Duplication: &7To duplicate the template in a Crafting Table, combine &a1x Vibranium Template + 5x Allthemodium Ingots + 2x Dragon Bones + 1x Ancient Stone (from The Other)&7!"
 			],
 			x: 2.0, y: -2.0,
 			dependencies: ["p3_enter_the_other", "P3Q0000000000001"],
 			tasks: [ { id: "P3T0000000000002", type: "item", item: "allthemodium:vibranium_upgrade_smithing_template", count: 1 } ],
 			rewards: [
-				{ id: "P3R0000000000003", type: "item", item: "allthemodium:vibranium_upgrade_smithing_template" },
+				{ id: "P3R0000000000003", type: "item", item: "allthemodium:allthemodium_ingot", count: 5 },
 				{ id: "P3R0000000000004", type: "xp_levels", xp_levels: 3 }
 			]
 		},
@@ -78,7 +78,7 @@
 			dependencies: ["p3_enter_the_other"],
 			tasks: [ { id: "58ABDD5FCFD1D82A", type: "item", item: "allthemodium:vibranium_ingot", count: 8 } ],
 			rewards: [
-				{ id: "ED4473A1A3675365", type: "item", item: "allthemodium:vibranium_ingot", count: 4 },
+				{ id: "ED4473A1A3675365", type: "item", item: "mekanism:alloy_atomic", count: 4 },
 				{ id: "D001CBBA138A5D3F", type: "random", table_id: "tier_3_draconic" },
 				{ id: "6321531B444F1C9D", type: "xp_levels", xp_levels: 5 }
 			]
@@ -158,7 +158,7 @@
 				{ id: "P3T0000000000025", type: "item", item: "allthemodium:piglich_heart", count: 2 }
 			],
 			rewards: [
-				{ id: "P3R0000000000029", type: "item", item: "allthemodium:piglich_heart", count: 2 },
+				{ id: "P3R0000000000029", type: "random", table_id: "tier_3_draconic" },
 				{ id: "P3R0000000000030", type: "xp_levels", xp_levels: 5 }
 			]
 		},
@@ -177,7 +177,7 @@
 				{ id: "6BAB060375D22A57", type: "item", item: "sophisticatedbackpacks:stack_upgrade_tier_4", count: 1 }
 			],
 			rewards: [
-				{ id: "BAC734347DF9F38C", type: "item", item: "sophisticatedbackpacks:stack_upgrade_tier_4" },
+				{ id: "BAC734347DF9F38C", type: "item", item: "iceandfire:dragon_bone_block", count: 4 },
 				{ id: "3F9B5EC6C39721A0", type: "xp_levels", xp_levels: 3 }
 			]
 		},
@@ -202,7 +202,7 @@
 			id: "p3_allthemodium_carrot",
 			title: "&6&lEnd of Hunger: The Allthemodium Carrot!",
 			description: [
-				"&7In your Cooking Pot (or Dissolution Chamber), combine &6Allthemodium Ingots&7, a &6Golden Carrot&7, and pinnacle agricultural dishes from the early and mid-game Delight mods (&eFarmer's, Corn, Sunflower, Rustic & My Nether's Delight&7) to create &6The Allthemodium Carrot&7!",
+				"&7In your &eFarmer's Delight Cooking Pot&7 (with a &6Golden Carrot&7 in the container slot), combine &61x Allthemodium Ingot&7 with pinnacle dishes from 5 Delight mods (&6Stuffed Pumpkin&7, &6Nachos&7, &6Coffee&7, &eSunflower Oil&7 & &cRoast Stuffed Hoglin&7) to create &6The Allthemodium Carrot&7!",
 				"",
 				"&6&lWhy The Allthemodium Carrot is Legendary:",
 				"&8• &aUltimate Boss-Fight Food: &7Eating it grants pure &eSaturation for 5 full minutes (6,000 ticks)&7—keeping your hunger and natural regeneration maxed out during brutal dragon and titan fights!",
@@ -214,7 +214,7 @@
 			dependencies: ["p3_mine_vibranium"],
 			tasks: [ { id: "A0A1B2C3D4E5F613", type: "item", item: "allthemodium:allthemodium_carrot", count: 1 } ],
 			rewards: [
-				{ id: "A0A1B2C3D4E5F610", type: "item", item: "allthemodium:allthemodium_carrot" },
+				{ id: "A0A1B2C3D4E5F610", type: "item", item: "minecraft:golden_carrot", count: 16 },
 				{ id: "A0A1B2C3D4E5F611", type: "random", table_id: "delight_feast" },
 				{ id: "A0A1B2C3D4E5F612", type: "xp_levels", xp_levels: 5 }
 			]
@@ -234,7 +234,7 @@
 				{ id: "P3T0000000000011", type: "item", item: "brewinandchewin:fiery_fondue_pot", count: 1 }
 			],
 			rewards: [
-				{ id: "P3R0000000000011", type: "item", item: "brewinandchewin:bloody_mary", count: 2 },
+				{ id: "P3R0000000000011", type: "random", table_id: "delight_feast" },
 				{ id: "P3R0000000000012", type: "xp_levels", xp_levels: 3 }
 			]
 		},
@@ -256,8 +256,8 @@
 				{ id: "7E4836201A05C111", type: "item", item: "iceandfire:dragonbone", count: 16 }
 			],
 			rewards: [
-				{ id: "2FCC8C7789FF5091", type: "item", item: "iceandfire:fire_dragon_blood", count: 4 },
-				{ id: "A4437D7A92C675FA", type: "item", item: "iceandfire:dragonbone", count: 16 },
+				{ id: "2FCC8C7789FF5091", type: "random", table_id: "tier_3_draconic" },
+				{ id: "A4437D7A92C675FA", type: "item", item: "minecraft:glass_bottle", count: 16 },
 				{ id: "7BF0738CFE7230B9", type: "xp_levels", xp_levels: 5 }
 			]
 		},
@@ -309,7 +309,7 @@
 			optional: true,
 			tasks: [ { id: "P3T0000000000013", type: "item", item: "bhc:yellow_heart_canister", count: 10 } ],
 			rewards: [
-				{ id: "P3R0000000000015", type: "item", item: "bhc:yellow_heart_canister", count: 2 },
+				{ id: "P3R0000000000015", type: "random", table_id: "tier_3_draconic" },
 				{ id: "P3R0000000000016", type: "xp_levels", xp_levels: 4 }
 			]
 		},
@@ -332,7 +332,7 @@
 				{ id: "72FF65077EB4DDEB", type: "item", item: "iceandfire:lightning_dragon_blood", count: 4 }
 			],
 			rewards: [
-				{ id: "378D73704966D25D", type: "item", item: "iceandfire:lightning_dragon_blood", count: 4 },
+				{ id: "378D73704966D25D", type: "item", item: "iceandfire:dragon_meal", count: 16 },
 				{ id: "65C5E9EDAD80C5BD", type: "random", table_id: "tier_3_draconic" },
 				{ id: "D9C75872F2FA1DCB", type: "xp_levels", xp_levels: 5 }
 			]
@@ -355,7 +355,7 @@
 				{ id: "P3T0000000000015", type: "item", item: "iceandfire:dragon_stick", count: 1 }
 			],
 			rewards: [
-				{ id: "P3R0000000000017", type: "item", item: "iceandfire:dragon_meal", count: 16 },
+				{ id: "P3R0000000000017", type: "item", item: "iceandfire:dragon_bone_block", count: 8 },
 				{ id: "P3R0000000000018", type: "xp_levels", xp_levels: 4 }
 			]
 		},
@@ -392,7 +392,7 @@
 			dependencies: ["p3_slay_fire_dragon", "P3Q0000000000010"],
 			tasks: [ { id: "23C6AE5A730D017A", type: "item", item: "iceandfire:dragonsteel_fire_ingot", count: 4 } ],
 			rewards: [
-				{ id: "470DDFB53FFEE977", type: "item", item: "iceandfire:dragonsteel_fire_ingot", count: 4 },
+				{ id: "470DDFB53FFEE977", type: "random", table_id: "tier_3_draconic" },
 				{ id: "3D00FF9FEA9C0055", type: "xp_levels", xp_levels: 5 }
 			]
 		},
@@ -427,7 +427,7 @@
 			dependencies: ["p3_slay_lightning_dragon", "P3Q0000000000011"],
 			tasks: [ { id: "D282DE6CC6E65A49", type: "item", item: "iceandfire:dragonsteel_lightning_ingot", count: 4 } ],
 			rewards: [
-				{ id: "E0CDE1F72C049ABF", type: "item", item: "iceandfire:dragonsteel_lightning_ingot", count: 4 },
+				{ id: "E0CDE1F72C049ABF", type: "random", table_id: "tier_3_draconic" },
 				{ id: "6053889B7167EEB9", type: "xp_levels", xp_levels: 5 }
 			]
 		},
@@ -479,8 +479,28 @@
 			dependencies: ["A73C98E8914F3FC9", "p3_slay_fire_dragon"],
 			tasks: [ { id: "03044938A674660D", type: "item", item: "apothic_enchanting:endshelf", count: 2 } ],
 			rewards: [
-				{ id: "19F4649EFD31FDB1", type: "item", item: "apothic_enchanting:endshelf" },
+				{ id: "19F4649EFD31FDB1", type: "random", table_id: "apothic_arcana" },
 				{ id: "ABE1D9D9A4274064", type: "xp_levels", xp_levels: 4 }
+			]
+		},
+		{
+			id: "952944313FA5EBB1",
+			title: "&bWorld Tier: Ascent & Gem Cutting Table",
+			description: [
+				"&7Obtaining &aVibranium&7 and &fDragon Bones&7 in The Other unlocks the &5Ascent World Tier&7 (press &eCtrl + T&7 to activate it for Rare/Epic loot, Normal Gems, and Max Eterna 60)!",
+				"",
+				"&7Craft the &bGem Cutting Table&7 (Vibranium + Dragon Bone + Gem-Fused Slate + Shears) to fuse duplicate Gems into higher purities, and the &eSigil of Withdrawal&7 to safely remove socketed Gems from your Sacred Gear!"
+			],
+			x: 13.5, y: -4.5,
+			shape: "pentagon",
+			dependencies: ["9D0E2631C838D313"],
+			tasks: [
+				{ id: "D4DB8F50D0674F8B", type: "item", item: "apotheosis:gem_cutting_table", count: 1 },
+				{ id: "6B6B55DE877AD0BD", type: "item", item: "apotheosis:sigil_of_withdrawal", count: 1 }
+			],
+			rewards: [
+				{ id: "2BC85523D74E5CED", type: "random", table_id: "apothic_arcana" },
+				{ id: "678A485511551370", type: "xp_levels", xp_levels: 4 }
 			]
 		},
 		{
@@ -500,7 +520,7 @@
 			dependencies: ["p3_slay_fire_dragon", "p3_slay_lightning_dragon"],
 			tasks: [ { id: "0F469861B3E54EB0", type: "item", item: "industrialforegoing:machine_frame_advanced", count: 2 } ],
 			rewards: [
-				{ id: "262B4F1226D66045", type: "item", item: "industrialforegoing:machine_frame_advanced" },
+				{ id: "262B4F1226D66045", type: "item", item: "industrialforegoing:plastic", count: 16 },
 				{ id: "027ACD918E581A3E", type: "xp_levels", xp_levels: 4 }
 			]
 		},
@@ -559,12 +579,12 @@
 		},
 		{
 			id: "B84F199E49AEE32D",
-			title: "&9Astral Tier 3: Celestial Altar & Attunement",
+			title: "&9Astral Tier 3: Luminous Crafting Altar & Attunement",
 			description: [
 				"&7Expand your Astral Sorcery sanctuary with the Tier 3 structures:",
 				"",
-				"&81. &bCelestial / Luminous Crafting Altar (Tier 3): &7Upgrade your Tier 2 Altar using Allthemodium, draconic materials, Resonating Gems, Stardust, and Liquid Starlight (plus the second raised ring of Focus Relays). It adds a slot for &bAttuned Crystals&7!",
-				"&82. &9Attunement Altar: &7Build a wide &8Sooty Marble&7 floor under open sky. Hold a &fConstellation Paper&7 at night near the altar to see ghost positions for &bFocus Relays&7! Once the pattern lights up, stand on the altar to &eattune yourself&7 and unlock the &630-Level Perk Tree&7!"
+				"&81. &bLuminous Crafting Altar (Tier 3): &7Upgrade your Tier 2 Resonating Crafting Table using a Resonating Gem, Gold Ingots, Runed Marble, 3 Stardust on the ground, and 3 Buckets of Liquid Starlight (plus the second raised ring of Focus Relays). It adds a constellation focus slot for &bAttuned Crystals&7!",
+				"&82. &9Attunement Altar (Gated): &7Crafted with &6Allthemodium&7, &9Starmetal&7, &fDragon Bones&7, and &bAquamarine&7! Build a wide &8Sooty Marble&7 floor under open sky, hold a &fConstellation Paper&7 at night near the altar to place &bFocus Relays&7, and stand on the altar to unlock the &630-Level Perk Tree&7!"
 			],
 			x: 7.0, y: 4.0,
 			size: 1.35,
@@ -597,8 +617,8 @@
 				{ id: "4795EF4403C11DFC", type: "item", item: "astralsorcery:celestial_crystal", count: 1 }
 			],
 			rewards: [
-				{ id: "94BF761289781F9D", type: "item", item: "astralsorcery:glass_lens", count: 4 },
-				{ id: "D07A0F5942C5F5E4", type: "item", item: "astralsorcery:celestial_crystal" },
+				{ id: "94BF761289781F9D", type: "random", table_id: "astral_starlight" },
+				{ id: "D07A0F5942C5F5E4", type: "item", item: "astralsorcery:stardust", count: 8 },
 				{ id: "1D606257E07D3F99", type: "xp_levels", xp_levels: 5 }
 			]
 		},

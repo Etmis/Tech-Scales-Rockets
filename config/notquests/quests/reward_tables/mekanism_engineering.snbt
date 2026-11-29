@@ -1,0 +1,18 @@
+{
+	id: "mekanism_engineering",
+	title: "&3Mekanism Engineering Crate",
+	icon: "mekanism:upgrade_speed",
+	rewards: [
+		{ item: "mekanism:upgrade_speed", count: 4, weight: 10 },
+		{ item: "mekanism:upgrade_energy", count: 4, weight: 10 },
+		{ item: "mekanism:upgrade_muffling", count: 4, weight: 6 },
+		{ item: "mekanism:enriched_redstone", count: 8, weight: 10 },
+		{ item: "mekanism:enriched_carbon", count: 8, weight: 10 },
+		{ item: "mekanism:enriched_diamond", count: 4, weight: 6 },
+		{ item: "mekanism:enriched_obsidian", count: 4, weight: 5 },
+		{ item: "mekanism:advanced_universal_cable", count: 16, weight: 8 },
+		{ item: "mekanism:advanced_mechanical_pipe", count: 16, weight: 8 },
+		{ item: "mekanism:advanced_pressurized_tube", count: 16, weight: 8 },
+		{ item: "mekanism:ingot_steel", count: 12, weight: 9 }
+	]
+}

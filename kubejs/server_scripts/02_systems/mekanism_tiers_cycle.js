@@ -51,7 +51,7 @@ ServerEvents.recipes(event => {
     baseTiers.forEach(tier => {
         const installerId = `mekanism:${tier.name}_tier_installer`
 
-        // A) Upravený recept na Tier Installer (bez prostředního itemu)
+        // A) Upravený recept na Tier Installer (vždy prázdný střed!)
         event.remove({ output: installerId })
         event.shaped(installerId, [
             'MCM',
@@ -97,31 +97,34 @@ ServerEvents.recipes(event => {
     // ========================================================================
     const extraTiers = [
         {
-            name: 'absolute', // 11 slotů (Fáze 5/6: Ancient Remnant + Monstrosity)
+            name: 'absolute', // 11 slotů (Vlna 5A: Ancient Remnant + Monstrosity)
             prevNamespace: 'mekanism',
             prevTier: 'ultimate',
             circuit: 'mekanism_extras:absolute_control_circuit',
             catalyst: 'cataclysm:ancient_metal_ingot',
             secondary: 'ad_astra:calorite_ingot',
-            bossCore: 'cataclysm:monstrous_horn'
+            leftCore: 'cataclysm:monstrous_horn',
+            rightCore: 'cataclysm:monstrous_horn'
         },
         {
-            name: 'supreme',  // 13 slotů (Fáze 6: Unobtainium + Ignis + Leviathan)
+            name: 'supreme',  // 13 slotů (Fáze 6: Unobtainium + Ignis + Leviathan Abyssal Egg)
             prevNamespace: 'mekanism_extras',
             prevTier: 'absolute',
             circuit: 'mekanism_extras:supreme_control_circuit',
             catalyst: 'allthemodium:unobtainium_ingot',
             secondary: 'cataclysm:ignitium_ingot',
-            bossCore: 'cataclysm:abyssal_egg'
+            leftCore: 'cataclysm:abyssal_egg',
+            rightCore: 'cataclysm:ignitium_ingot'
         },
         {
-            name: 'cosmic',   // 15 slotů (Fáze 6: Unobtainium + Ender Guardian + Maledictus)
+            name: 'cosmic',   // 15 slotů (Fáze 6: Unobtainium + Void Core + Cursium + Celestial Crystal)
             prevNamespace: 'mekanism_extras',
             prevTier: 'supreme',
             circuit: 'mekanism_extras:cosmic_control_circuit',
             catalyst: 'allthemodium:unobtainium_ingot',
-            secondary: 'cataclysm:cursium_ingot',
-            bossCore: 'cataclysm:void_core'
+            secondary: 'astralsorcery:celestial_crystal',
+            leftCore: 'cataclysm:void_core',
+            rightCore: 'cataclysm:cursium_ingot'
         },
         {
             name: 'infinite', // 17 slotů (Fáze 7: Antihmota + Harbinger + Masterchef Apple)
@@ -130,23 +133,25 @@ ServerEvents.recipes(event => {
             circuit: 'mekanism_extras:infinite_control_circuit',
             catalyst: 'mekanism:pellet_antimatter',
             secondary: 'cataclysm:witherite_ingot',
-            bossCore: 'allthemodium:allthemodium_apple'
+            leftCore: 'allthemodium:allthemodium_apple',
+            rightCore: 'cataclysm:witherite_ingot'
         }
     ]
 
     extraTiers.forEach(tier => {
         const installerId = `mekanism_extras:${tier.name}_tier_installer`
 
-        // A) Upravený recept na Extras Tier Installer (bez prostředního itemu)
+        // A) Upravený recept na Extras Tier Installer (VŽDY prázdný střed!)
         event.remove({ output: installerId })
         event.shaped(installerId, [
             'MCM',
-            'B B',
+            'L R',
             'MSM'
         ], {
             M: tier.catalyst,
             C: tier.circuit,
-            B: tier.bossCore,
+            L: tier.leftCore,
+            R: tier.rightCore,
             S: tier.secondary
         })
 
@@ -160,13 +165,14 @@ ServerEvents.recipes(event => {
                 type: 'mekanism:mek_data',
                 pattern: [
                     'MCM',
-                    'BIB',
+                    'LIR',
                     'MSM'
                 ],
                 key: {
                     M: { item: tier.catalyst },
                     C: { item: tier.circuit },
-                    B: { item: tier.bossCore },
+                    L: { item: tier.leftCore },
+                    R: { item: tier.rightCore },
                     S: { item: tier.secondary },
                     I: { item: coreMachine }
                 },

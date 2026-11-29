@@ -1,0 +1,15 @@
+{
+	id: "ae2_logistics",
+	title: "&bAE2 Digital Logistics Cache",
+	icon: "ae2:fluix_smart_cable",
+	rewards: [
+		{ item: "ae2:certus_quartz_crystal", count: 16, weight: 12 },
+		{ item: "ae2:fluix_crystal", count: 12, weight: 10 },
+		{ item: "ae2:fluix_smart_cable", count: 16, weight: 10 },
+		{ item: "ae2:speed_card", count: 4, weight: 8 },
+		{ item: "ae2:capacity_card", count: 4, weight: 8 },
+		{ item: "ae2:blank_pattern", count: 8, weight: 9 },
+		{ item: "ae2:quartz_fiber", count: 16, weight: 8 },
+		{ item: "ae2:silicon", count: 16, weight: 10 }
+	]
+}

@@ -1,0 +1,15 @@
+{
+	id: "tier_5_cataclysm",
+	title: "&4Phase 5-6: Cataclysmic & Cosmic Vault",
+	icon: "ad_astra:calorite_ingot",
+	rewards: [
+		{ item: "ad_astra:calorite_ingot", count: 6, weight: 9 },
+		{ item: "iceandfire:ice_dragon_blood", count: 4, weight: 8 },
+		{ item: "astralsorcery:celestial_crystal", count: 2, weight: 6 },
+		{ item: "mekanism:ultimate_control_circuit", count: 3, weight: 7 },
+		{ item: "mekanism:fluorite_gem", count: 24, weight: 9 },
+		{ item: "mekanism:ingot_uranium", count: 16, weight: 8 },
+		{ item: "minecraft:golden_apple", count: 4, weight: 8 },
+		{ item: "minecraft:nether_star", count: 1, weight: 5 }
+	]
+}

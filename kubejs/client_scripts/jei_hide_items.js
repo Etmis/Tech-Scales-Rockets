@@ -2,8 +2,11 @@
 
 RecipeViewerEvents.removeEntries('item', event => {
     const hiddenItems = [
-        // 0. Zakázaný Alloy Paxel (kvůli bugům s enchanty)
+        // 0. Zakázaný Alloy Paxel & vyřazené batohové upgrady
         'allthemodium:alloy_paxel',
+        'sophisticatedbackpacks:infinity_upgrade',
+        'sophisticatedbackpacks:survival_infinity_upgrade',
+        'sophisticatedbackpacks:stack_upgrade_omega_tier',
 
         // 1. Mekanism (MekaSuit, Meka-Tool, Moduly)
         'mekanism:meka_tool',
@@ -14,7 +17,7 @@ RecipeViewerEvents.removeEntries('item', event => {
         'mekanism:modification_station',
         'mekanism:module_base',
 
-        // 2. L_Ender's Cataclysm (Vedlejší zbraně)
+        // 2. L_Ender's Cataclysm (Všechny vedlejší zbraně a štíty)
         'cataclysm:the_incinerator',
         'cataclysm:tidal_claws',
         'cataclysm:soul_render',
@@ -34,6 +37,13 @@ RecipeViewerEvents.removeEntries('item', event => {
         'cataclysm:khopesh',
         'cataclysm:coral_spear',
         'cataclysm:coral_bardiche',
+        'cataclysm:gauntlet_of_guard',
+        'cataclysm:gauntlet_of_bulwark',
+        'cataclysm:gauntlet_of_maelstrom',
+        'cataclysm:bulwark_of_the_flame',
+        'cataclysm:azure_sea_shield',
+        'cataclysm:cursed_bow',
+        'cataclysm:wrath_of_the_desert',
 
         // 3. Industrial Foregoing (Infinity výbava + zakázané stroje)
         'industrialforegoing:infinity_drill',
@@ -61,20 +71,24 @@ RecipeViewerEvents.removeEntries('item', event => {
 
     hiddenItems.forEach(item => event.remove(item))
 
+    // Skrytí Black Steel zbraní/nástrojů z Cataclysmu (ingoty a bloky zůstávají!)
+    event.remove(/^cataclysm:black_steel_(sword|pickaxe|axe|shovel|hoe|targe)$/)
+
     // Skrytí všech Mekanism modulů
     event.remove(/^mekanism:module_.*/)
     event.remove(/^mekanism_extras:module_.*/)
 
-    // Ice and Fire: Skrytí POUZE Dragonsteel nástrojů a zbraní (Ingoty, Zbroje a Dragonforge ZŮSTÁVAJÍ!)
+    // Ice and Fire: Skrytí všech zbraní a nástrojů (Ingoty, Zbroje a Dragonforge ZŮSTÁVAJÍ!)
     event.remove(/^iceandfire:dragonsteel_.*_(sword|pickaxe|axe|shovel|hoe)$/)
-
-    // Skrytí nástrojů a zbraní z dračích kostí
     event.remove(/^iceandfire:dragonbone_(sword|pickaxe|axe|shovel|hoe|bow).*/)
+    event.remove(/^iceandfire:(silver|copper|myrmex_desert|myrmex_jungle|hippocampus|dread|troll_weapon)_(sword|pickaxe|axe|shovel|hoe|slapper|column|frost|hammer|trunk).*/)
+    event.remove(/^iceandfire:(tide_trident|stymphalian_bird_dagger|amphithere_macuahuitl|phantasmal_blade|ghost_sword|dread_.*_sword|lich_staff)$/)
 })
 
 RecipeViewerEvents.removeCategories(event => {
     event.remove('emi:tag')
     event.remove('twilightforest:uncrafting')
+    event.remove('cataclysm:weapon_infusion')
     event.remove('ae2:p2p_attunement')
     event.remove('minecraft:tag_recipes/item')
     event.remove('minecraft:tag_recipes/block')
@@ -85,6 +99,9 @@ ItemEvents.modifyTooltips(event => {
         /^iceandfire:armor_.*_(helmet|chestplate|leggings|boots)$/,
         /^iceandfire:tide_.*_(helmet|chestplate|leggings|boots)$/,
         /^iceandfire:dragonsteel_.*_(helmet|chestplate|leggings|boots)$/,
+        /^iceandfire:(deathworm|myrmex_desert|myrmex_jungle|sheep)_.*(helmet|chestplate|leggings|boots)$/,
+        'iceandfire:blindfold',
+        'iceandfire:earplugs',
         'cataclysm:ignitium_helmet',
         'cataclysm:ignitium_chestplate',
         'cataclysm:ignitium_elytra_chestplate',

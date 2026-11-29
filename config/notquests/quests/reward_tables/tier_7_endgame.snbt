@@ -1,0 +1,14 @@
+{
+	id: "tier_7_endgame",
+	title: "&dPhase 7: Antimatter & Godhood Reliquary",
+	icon: "allthemodium:unobtainium_ingot",
+	rewards: [
+		{ item: "allthemodium:unobtainium_ingot", count: 2, weight: 6 },
+		{ item: "apotheosis:godforged_pearl", count: 3, weight: 9 },
+		{ item: "apotheosis:sigil_of_enhancement", count: 2, weight: 7 },
+		{ item: "astralsorcery:celestial_crystal", count: 3, weight: 8 },
+		{ item: "mekanism:alloy_atomic", count: 8, weight: 8 },
+		{ item: "minecraft:enchanted_golden_apple", count: 2, weight: 5 },
+		{ item: "minecraft:nether_star", count: 2, weight: 6 }
+	]
+}

@@ -9,17 +9,19 @@
 			id: "apo_welcome",
 			title: "&5&lApothic Mastery: Beyond Vanilla Limits",
 			description: [
-				"&7Because you carry one single &eSacred Armor & Tool Line&7 throughout the entire pack, &5Apothic Enchanting&7, &6Apotheosis Gems/Affixes&7, and &4Apothic Spawners&7 are the primary way to scale your combat power against 2x-boosted Dragons and Cataclysm Titans!",
+				"&7Because you carry one single &eSacred Armor & Tool Line&7 throughout the entire pack, &5Apothic Enchanting&7, &6Apotheosis Gems/Affixes&7, and &4Apothic Spawners&7 scale your power from Phase 0 to Phase 7!",
 				"",
 				"&c&lImportant Pack Rules:",
-				"&8• &7Industrial Foregoing's Enchantment Factory, Applicator, and Extractor are &c&lremoved&7 to preserve Apothic Enchanting!",
-				"&8• &7Industrial Foregoing's Mob Duplicator is &c&lremoved&7 to preserve Apothic Spawners!",
+				"&8• &6World Tiers (Ctrl + T): &7All 5 World Tiers (&aHaven -> Frontier -> Ascent -> Summit -> Pinnacle&7), Adventure Tables, and Sigils are phase-gated.",
+				"&8• &5Restored Enchantment Caps: &7Default Apotheosis caps are active (&bProtection VIII, Sharpness IX, Efficiency IX, Fortune/Looting VIII, Unbreaking VIII, Feather Falling XI, Capturing VII&7), while Protection & Armor formulas are rebalanced so every Sacred Armor tier matters.",
+				"&8• &bPotion Charms & Flight: &7Charms only activate inside a &eCurios Charm slot&7—brew and infuse an Unbreakable &bPotion of Flying&7 Charm for mid-to-late flight, or unlock permanent &eCreative Flight&7 on your Mythic Chestplate via the &dAugmenting Table&7 in Phase 7!",
+				"&8• &cRemoved Tech Bypass: &7Industrial Foregoing's Enchantment machines & Mob Duplicator are removed to preserve Apothic Enchanting & Spawners.",
 				"",
-				"&eUnderstanding the 4 Enchanting Stats:",
-				"&8• &aEterna: &7Determines the maximum XP level of the Enchanting Table (up to Level 100!).",
-				"&8• &cQuanta: &7Increases random variance around the base Eterna level (can roll much higher—or lower unless rectified!).",
-				"&8• &dArcana: &7Guarantees more enchantments per roll and makes rare enchantments common.",
-				"&8• &eRectification: &7Blocks negative Quanta variance so your rolls only go UP!"
+				"&e&lThe 4 Enchanting Stats:",
+				"&8• &aEterna: &7Sets maximum Enchanting Table XP level (up to Level 100 in Pinnacle).",
+				"&8• &cQuanta: &7Adds variance above/below your Eterna level (negative rolls are blocked by Rectification).",
+				"&8• &dArcana: &7Guarantees more enchantments per roll and boosts rare enchantments.",
+				"&8• &eRectification: &7Prevents negative Quanta rolls so your variance only pushes UP!"
 			],
 			x: 0.0, y: 0.0,
 			size: 1.65,
@@ -51,7 +53,8 @@
 			id: "apo_hellshelf",
 			title: "&cTier 1A: Hellshelves (Phase 1A)",
 			description: [
-				"&7In Phase 1A, combine Nether bricks, Blaze Rods, and Twilight elements to craft &cHellshelves&7!",
+				"&6&lPack Recipe – Hellshelf:",
+				"&7Combine &cNether Bricks&7, &aNaga Scales&7, &bAquamarine&7, and a &6Bookshelf&7 to craft &cHellshelves&7!",
 				"",
 				"&7Hellshelves provide your first step past Eterna 15 along with extra &cQuanta&7."
 			],
@@ -60,7 +63,7 @@
 			dependencies: ["apo_welcome", "apo_vanilla_shelves_skulls", "p1a_slay_naga"],
 			tasks: [ { id: "APOT000000000003", type: "item", item: "apothic_enchanting:hellshelf", count: 4 } ],
 			rewards: [
-				{ id: "APOR000000000006", type: "item", item: "apothic_enchanting:hellshelf", count: 2 },
+				{ id: "APOR000000000006", type: "item", item: "minecraft:blaze_rod", count: 4 },
 				{ id: "APOR000000000007", type: "xp_levels", xp_levels: 3 }
 			]
 		},
@@ -70,7 +73,7 @@
 			description: [
 				"&7Place a regular &cHellshelf&7 inside your Enchanting Table (with Lapis Lazuli) to perform &6Infusion Enchanting&7, turning it into an &cInfused Hellshelf&7!",
 				"",
-				"&7Then upgrade your Infused Hellshelves into &4Blazing Hellshelves&7 (high Eterna) or &6Glowing Hellshelves&7 (high Quanta) to reach &aEterna 45&7!"
+				"&7Then upgrade Infused Hellshelves into &4Blazing Hellshelves&7 (high Eterna) or &6Glowing Hellshelves&7 (high Quanta) to reach &aEterna 45&7!"
 			],
 			x: 5.5, y: -1.5,
 			dependencies: ["apo_hellshelf"],
@@ -87,17 +90,17 @@
 			id: "apo_seashelf",
 			title: "&bTier 1B: Seashelves (Phase 1A)",
 			description: [
-				"&6&lCustom KubeJS Recipe – Seashelf:",
-				"&7Requires &aNaga Scales&7 (&ftwilightforest:naga_scale&7) + &bAquamarine&7 (&fastralsorcery:aquamarine&7)!",
+				"&6&lPack Recipe – Seashelf:",
+				"&7Combine &3Prismarine Bricks&7, &aNaga Scales&7, &bAquamarine&7, and a &6Bookshelf&7!",
 				"",
-				"&7Seashelves boost both &aEterna&7 and &dArcana&7 (and are also needed for &aApplied Experienced&7 in Phase 1B!)."
+				"&7Seashelves boost both &aEterna&7 and &dArcana&7 (and are also required for &aApplied Experienced&7 in Phase 1B!)."
 			],
 			x: 3.5, y: 1.5,
 			shape: "rsquare",
 			dependencies: ["apo_welcome", "apo_vanilla_shelves_skulls", "p1a_slay_naga"],
 			tasks: [ { id: "APOT000000000006", type: "item", item: "apothic_enchanting:seashelf", count: 4 } ],
 			rewards: [
-				{ id: "APOR000000000010", type: "item", item: "apothic_enchanting:seashelf", count: 2 },
+				{ id: "APOR000000000010", type: "item", item: "minecraft:prismarine_crystals", count: 8 },
 				{ id: "APOR000000000011", type: "xp_levels", xp_levels: 3 }
 			]
 		},
@@ -122,7 +125,7 @@
 			id: "apo_sightshelf_tomes",
 			title: "&eShelves of Sight & Scrap Tomes",
 			description: [
-				"&7Craft &6Shelves of Sight&7 so you can see the exact list of enchantments you will receive before clicking, and craft &eScrap Tomes&7 / &bExtraction Tomes&7 to strip enchantments off unwanted gear onto books!"
+				"&7Craft &6Shelves of Sight&7 so you can preview the exact list of enchantments you will receive before clicking, and craft &eScrap Tomes&7 / &bExtraction Tomes&7 to strip enchantments off unwanted gear onto books!"
 			],
 			x: 5.5, y: 0.0,
 			dependencies: ["apo_blazing_glowing_hellshelf", "apo_crystalline_heart_seashelf"],
@@ -132,7 +135,7 @@
 				{ id: "APOT000000000010", type: "item", item: "apothic_enchanting:scrap_tome", count: 2 }
 			],
 			rewards: [
-				{ id: "APOR000000000014", type: "item", item: "apothic_enchanting:scrap_tome", count: 4 },
+				{ id: "APOR000000000014", type: "random", table_id: "apothic_arcana" },
 				{ id: "APOR000000000015", type: "xp_levels", xp_levels: 2 }
 			]
 		},
@@ -140,8 +143,8 @@
 			id: "apo_dormant_deepshelf",
 			title: "&3Tier 2: Dormant Deepshelves (Phase 2)",
 			description: [
-				"&6&lCustom KubeJS Recipe – Dormant Deepshelf:",
-				"&7Requires &6Allthemodium Ingots&7 (&fallthemodium:allthemodium_ingot&7) + &3Echo Shards&7 (&fminecraft:echo_shard&7)!",
+				"&6&lPack Recipe – Dormant Deepshelf:",
+				"&7Combine &8Cracked Deepslate Tiles&7, &3Echo Shards&7, &6Allthemodium Ingots&7, and a &cHellshelf&7!",
 				"",
 				"&7Infuse Dormant Deepshelves in a Level 45+ Enchanting Table to awaken them into &3Deepshelves&7!"
 			],
@@ -151,21 +154,21 @@
 			dependencies: ["apo_hellshelf", "apo_seashelf", "p2_mine_allthemodium", "731ED6939FBA42FA"],
 			tasks: [ { id: "APOT000000000011", type: "item", item: "apothic_enchanting:dormant_deepshelf", count: 4 } ],
 			rewards: [
-				{ id: "APOR000000000016", type: "item", item: "apothic_enchanting:dormant_deepshelf", count: 2 },
+				{ id: "APOR000000000016", type: "random", table_id: "apothic_arcana" },
 				{ id: "APOR000000000017", type: "xp_levels", xp_levels: 4 }
 			]
 		},
 		{
 			id: "apo_echoing_soul_deepshelf",
-			title: "&3Echoing & Soul-Touched Sculkshelves",
+			title: "&3Echoing & Soul-Touched Deepshelves",
 			description: [
-				"&7Upgrade your awakened &3Deepshelves&7 using Echo Shards and Sculk Shriekers/Sensors into &3Echoing Sculkshelves&7 and &bSoul-Touched Sculkshelves&7—pushing your Enchanting Table up to &aEterna 60–70&7!"
+				"&7Upgrade your awakened &3Deepshelves&7 using Echo Shards and Sculk components into &3Echoing Deepshelves&7 and &bSoul-Touched Deepshelves&7—pushing your Enchanting Table up to &aEterna 60–70&7! (&eTip: You need an Echoing Deepshelf to craft Endshelves in Phase 3!&7)"
 			],
 			x: 8.0, y: -2.5,
 			dependencies: ["apo_dormant_deepshelf"],
 			tasks: [
-				{ id: "APOT000000000012", type: "item", item: "apothic_enchanting:echoing_sculkshelf", count: 1 },
-				{ id: "APOT000000000013", type: "item", item: "apothic_enchanting:soul_touched_sculkshelf", count: 1 }
+				{ id: "APOT000000000012", type: "item", item: "apothic_enchanting:echoing_deepshelf", count: 1 },
+				{ id: "APOT000000000013", type: "item", item: "apothic_enchanting:soul_touched_deepshelf", count: 1 }
 			],
 			rewards: [
 				{ id: "APOR000000000018", type: "item", item: "minecraft:echo_shard", count: 2 },
@@ -176,8 +179,8 @@
 			id: "apo_endshelf",
 			title: "&dTier 3: Endshelves (Phase 3)",
 			description: [
-				"&6&lCustom KubeJS Recipe – Endshelf:",
-				"&7Requires &aVibranium Ingots&7 (&fallthemodium:vibranium_ingot&7) + &fDragon Bones&7 (&ficeandfire:dragonbone&7)!",
+				"&6&lPack Recipe – Endshelf:",
+				"&7Combine &eEnd Stone Bricks&7, &aVibranium Ingots&7, &fDragon Bones&7, and an &3Echoing Deepshelf&7!",
 				"",
 				"&7Endshelves push your Enchanting Table up to &aEterna 80–90&7!"
 			],
@@ -187,7 +190,7 @@
 			dependencies: ["apo_dormant_deepshelf", "p3_mine_vibranium", "p3_slay_fire_dragon"],
 			tasks: [ { id: "APOT000000000017", type: "item", item: "apothic_enchanting:endshelf", count: 4 } ],
 			rewards: [
-				{ id: "APOR000000000021", type: "item", item: "apothic_enchanting:endshelf", count: 2 },
+				{ id: "APOR000000000021", type: "random", table_id: "tier_3_draconic" },
 				{ id: "APOR000000000022", type: "xp_levels", xp_levels: 5 }
 			]
 		},
@@ -212,20 +215,23 @@
 			id: "apo_treasure_shelf",
 			title: "&6Rolling Treasure Enchants: Treasure Shelf",
 			description: [
-				"&7Want to roll &6Treasure Enchantments&7 (like Mending, Soulbound, or Frost Walker) directly inside your Enchanting Table? Place a &6Treasure Shelf&7 (&fapothic_enchanting:treasure_shelf&7) next to your table!"
+				"&7Want to roll &6Treasure Enchantments&7 (like Mending, Soulbound, or Frost Walker) directly inside your Enchanting Table? Place a &6Treasure Shelf&7 next to your table!"
 			],
 			x: 11.5, y: 2.0,
 			dependencies: ["apo_endshelf"],
 			optional: true,
 			tasks: [ { id: "APOT000000000019", type: "item", item: "apothic_enchanting:treasure_shelf", count: 1 } ],
-			rewards: [ { id: "APOR000000000025", type: "xp_levels", xp_levels: 3 } ]
+			rewards: [
+				{ id: "8DBCC5828E4392E9", type: "random", table_id: "apothic_arcana" },
+				{ id: "APOR000000000025", type: "xp_levels", xp_levels: 3 }
+			]
 		},
 		{
 			id: "apo_pearl_endshelf",
 			title: "&dTier 4: Pearlescent Endshelves (Phase 4)",
 			description: [
-				"&6&lCustom KubeJS Recipe – Pearlescent Endshelf:",
-				"&7Requires lunar &6Desh Plates&7 (&fad_astra:desh_plate&7) + Martian &5Ostrum Plates&7 (&fad_astra:ostrum_plate&7)!",
+				"&6&lPack Recipe – Pearlescent Endshelf:",
+				"&7Combine lunar &6Desh Plates&7, Martian &5Ostrum Plates&7, Ender Pearls, and an &dEndshelf&7!",
 				"",
 				"&7Pearlescent Endshelves provide huge boosts to Eterna, Quanta, and Arcana simultaneously."
 			],
@@ -235,7 +241,7 @@
 			dependencies: ["apo_endshelf", "p4_moon_desh", "E5CEF073E0A3D7E8"],
 			tasks: [ { id: "APOT000000000020", type: "item", item: "apothic_enchanting:pearl_endshelf", count: 4 } ],
 			rewards: [
-				{ id: "APOR000000000026", type: "item", item: "apothic_enchanting:pearl_endshelf", count: 2 },
+				{ id: "APOR000000000026", type: "random", table_id: "tier_4_cosmic" },
 				{ id: "APOR000000000027", type: "xp_levels", xp_levels: 5 }
 			]
 		},
@@ -243,12 +249,15 @@
 			id: "apo_ender_library",
 			title: "&6Library of Alexandria",
 			description: [
-				"&7Infuse your Enchantment Library at high Eterna/Arcana to create the &6Library of Alexandria&7 (&fapothic_enchanting:ender_library&7), increasing the maximum storable enchantment tier even further!"
+				"&7Infuse your Enchantment Library at high Eterna/Arcana to create the &6Library of Alexandria&7, increasing your maximum storable enchantment tier even further!"
 			],
 			x: 15.5, y: -2.5,
 			dependencies: ["apo_library", "apo_pearl_endshelf"],
 			tasks: [ { id: "APOT000000000021", type: "item", item: "apothic_enchanting:ender_library", count: 1 } ],
-			rewards: [ { id: "APOR000000000028", type: "xp_levels", xp_levels: 6 } ]
+			rewards: [
+				{ id: "01658D25020A94C9", type: "random", table_id: "apothic_arcana" },
+				{ id: "APOR000000000028", type: "xp_levels", xp_levels: 6 }
+			]
 		},
 		{
 			id: "apo_specialized_tomes",
@@ -263,19 +272,21 @@
 				{ id: "APOT000000000022", type: "item", item: "apothic_enchanting:weapon_tome", count: 1 },
 				{ id: "APOT000000000023", type: "item", item: "apothic_enchanting:pickaxe_tome", count: 1 }
 			],
-			rewards: [ { id: "APOR000000000029", type: "xp_levels", xp_levels: 3 } ]
+			rewards: [
+				{ id: "BE67875D5FB3F622", type: "item", item: "apothic_enchanting:scrap_tome", count: 4 },
+				{ id: "APOR000000000029", type: "xp_levels", xp_levels: 3 }
+			]
 		},
 		{
 			id: "apo_draconic_endshelf",
 			title: "&5&lTier 5: Draconic Endshelves (Phase 6 Max!)",
 			description: [
-				"&6&lCustom KubeJS Recipe – Draconic Endshelf:",
-				"&8• &dUnobtainium Ingot &7(&fallthemodium:unobtainium_ingot&7)",
-				"&8• &6Ignitium Ingot &7(&fcataclysm:ignitium_ingot&7)",
-				"&8• &bCursium Ingot &7(&fcataclysm:cursium_ingot&7)",
-				"&8• &5Void Core &7(&fcataclysm:void_core&7)",
+				"&6&lPack Recipe – Draconic Endshelf:",
+				"&8• &d4x Unobtainium Ingots &7& &dPearlescent Endshelf",
+				"&8• &6Ignitium Ingot &7(Ignis) & &bCursium Ingot &7(Maledictus)",
+				"&8• &52x Void Cores &7(Ender Guardian)",
 				"",
-				"&7Each &5Draconic Endshelf&7 provides a massive &a+20 Eterna&7—just five of them max out your table at &a100 Eterna (Level 100)&7, leaving plenty of room for Rectifier Tier 3s, Pearlescent Endshelves, and Treasure Shelves!"
+				"&7Each &5Draconic Endshelf&7 provides a massive &a+20 Eterna&7—just five of them max out your table at &a100 Eterna (Level 100)&7, leaving plenty of room for Rectifiers, Pearlescent Endshelves, and Treasure Shelves!"
 			],
 			x: 19.5, y: 0.0,
 			size: 1.65,
@@ -283,7 +294,7 @@
 			dependencies: ["apo_pearl_endshelf", "p6_unobtainium_fusion"],
 			tasks: [ { id: "APOT000000000024", type: "item", item: "apothic_enchanting:draconic_endshelf", count: 4 } ],
 			rewards: [
-				{ id: "2F438C84181B212A", type: "item", item: "apothic_enchanting:draconic_endshelf" },
+				{ id: "2F438C84181B212A", type: "random", table_id: "tier_5_cataclysm" },
 				{
 					id: "APOR000000000030",
 					type: "toast",
@@ -297,50 +308,53 @@
 			id: "apo_world_tiers",
 			title: "&6Apotheosis World Tiers (Ctrl + T)",
 			description: [
-				"&7In &6Apotheosis (1.21.1)&7, rare Affix Gear and Gems drop based on your active &eWorld Tier&7!",
+				"&7In &6Tech, Scales & Rockets&7, Apotheosis &eWorld Tiers&7 are directly tied to the main story Phases—gating loot rarity, Gem purity, invader difficulty, and maximum Enchanting Table &aEterna&7!",
 				"",
 				"&6&lThe 5 World Tiers (Press Ctrl + T):",
-				"&81. &aHaven: &7Starting tier (Common & Uncommon gear).",
-				"&82. &9Frontier: &7Unlocked after equipping full Iron/Diamond & entering the Nether (Rare gear).",
-				"&83. &5Ascent: &7Unlocked after defeating the Wither / entering The End (Epic gear).",
-				"&84. &dSummit: &7Unlocked after slaying the Ender Dragon (Mythic gear begins to drop!).",
-				"&85. &6Pinnacle: &7Unlocked after equipping full Mythic gear & slaying an Apothic Invader in Summit (Flawless/Perfect Gems & max Mythic drops)!",
+				"&81. &aHaven (Phase 0–1A): &7Starting tier (Common/Uncommon loot, Cracked/Chipped Gems, Max Eterna 30).",
+				"&82. &9Frontier (Phase 1B): &7Requires &cCarminite + Fiery Ingot&7 (Uncommon/Rare loot, Flawed Gems, Max Eterna 45).",
+				"&83. &5Ascent (Phase 3): &7Requires &aVibranium Ingot + Dragon Bone&7 (Rare/Epic loot, Normal Gems, Max Eterna 60).",
+				"&84. &dSummit (Phase 5): &7Requires &eAncient Metal + Ignitium Ingot&7 (Epic/Mythic loot, Flawless Gems, Max Eterna 75).",
+				"&85. &6Pinnacle (Phase 6): &7Requires &dUnobtainium + Cursium Ingot&7 (Peak Mythic loot, Perfect Gems, Max Eterna 100 & Creative Flight affixes)!",
 				"",
-				"&eTip: &7Always press &6Ctrl + T&7 as soon as you complete a tier's advancement to manually activate the next World Tier!"
+				"&eTip: &7Always press &6Ctrl + T&7 after unlocking a tier advancement to switch into your new World Tier!"
 			],
 			x: 0.0, y: -5.0,
 			size: 1.35,
 			shape: "pentagon",
 			dependencies: ["apo_welcome"],
 			tasks: [ { id: "APOT000000000025", type: "checkmark" } ],
-			rewards: [ { id: "APOR000000000032", type: "xp_levels", xp_levels: 2 } ]
+			rewards: [
+				{ id: "EC61C95558898A87", type: "random", table_id: "apothic_arcana" },
+				{ id: "APOR000000000032", type: "xp_levels", xp_levels: 2 }
+			]
 		},
 		{
 			id: "apo_salvaging_table",
-			title: "&7Salvaging Table & Gem Dust",
+			title: "&7Phase 1B: Salvaging Table & Gem Dust",
 			description: [
-				"&7Found unwanted Affix Armor, Weapons, or low-tier Gems? Do NOT throw them away!",
+				"&7Crafted in &2Phase 1B&7 using &cCarminite&7, &6Fiery Ingots&7, &bOsmium&7, and a Smithing Table!",
 				"",
-				"&7Build a &7Salvaging Table&7 (&fapotheosis:salvaging_table&7) to break down affix gear into Rarity Materials and crush unwanted Gems into &bGem Dust&7!"
+				"&7Break down unwanted Affix gear into Rarity Materials and crush unwanted Gems into &bGem Dust&7 (or drop an Anvil onto Gems in the world)!"
 			],
-			x: 3.5, y: -5.0,
+			x: 3.0, y: -5.0,
 			dependencies: ["apo_world_tiers"],
 			tasks: [
 				{ id: "APOT000000000026", type: "item", item: "apotheosis:salvaging_table", count: 1 },
 				{ id: "APOT000000000027", type: "item", item: "apotheosis:gem_dust", count: 4 }
 			],
 			rewards: [
-				{ id: "APOR000000000033", type: "item", item: "apotheosis:gem_dust", count: 8 },
+				{ id: "APOR000000000033", type: "random", table_id: "apothic_arcana" },
 				{ id: "APOR000000000034", type: "xp_levels", xp_levels: 3 }
 			]
 		},
 		{
 			id: "apo_rarity_materials_early",
-			title: "&9Early Rarity Materials: Common to Rare",
+			title: "&9Frontier Salvage: Common to Rare",
 			description: [
-				"&7Salvage Common, Uncommon, and Rare affix items in your Salvaging Table to stockpile &7Common Material&7 (&fapotheosis:common_material&7), &aUncommon Material&7 (&fapotheosis:uncommon_material&7), and &9Rare Material&7 (&fapotheosis:rare_material&7)!"
+				"&7Salvage Common, Uncommon, and Rare affix items in your Salvaging Table to stockpile &7Mysterious Scrap Metal&7, &aTimeworn Fabric&7, and &9Luminous Crystal Shards&7!"
 			],
-			x: 3.5, y: -7.0,
+			x: 3.0, y: -7.0,
 			dependencies: ["apo_salvaging_table"],
 			tasks: [
 				{ id: "APOT000000000028", type: "item", item: "apotheosis:mysterious_scrap_metal", count: 4 },
@@ -348,37 +362,57 @@
 				{ id: "APOT000000000030", type: "item", item: "apotheosis:luminous_crystal_shard", count: 4 }
 			],
 			rewards: [
-				{ id: "APOR000000000035", type: "item", item: "apotheosis:luminous_crystal_shard", count: 4 },
+				{ id: "APOR000000000035", type: "item", item: "apotheosis:gem_dust", count: 8 },
 				{ id: "APOR000000000036", type: "xp_levels", xp_levels: 2 }
 			]
 		},
 		{
-			id: "apo_rarity_materials_late",
-			title: "&6Endgame Rarity Materials: Epic & Mythic",
+			id: "apo_simple_reforging_table",
+			title: "&ePhase 2: Gem-Fused Slate & Simple Reforging",
 			description: [
-				"&7Advance your World Tier (`Ctrl + T`) to &5Ascent&7, &dSummit&7, and &6Pinnacle&7 and hunt Apothic Invaders to salvage &5Epic Material&7 (&fapotheosis:epic_material&7) and &6Mythic Material&7 (&fapotheosis:mythic_material&7)!"
+				"&7In &ePhase 2&7, fuse &6Allthemodium&7 with &bGem Dust&7 and Deepslate into &7Gem-Fused Slate&7, then combine it with &9Starmetal&7 to build the &eSimple Reforging Table&7 and &dSigils of Rebirth&7!",
+				"",
+				"&7The Simple Reforging Table lets you roll up to &9Rare&7 affixes onto your Allthemodium & Vibranium gear—keeping early progression balanced until you conquer the Cataclysm Titans!"
 			],
-			x: 7.5, y: -7.0,
+			x: 6.0, y: -5.0,
+			dependencies: ["apo_salvaging_table"],
+			tasks: [
+				{ id: "APOT000000000059", type: "item", item: "apotheosis:gem_fused_slate", count: 4 },
+				{ id: "APOT000000000060", type: "item", item: "apotheosis:simple_reforging_table", count: 1 },
+				{ id: "APOT000000000035", type: "item", item: "apotheosis:sigil_of_rebirth", count: 4 }
+			],
+			rewards: [
+				{ id: "APOR000000000059", type: "item", item: "apotheosis:gem_dust", count: 12 },
+				{ id: "APOR000000000060", type: "xp_levels", xp_levels: 3 }
+			]
+		},
+		{
+			id: "apo_rarity_materials_late",
+			title: "&6Ascent–Pinnacle Salvage: Epic & Mythic",
+			description: [
+				"&7Advance your World Tier (`Ctrl + T`) to &5Ascent&7 (Phase 3), &dSummit&7 (Phase 5), and &6Pinnacle&7 (Phase 6) to salvage &5Arcane Sands&7 and &6Godforged Pearls&7!"
+			],
+			x: 9.0, y: -7.0,
 			dependencies: ["apo_rarity_materials_early"],
 			tasks: [
 				{ id: "APOT000000000031", type: "item", item: "apotheosis:arcane_sands", count: 4 },
 				{ id: "APOT000000000032", type: "item", item: "apotheosis:godforged_pearl", count: 4 }
 			],
 			rewards: [
-				{ id: "APOR000000000037", type: "item", item: "apotheosis:godforged_pearl", count: 4 },
+				{ id: "APOR000000000037", type: "random", table_id: "tier_5_cataclysm" },
 				{ id: "APOR000000000038", type: "xp_levels", xp_levels: 4 }
 			]
 		},
 		{
 			id: "apo_gem_cutting_table",
-			title: "&bGem Cutting Table: Flawless & Perfect Gems",
+			title: "&bPhase 3: Gem Cutting Table",
 			description: [
-				"&7Craft a &bGem Cutting Table&7 (&fapotheosis:gem_cutting_table&7)!",
+				"&7Crafted in &aPhase 3&7 using &aVibranium&7, &fDragon Bones&7, and &7Gem-Fused Slate&7!",
 				"",
-				"&7Combine two identical Gems of the same purity with &bGem Dust&7 and Rarity Materials to upgrade them through &7Cracked -> Chipped -> Flawed -> Normal -> Flawless -> &6Perfect&7 purity before socketing them into your &eSacred Armor&7 inside a Smithing Table!"
+				"&7Combine two identical Gems of the same purity with &bGem Dust&7 and Rarity Materials to upgrade them through &7Cracked -> Chipped -> Flawed -> Normal -> Flawless -> &6Perfect&7 purity as you climb World Tiers!"
 			],
-			x: 7.5, y: -5.0,
-			dependencies: ["apo_salvaging_table"],
+			x: 9.0, y: -5.0,
+			dependencies: ["apo_simple_reforging_table"],
 			tasks: [ { id: "APOT000000000033", type: "item", item: "apotheosis:gem_cutting_table", count: 1 } ],
 			rewards: [
 				{ id: "APOR000000000039", type: "item", item: "apotheosis:gem_dust", count: 12 },
@@ -386,20 +420,38 @@
 			]
 		},
 		{
-			id: "apo_reforging_table",
-			title: "&6Reforging Table: Mythic Sacred Gear!",
+			id: "apo_sigils_socketing_withdrawal",
+			title: "&bPhase 3–4: Sigils of Withdrawal & Socketing",
 			description: [
-				"&7How do you get &6Mythic Affixes&7 and &bGem Sockets&7 onto your crafted &6Allthemodium&7, &aVibranium&7, or &dUnobtainium&7 Sacred Armor?",
-				"",
-				"&7Build a &6Simple Reforging Table&7 or full &6Reforging Table&7 (&fapotheosis:reforging_table&7)! Insert your Sacred Armor piece along with &bGem Dust&7, &6Rarity Materials&7, and &dSigils of Rebirth&7 to roll powerful custom Affixes and Gem Sockets directly onto your armor!"
+				"&7Master the utility Sigils inside a &fSmithing Table&7:",
+				"&8• &eSigil of Withdrawal (Phase 3): &7Crafted with Vibranium & Ender Pearls. Safely extracts socketed Gems from your gear without destroying them!",
+				"&8• &bSigil of Socketing (Phase 4): &7Crafted with &5Ostrum&7, &cFire Dragonsteel&7, and &5Arcane Sands&7. Adds extra Gem Sockets to your Sacred Armor & Weapons (up to 4 sockets) right before Cataclysm!"
 			],
-			x: 11.5, y: -5.0,
+			x: 12.0, y: -7.0,
+			dependencies: ["apo_gem_cutting_table"],
+			tasks: [
+				{ id: "APOT000000000037", type: "item", item: "apotheosis:sigil_of_withdrawal", count: 1 },
+				{ id: "APOT000000000036", type: "item", item: "apotheosis:sigil_of_socketing", count: 1 }
+			],
+			rewards: [
+				{ id: "APOR000000000043", type: "item", item: "apotheosis:arcane_sands", count: 4 },
+				{ id: "APOR000000000044", type: "xp_levels", xp_levels: 4 }
+			]
+		},
+		{
+			id: "apo_reforging_table",
+			title: "&6Phase 5–6: Full Mythic Reforging Table!",
+			description: [
+				"&7After conquering the &4Cataclysm Titans&7 in Phase 5, upgrade your &eSimple Reforging Table&7 with &6Ignitium&7, &bCursium&7, &5Void Core&7, and &5Arcane Sands&7 into the full &6Reforging Table&7!",
+				"",
+				"&7This unlocks &5Epic&7 and &6Mythic&7 Reforging directly onto your &dUnobtainium Armor&7 and &6ATM Alloy Weapons&7!"
+			],
+			x: 12.5, y: -5.0,
 			size: 1.45,
 			shape: "pentagon",
 			dependencies: ["apo_gem_cutting_table"],
 			tasks: [
-				{ id: "APOT000000000034", type: "item", item: "apotheosis:reforging_table", count: 1 },
-				{ id: "APOT000000000035", type: "item", item: "apotheosis:sigil_of_rebirth", count: 4 }
+				{ id: "APOT000000000034", type: "item", item: "apotheosis:reforging_table", count: 1 }
 			],
 			rewards: [
 				{ id: "APOR000000000041", type: "item", item: "apotheosis:sigil_of_rebirth", count: 8 },
@@ -407,34 +459,16 @@
 			]
 		},
 		{
-			id: "apo_sigils_socketing_withdrawal",
-			title: "&bSigils of Socketing & Withdrawal",
-			description: [
-				"&7Master the utility Sigils in a &fSmithing Table&7:",
-				"&8• &bSigil of Socketing (&fapotheosis:sigil_of_socketing&7): &7Adds an extra Gem Socket to your Sacred Armor or Weapon (up to 4 sockets!).",
-				"&8• &eSigil of Withdrawal (&fapotheosis:sigil_of_withdrawal&7): &7Safely extracts socketed Gems from your gear without destroying the item or the Gems!",
-				"&8• &7Sigil of Unnaming: &7Resets the custom affix name of an item."
-			],
-			x: 11.5, y: -7.0,
-			dependencies: ["apo_reforging_table"],
-			tasks: [
-				{ id: "APOT000000000036", type: "item", item: "apotheosis:sigil_of_socketing", count: 1 },
-				{ id: "APOT000000000037", type: "item", item: "apotheosis:sigil_of_withdrawal", count: 1 }
-			],
-			rewards: [
-				{ id: "APOR000000000043", type: "item", item: "apotheosis:sigil_of_socketing", count: 2 },
-				{ id: "APOR000000000044", type: "xp_levels", xp_levels: 4 }
-			]
-		},
-		{
 			id: "apo_augmenting_table",
-			title: "&dAugmenting Table: Perfecting Every Stat",
+			title: "&dPhase 7: Augmenting Table & Creative Flight!",
 			description: [
-				"&7Once your Sacred Armor has Mythic rarity, craft an &dAugmenting Table&7 (&fapotheosis:augmenting_table&7) and feed it &dSigils of Enhancement&7!",
+				"&7The ultimate Apotheosis workstation, forged in &4Phase 7&7 from &dUnobtainium&7, &dPellet of Antimatter&7, &4Witherite Ingots&7, &6Godforged Pearls&7, a &bCelestial Crystal&7, and your &6Reforging Table&7!",
 				"",
-				"&7You can upgrade or reroll individual affix lines one by one until every single stat on your Unobtainium Armor and ATM Alloy Weapons is at 100% perfection!"
+				"&e&l100% Affixes & Permanent Creative Flight:",
+				"&8• &aUpgrade Affix (2 Sigils of Enhancement + 150 XP Levels): &7Pushes any Mythic affix stat to &a100% perfection&7.",
+				"&8• &eReroll Affix (1 Sigil of Enhancement + 120 XP Levels): &7Deterministically reroll your Mythic Unobtainium Chestplate until you claim permanent &eCreative Flight&7 (or pair with an Unbreakable &bPotion of Flying&7 Charm in your Curios slot)!"
 			],
-			x: 15.5, y: -5.0,
+			x: 16.0, y: -5.0,
 			size: 1.45,
 			shape: "pentagon",
 			dependencies: ["apo_reforging_table"],
@@ -443,7 +477,7 @@
 				{ id: "APOT000000000039", type: "item", item: "apotheosis:sigil_of_enhancement", count: 2 }
 			],
 			rewards: [
-				{ id: "APOR000000000045", type: "item", item: "apotheosis:sigil_of_enhancement", count: 4 },
+				{ id: "APOR000000000045", type: "random", table_id: "tier_7_endgame" },
 				{ id: "APOR000000000046", type: "xp_levels", xp_levels: 6 }
 			]
 		},
@@ -489,12 +523,13 @@
 			id: "apo_spawner_modifiers",
 			title: "&eSpawner Speed & Count: Sugar, Clocks & Eyes",
 			description: [
-				"&7Hold a modifier item in your main hand (and a &fNether Quartz&7 in your off-hand to invert the effect if needed) and right-click a placed Spawner! Press &eJEI Uses (U)&7 on a Spawner to view all modifiers:",
+				"&7Hold a modifier item in your main hand and right-click a placed Spawner! Hold &fNether Quartz&7 in your &eoff-hand&7 to &einvert&7 any modifier (for example, to slow spawns down or reduce caps). Press &eJEI Uses (U)&7 on a Spawner to inspect every stat!",
 				"",
-				"&8• &fSugar: &7Decreases Min Spawn Delay (faster spawns!).",
-				"&8• &eClock: &7Decreases Max Spawn Delay.",
-				"&8• &dFermented Spider Eye: &7Increases Spawn Count per cycle.",
-				"&8• &6Ghast Tear: &7Increases Max Nearby Entities."
+				"&6&l1.21.1 Speed & Capacity Modifiers:",
+				"&8• &fSugar: &7Decreases &aMin Spawn Delay&7 (faster minimum ticks).",
+				"&8• &eClock: &7Decreases &aMax Spawn Delay&7 (faster maximum ticks).",
+				"&8• &dFermented Spider Eye: &7Increases &aSpawn Count&7 per cycle.",
+				"&8• &6Ghast Tear: &7Increases &aMax Nearby Entities&7 cap."
 			],
 			x: 8.0, y: 4.5,
 			dependencies: ["apo_spawners_intro", "apo_spawner_capturing"],
@@ -513,32 +548,61 @@
 			id: "apo_spawner_redstone_range",
 			title: "&cRedstone Control & Range Modifiers",
 			description: [
-				"&7Upgrade your Spawner's control and range:",
-				"&8• &cRedstone Comparator: &7Enables Redstone Control—flip a Lever or Redstone Link to turn your Spawner on/off instantly!",
-				"&8• &6Blaze Rod: &7Increases Spawn Range.",
-				"&8• &bPrismarine Crystals: &7Increases Player Activation Range."
+				"&7Control when and where your Spawner operates:",
+				"&8• &cRedstone Comparator: &7Enables &cRedstone Control&7—toggle your Spawner on/off cleanly with a Lever or wireless Redstone!",
+				"&8• &bPrismarine Crystals: &7Increases &bPlayer Activation Range&7 (how close a player must be).",
+				"&8• &6Blaze Rod: &7Increases &6Spawn Range&7 (how far from the Spawner mobs can appear).",
+				"",
+				"&eTip: &7Hold &fNether Quartz&7 in your off-hand to shrink Spawn Range or invert any stat!"
 			],
 			x: 11.5, y: 4.5,
 			dependencies: ["apo_spawner_modifiers"],
 			tasks: [
 				{ id: "APOT000000000046", type: "item", item: "minecraft:comparator", count: 1 },
-				{ id: "APOT000000000047", type: "item", item: "minecraft:blaze_rod", count: 4 },
-				{ id: "APOT000000000048", type: "item", item: "minecraft:prismarine_crystals", count: 4 }
+				{ id: "APOT000000000047", type: "item", item: "minecraft:prismarine_crystals", count: 4 },
+				{ id: "APOT000000000048", type: "item", item: "minecraft:blaze_rod", count: 4 }
 			],
 			rewards: [
-				{ id: "APOR000000000053", type: "item", item: "minecraft:comparator", count: 2 },
+				{ id: "APOR000000000053", type: "item", item: "minecraft:redstone_block", count: 4 },
 				{ id: "APOR000000000054", type: "xp_levels", xp_levels: 3 }
 			]
 		},
 		{
-			id: "apo_spawner_endgame_modifiers",
-			title: "&5Max Spawner Upgrades: NoAI, Echo Shards & Conditions",
+			id: "apo_spawner_traits",
+			title: "&dMob Trait Modifiers: Weakened, Silent & Youthful",
 			description: [
-				"&7Make your Spawner completely independent of players, light levels, and mob AI:",
-				"&8• &5Chorus Fruit / Golden Apple: &7Enables &aNoAI&7 (spawned mobs stand completely still and don't cause lag!).",
-				"&8• &eSoul Lantern: &7Ignores Light Level conditions.",
-				"&8• &dDragon Egg / Conduit: &7Ignores Spawn Conditions & Player Requirement (runs 24/7 when chunkloaded!).",
-				"&8• &3Echo Shard: &7Grants extra loot drops from spawned mobs!"
+				"&7Customize the mobs themselves with 1.21.1 Apothic Spawners trait modifiers (and hold &fNether Quartz&7 in your off-hand to invert):",
+				"",
+				"&6&l1.21.1 Mob Trait Modifiers:",
+				"&8• &ePointed Dripstone: &7Sets &cInitial Health&7 (spawns mobs weakened to a fraction of max HP—ideal for 1-hit mob grinders!).",
+				"&8• &fAny Wool: &7Enables &fSilent&7 (spawned mobs make zero noise around your base!).",
+				"&8• &aTurtle Egg: &7Enables &aYouthful&7 (forces eligible mobs to spawn as babies!)."
+			],
+			x: 11.5, y: 6.75,
+			dependencies: ["apo_spawner_modifiers"],
+			optional: true,
+			tasks: [
+				{ id: "F21A4E7F46A43834", type: "item", item: "minecraft:pointed_dripstone", count: 1 },
+				{ id: "C2D7FB4BE3EAA1FD", type: "item", item_tag: "minecraft:wool", count: 1 },
+				{ id: "16C029F6693514D8", type: "item", item: "minecraft:turtle_egg", count: 1 }
+			],
+			rewards: [
+				{ id: "59E4FC0BC72E4446", type: "item", item: "minecraft:quartz", count: 16 },
+				{ id: "740D48C63F59FFDF", type: "xp_levels", xp_levels: 3 }
+			]
+		},
+		{
+			id: "apo_spawner_endgame_modifiers",
+			title: "&5Max Spawner Upgrades: NoAI, Echoing & Conditions",
+			description: [
+				"&7Make your Spawner completely autonomous, lag-free, and extra lucrative in 1.21.1:",
+				"",
+				"&6&l1.21.1 Endgame Spawner Modifiers:",
+				"&8• &bSoul Lantern: &7Enables &eIgnore Light&7 (spawns regardless of light level).",
+				"&8• &5Chorus Fruit: &7Enables &aNoAI&7 (mobs stand completely still with zero pathfinding lag).",
+				"&8• &fNether Star: &7Enables &bIgnore Players&7 (runs 24/7 with no nearby player—just keep the chunk loaded!).",
+				"&8• &dDragon Egg (Pack Override -> Vibranium): &7Normally grants &dIgnore Conditions&7; in this pack, &dIgnore Conditions&7 is upgraded to require a &aBlock of Vibranium&7 (main hand) + &cFire Dragon Summoning Crystal&7 (off-hand, not consumed) in Phase 3!",
+				"&8• &3Echo Shard: &7Enables &3Echoing&7 (spawned mobs roll extra loot drops!)."
 			],
 			x: 15.5, y: 4.5,
 			size: 1.35,
@@ -547,10 +611,11 @@
 			tasks: [
 				{ id: "APOT000000000049", type: "item", item: "minecraft:chorus_fruit", count: 1 },
 				{ id: "APOT000000000050", type: "item", item: "minecraft:soul_lantern", count: 1 },
+				{ id: "DA8154F886E030C7", type: "item", item: "minecraft:nether_star", count: 1 },
 				{ id: "APOT000000000051", type: "item", item: "minecraft:echo_shard", count: 1 }
 			],
 			rewards: [
-				{ id: "APOR000000000055", type: "item", item: "minecraft:echo_shard", count: 2 },
+				{ id: "APOR000000000055", type: "random", table_id: "tier_3_draconic" },
 				{ id: "APOR000000000056", type: "xp_levels", xp_levels: 5 }
 			]
 		},
@@ -570,6 +635,7 @@
 			dependencies: ["apo_draconic_endshelf", "apo_ender_library", "apo_augmenting_table", "apo_spawner_endgame_modifiers"],
 			tasks: [ { id: "APOT000000000052", type: "checkmark" } ],
 			rewards: [
+				{ id: "03C1C2B151E6A61F", type: "random", table_id: "tier_7_endgame" },
 				{
 					id: "APOR000000000057",
 					type: "toast",

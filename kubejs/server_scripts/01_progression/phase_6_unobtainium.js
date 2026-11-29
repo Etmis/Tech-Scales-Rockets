@@ -138,7 +138,7 @@ ServerEvents.recipes(event => {
         ],
         required_lumen: [],
         required_starlight: [],
-        required_type: 'luminance'
+        required_type: 'radiance'
     }).id('kubejs:altar/unobtainium_upgrade_smithing_template')
 
     const unobtainiumUpgrades = [
@@ -207,11 +207,12 @@ ServerEvents.recipes(event => {
     event.remove({ output: 'extendedae:assembler_matrix_frame' })
     event.shaped('4x extendedae:assembler_matrix_frame', [
         'CIC',
-        'IUI',
+        'AUA',
         'CIC'
     ], {
         C: 'ad_astra:calorite_plate',
         I: 'cataclysm:ignitium_ingot',
+        A: 'cataclysm:coral_chunk',
         U: 'allthemodium:unobtainium_ingot'
     })
 

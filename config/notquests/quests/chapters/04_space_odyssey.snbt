@@ -27,7 +27,7 @@
 			id: "P4Q0000000000001",
 			title: "&5Preparing Bottles & End's Delight Knife",
 			description: [
-				"&7Before slaying the Ender Dragon, craft at least &f32 Empty Glass Bottles&7 and an &5End Stone Knife&7 (from &eEnd's Delight&7)!",
+				"&7Before slaying the Ender Dragon, craft at least &f16 Empty Glass Bottles&7 and an &5End Stone Knife&7 (from &eEnd's Delight&7)!",
 				"",
 				"&7You must scoop up plenty of &dDragon's Breath&7 during the fight, and having a Knife from End's Delight lets you harvest extra Dragon Meat, Legs, and Scales!"
 			],
@@ -38,7 +38,7 @@
 				{ id: "P4T0000000000002", type: "item", item: "ends_delight:end_stone_knife", count: 1 }
 			],
 			rewards: [
-				{ id: "P4R0000000000001", type: "item", item: "minecraft:glass_bottle", count: 16 },
+				{ id: "P4R0000000000001", type: "item", item: "minecraft:ender_pearl", count: 4 },
 				{ id: "P4R0000000000002", type: "xp", xp: 150 }
 			]
 		},
@@ -62,7 +62,7 @@
 				{ id: "8359F494D67EE7AF", type: "item", item: "minecraft:dragon_egg", count: 1 }
 			],
 			rewards: [
-				{ id: "31723E1B64EFF2E9", type: "item", item: "minecraft:dragon_breath", count: 16 },
+				{ id: "31723E1B64EFF2E9", type: "item", item: "mekanism:bio_fuel", count: 16 },
 				{ id: "49894ED9EDAEA00E", type: "xp_levels", xp_levels: 5 }
 			]
 		},
@@ -70,7 +70,7 @@
 			id: "97F7FCBCD53AA55E",
 			title: "&5End's Delight: Butcher of the Void",
 			description: [
-				"&7Craft a &5Dragon Tooth Knife&7 or End Stone Knife from &eEnd's Delight&7 to harvest Raw Dragon Meat and Dragon Legs when slaying the Ender Dragon!",
+				"&7Craft an &5End Stone Knife&7 from &eEnd's Delight&7 to harvest Raw Dragon Meat and Dragon Legs when slaying the Ender Dragon!",
 				"",
 				"&7Cook &6Dragon Leg with Sauce&7 (&fends_delight:dragon_leg_with_sauce&7)—you need it right now for &aGreen Heart Canisters&7 and later in Phase 7 for &6The Allthemodium Apple&7!"
 			],
@@ -78,7 +78,6 @@
 			dependencies: ["A99918A0F280C840"],
 			tasks: [ { id: "A7DE1757BE351B6D", type: "item", item: "ends_delight:dragon_leg_with_sauce", count: 1 } ],
 			rewards: [
-				{ id: "AF2E3854EF5AD2F6", type: "item", item: "ends_delight:dragon_leg_with_sauce" },
 				{ id: "D277231E110BE1F6", type: "random", table_id: "delight_feast" },
 				{ id: "BC1B10AEB85D9C00", type: "xp_levels", xp_levels: 3 }
 			]
@@ -94,7 +93,7 @@
 			optional: true,
 			tasks: [ { id: "P4T0000000000003", type: "item", item: "bhc:green_heart", count: 1 } ],
 			rewards: [
-				{ id: "P4R0000000000003", type: "item", item: "bhc:green_heart", count: 2 },
+				{ id: "P4R0000000000003", type: "item", item: "bhc:canister", count: 4 },
 				{ id: "P4R0000000000004", type: "xp", xp: 150 }
 			]
 		},
@@ -115,7 +114,7 @@
 			dependencies: ["A99918A0F280C840"],
 			tasks: [ { id: "1C88F49BF675BF85", type: "item", item: "allthemodium:raw_unobtainium", count: 6 } ],
 			rewards: [
-				{ id: "A09B533CCB348A1D", type: "item", item: "allthemodium:raw_unobtainium", count: 3 },
+				{ id: "A09B533CCB348A1D", type: "random", table_id: "tier_4_cosmic" },
 				{ id: "A8D3A183B2D10166", type: "xp_levels", xp_levels: 4 }
 			]
 		},
@@ -127,7 +126,7 @@
 				"",
 				"&6&lPipe-Fed Rocket Fuel Recipe (IF Dissolution Chamber):",
 				"&81. &7Condense gaseous Ethylene into &9Liquid Ethylene&7 inside a &bMekanism Rotary Condensentrator&7 and pipe it into the Dissolution Chamber.",
-				"&82. &7Add &dDragon's Breath&7 and &cFire / Lightning Dragon Blood&7.",
+				"&82. &7Add &dDragon's Breath&7, &cFire Dragon Blood&7, &9Lightning Dragon Blood&7, and &2Mekanism Bio-Fuel&7.",
 				"&83. &7Pure liquid &6Rocket Fuel&7 (&fad_astra:fuel&7) flows directly out into your pipes/tanks!"
 			],
 			x: 7.0, y: 0.0,
@@ -168,7 +167,7 @@
 				"&7Construct the &fNASA Workbench&7, an &bOxygen Loader&7, and your first &fSpace Suit&7!",
 				"",
 				"&6&lHermetic Vibranium Armor (Ad Astra: Giselle Addon):",
-				"&7You cannot fight 2x-boosted Ice Dragons on Glacio wearing a fragile Space Suit! In this pack, you craft each tier of Space Suit (&fSpace Suit ➔ Netherite Space Suit ➔ Jet Suit&7) once as a technological intermediate, then break it down in the &bDissolution Chamber / Altar&7 into &bSpace Enchanted Books&7 (&9Space Breathing, Acid Rain Resistance, Thermal/Cryo Protection, Gravity Normalizing&7) and apply them directly onto your &aSacred Vibranium Armor&7!"
+				"&7You cannot fight 1,500-HP Ice Dragons on Glacio wearing a fragile Space Suit! In this pack, you craft each tier of Space Suit (&fSpace Suit ➔ Netherite Space Suit ➔ Jet Suit&7) once as a technological intermediate, then decompose it in a &fCrafting Table&7 with Starlight reagents into &bSpace Enchanted Books&7 (&9Space Breathing, Acid Rain Proof, Space Fire Proof, Gravity Normalizing&7) and apply them directly onto your &aSacred Vibranium Armor&7!"
 			],
 			x: 10.5, y: 0.0,
 			dependencies: ["9EC4BFE3EC80BADE"],
@@ -189,15 +188,16 @@
 			id: "P4Q0000000000004",
 			title: "&bHermetic Seal Step 1: Space Breathing",
 			description: [
-				"&7Decompose your crafted &fSpace Suit&7 in the Dissolution Chamber / Altar to obtain the &bSpace Breathing&7 and &bGravity Normalizing&7 Enchanted Books, and apply them to your &aVibranium Helmet & Boots&7 on an Anvil!",
+				"&7Combine all 4 pieces of your crafted &fSpace Suit&7 with &bAquamarine&7, &eIllumination Powder&7, and a &fBook&7 in a Crafting Table to bind the &bSpace Breathing&7 Enchanted Book, and apply it to your &aVibranium Helmet&7 on an Anvil!",
 				"",
-				"&7Don't forget to carry filled &bOxygen Tanks&7 in your inventory so your Space Breathing enchantment has Oxygen to consume!"
+				"&7Don't forget to carry filled &bAd Astra Gas Tanks&7 (&fad_astra:gas_tank&7) or Oxygen Cans in your inventory so your Space Breathing enchantment has Oxygen to consume!"
 			],
 			x: 10.5, y: -2.5,
 			dependencies: ["765E9198DEA62531"],
 			tasks: [ { id: "P4T0000000000007", type: "item", item: "ad_astra:gas_tank", count: 2 } ],
 			rewards: [
-				{ id: "P4R0000000000007", type: "item", item: "ad_astra:gas_tank" },
+				{ id: "P4R0000000000007", type: "item", item: "astralsorcery:illumination_powder", count: 8 },
+				{ id: "F4E1000000000001", type: "item", item: "astralsorcery:aquamarine", count: 8 },
 				{ id: "P4R0000000000008", type: "xp_levels", xp_levels: 3 }
 			]
 		},
@@ -209,7 +209,7 @@
 				"",
 				"&7Place it on a &7Launch Pad&7, fuel it with your Dissolution Chamber Rocket Fuel, and blast off to &fThe Moon&7 & &bEarth Orbit&7!",
 				"",
-				"&cDon't Forget: &7Bring a Teleport Pad, Waystone, or Quantum Entangloporter / Ring so you can easily return and build your &bOrbital Space Station&7!"
+				"&cDon't Forget: &7Make sure &bSpace Breathing&7 is on your Vibranium Helmet with filled Oxygen Tanks, and bring a &eTeleport Pad&7, &bCelestial Gateway&7, or &3Quantum Entangloporter / AE2 Quantum Ring&7 so you can easily return and build your &bOrbital Space Station&7!"
 			],
 			x: 14.0, y: 0.0,
 			size: 1.5,
@@ -259,7 +259,7 @@
 			optional: true,
 			tasks: [ { id: "P4T0000000000008", type: "item", item: "ad_astra:cheese", count: 8 } ],
 			rewards: [
-				{ id: "P4R0000000000009", type: "item", item: "ad_astra:cheese", count: 8 },
+				{ id: "P4R0000000000009", type: "random", table_id: "delight_feast" },
 				{ id: "P4R0000000000010", type: "xp", xp: 125 }
 			]
 		},
@@ -305,7 +305,8 @@
 				{ id: "0936FD5AF2C4DCBB", type: "item", item: "industrialforegoing:purple_laser_lens", count: 1 }
 			],
 			rewards: [
-				{ id: "4F6BBE077D409113", type: "item", item: "industrialforegoing:laser_drill", count: 4 },
+				{ id: "4F6BBE077D409113", type: "item", item: "industrialforegoing:machine_frame_advanced" },
+				{ id: "F4E1000000000002", type: "item", item: "industrialforegoing:plastic", count: 8 },
 				{ id: "0BB57160EFDEF641", type: "xp_levels", xp_levels: 5 }
 			]
 		},
@@ -323,7 +324,7 @@
 			dependencies: ["FE74F6E6701617D2"],
 			tasks: [ { id: "D54B3A587830B7CC", type: "item", item: "industrialforegoing:machine_frame_supreme", count: 2 } ],
 			rewards: [
-				{ id: "77784E13C21A2F08", type: "item", item: "industrialforegoing:machine_frame_supreme" },
+				{ id: "77784E13C21A2F08", type: "random", table_id: "tier_4_cosmic" },
 				{ id: "FDFE9ABB20B1C407", type: "xp_levels", xp_levels: 5 }
 			]
 		},
@@ -358,7 +359,11 @@
 				{
 					id: "P4R0000000000013",
 					type: "item",
-					item: { id: "industrialforegoing:speed_addon_tier_2", count: 1, components: { "titanium:augments": { Speed: 3.0f } } }
+					item: {
+						id: "industrialforegoing:efficiency_addon_tier_2",
+						count: 1,
+						components: { "titanium:augments": { Efficiency: 0.8f } }
+					}
 				},
 				{ id: "P4R0000000000014", type: "xp_levels", xp_levels: 3 }
 			]
@@ -367,17 +372,17 @@
 			id: "1D0331A61DCDC720",
 			title: "&b&lMekanism Elite Tier (7 Slots!)",
 			description: [
-				"&7Combine &aVibranium Ingots&7, lunar &6Desh Ingots&7, and &3Ether Gas&7 to craft &bElite Tier Installers&7!",
+				"&7Combine &aVibranium Ingots&7, lunar &6Desh Ingots&7, and &bElite Control Circuits&7 to craft &bElite Tier Installers&7!",
 				"",
 				"&7Upgrade your 5-slot Advanced Factories into &b7-Slot Elite Factories&7!"
 			],
 			x: 17.0, y: 3.0,
 			size: 1.4,
 			shape: "gear",
-			dependencies: ["p4_moon_desh", "FE74F6E6701617D2"],
+			dependencies: ["p4_moon_desh"],
 			tasks: [ { id: "F5C620E00D5CC361", type: "item", item: "mekanism:elite_tier_installer", count: 2 } ],
 			rewards: [
-				{ id: "575B573A7C643442", type: "item", item: "mekanism:elite_tier_installer", count: 2 },
+				{ id: "575B573A7C643442", type: "item", item: "mekanism:elite_control_circuit", count: 4 },
 				{ id: "82992931FC0C5404", type: "item", item: "mekanism:alloy_reinforced", count: 16 },
 				{ id: "8555850006F8E1CD", type: "xp_levels", xp_levels: 4 }
 			]
@@ -497,7 +502,7 @@
 			dependencies: ["E09FA89ABE6BE95B", "p4_fission_and_turbine"],
 			tasks: [ { id: "ADBDDF492D36EBF7", type: "item", item: "mekanism:solar_neutron_activator", count: 2 } ],
 			rewards: [
-				{ id: "9E7BC881FDD2E77B", type: "item", item: "mekanism:solar_neutron_activator" },
+				{ id: "9E7BC881FDD2E77B", type: "item", item: "mekanism:ultimate_pressurized_tube", count: 16 },
 				{ id: "A4D2484D0D4CC53A", type: "xp_levels", xp_levels: 4 }
 			]
 		},
@@ -505,7 +510,7 @@
 			id: "P4Q0000000000010",
 			title: "&bPolonium & Plutonium Pellets",
 			description: [
-				"&7Pipe &bPolonium Gas&7 (from your Orbital Solar Neutron Activators) and &2Plutonium Gas&7 (from an Isotopic Centrifuge) into a &ePressurized Reaction Chamber&7 with Fluorite Dust and Water to crystallize &bPolonium Pellets&7 and &2Plutonium Pellets&7!",
+				"&7Pipe &bPolonium Chemical&7 (from your Orbital Solar Neutron Activators) and &2Plutonium Chemical&7 (from an Isotopic Centrifuge) into a &ePressurized Reaction Chamber&7 with Fluorite Dust and Water to crystallize &bPolonium Pellets&7 and &2Plutonium Pellets&7!",
 				"",
 				"&7You will need Polonium Pellets for &3SPS Casings&7 and Phase 6 &6Fusion Reactor&7 components!"
 			],
@@ -516,7 +521,7 @@
 				{ id: "P4T0000000000020", type: "item", item: "mekanism:pellet_plutonium", count: 2 }
 			],
 			rewards: [
-				{ id: "P4R0000000000019", type: "item", item: "mekanism:pellet_polonium", count: 2 },
+				{ id: "P4R0000000000019", type: "random", table_id: "mekanism_engineering" },
 				{ id: "P4R0000000000020", type: "xp_levels", xp_levels: 4 }
 			]
 		},
@@ -574,7 +579,7 @@
 			optional: true,
 			tasks: [ { id: "P4T0000000000021", type: "item", item: "bhc:green_heart_canister", count: 10 } ],
 			rewards: [
-				{ id: "P4R0000000000021", type: "item", item: "bhc:green_heart_canister", count: 2 },
+				{ id: "P4R0000000000021", type: "random", table_id: "delight_feast" },
 				{ id: "P4R0000000000022", type: "xp_levels", xp_levels: 4 }
 			]
 		},
@@ -590,7 +595,7 @@
 			dependencies: ["E5CEF073E0A3D7E8"],
 			tasks: [ { id: "356DB650BBB155D1", type: "item", item: "apothic_enchanting:pearl_endshelf", count: 2 } ],
 			rewards: [
-				{ id: "892AB5696D53D322", type: "item", item: "apothic_enchanting:pearl_endshelf" },
+				{ id: "892AB5696D53D322", type: "random", table_id: "apothic_arcana" },
 				{ id: "003CDD660A3AFBCD", type: "xp_levels", xp_levels: 4 }
 			]
 		},
@@ -598,9 +603,9 @@
 			id: "F8BB6EE9EB71D928",
 			title: "&cTier 3: Ostrum Engine & Venus Launch",
 			description: [
-				"&7To survive the crushing atmospheric pressure, acid rain, and hellish heat of &6Venus&7, your rocket hull and engine must be shielded with pure dragonfire!",
+				"&7To survive the crushing atmospheric pressure, acid rain, and hellish heat of &6Venus&7, both your &6Tier 3 Rocket Hull&7 and &5Ostrum Engine&7 must be shielded with &cFire Dragonsteel Ingots&7!",
 				"",
-				"&7Combine &5Ostrum Plates&7 and pure &cFire Dragonsteel Ingots&7 to forge the &5Ostrum Engine&7 (Tier 3), and craft/decompose the &8Netherite Space Suit&7 & &dJet Suit&7 to imbue your Vibranium Armor with Thermal & Acid Rain Immunity!"
+				"&7Craft your &8Netherite Space Suit&7 pieces to extract &6Space Fire Proof&7 & &aAcid Rain Proof&7 Enchanted Books (saving your &8Netherite Space Suit&7 chestplate to upgrade into the &4Jet Suit&7 once you mine Calorite on Venus!), then launch to &6Venus&7!"
 			],
 			x: 26.0, y: 0.0,
 			size: 1.5,
@@ -619,7 +624,7 @@
 			id: "P4Q0000000000012",
 			title: "&6Hermetic Seal Step 2: Thermal & Acid Immunity",
 			description: [
-				"&7Complete your full &8Netherite Space Suit&7 (&8Helmet, Suit, Pants, Boots&7) and decompose it in the Dissolution Chamber / Altar to extract &6Thermal Protection&7 & &aAcid Rain Resistance&7 Enchanted Books for your &aSacred Vibranium Armor&7!"
+				"&7Before touching down on Venus, decompose your &8Netherite Space Helmet & Pants&7 (with &6Desh&7 & &5Ostrum Plates&7) into &aAcid Rain Proof&7, and your &8Netherite Space Boots&7 (with &cFire Dragonsteel&7 & &5Ostrum Plates&7) into &6Space Fire Proof&7 for your &aSacred Vibranium Armor&7! (&eKeep your Netherite Space Suit chestplate intact for the Jet Suit!&7)"
 			],
 			x: 26.0, y: -2.5,
 			dependencies: ["F8BB6EE9EB71D928"],
@@ -634,6 +639,42 @@
 			]
 		},
 		{
+			id: "4A32628C6A8ECFA7",
+			title: "&4Mining Venus: Calorite!",
+			description: [
+				"&7Touch down on the scorching wasteland of &6Venus&7 (protected by your Hermetic Vibranium Armor!) and mine deep underground for the highest tier of planetary metal: &4Calorite Ore&7!",
+				"",
+				"&7Multiply it through your 5x Mekanism line into &4Calorite Ingots&7, &4Calorite Plates&7, and &4Calorite Blocks&7—mandatory for your &4Jet Suit&7 and &4Tier 4 Glacio Rocket&7!"
+			],
+			x: 29.0, y: 0.0,
+			size: 1.4,
+			shape: "hexagon",
+			dependencies: ["F8BB6EE9EB71D928", "P4Q0000000000012"],
+			tasks: [
+				{ id: "DFFCDA8512B5DF81", type: "item", item: "ad_astra:calorite_ingot", count: 16 },
+				{ id: "018BE887252E343E", type: "item", item: "ad_astra:calorite_plate", count: 8 }
+			],
+			rewards: [
+				{ id: "2BFFE8778E25D33D", type: "random", table_id: "tier_4_cosmic" },
+				{ id: "F4E1000000000003", type: "item", item: "iceandfire:dragonsteel_fire_ingot", count: 2 },
+				{ id: "E69EF8C58FAB4AE1", type: "xp_levels", xp_levels: 5 }
+			]
+		},
+		{
+			id: "P4Q0000000000013",
+			title: "&4Hermetic Seal Step 3: Jet Suit & Gravity Mastery",
+			description: [
+				"&7Upgrade your saved &8Netherite Space Suit&7 chestplate with Venusian &4Calorite&7 into the &4Jet Suit&7, then combine it with &9Lightning Dragonsteel&7, &4Calorite Plates&7, &eIllumination Powder&7, and a &fBook&7 to extract &dGravity Normalizing&7 for your &aSacred Vibranium Boots&7!"
+			],
+			x: 29.0, y: -2.5,
+			dependencies: ["4A32628C6A8ECFA7", "P4Q0000000000012"],
+			tasks: [ { id: "P4T0000000000025", type: "item", item: "ad_astra:jet_suit", count: 1 } ],
+			rewards: [
+				{ id: "P4R0000000000025", type: "item", item: "ad_astra:calorite_plate", count: 4 },
+				{ id: "P4R0000000000026", type: "xp_levels", xp_levels: 4 }
+			]
+		},
+		{
 			id: "1256289C5FC09884",
 			title: "&bBucket-Free Cryo Fuel: Starlight Synthesis",
 			description: [
@@ -641,18 +682,19 @@
 				"",
 				"&6&lPipe-Fed Cryo Fuel Recipe (IF Dissolution Chamber):",
 				"&81. &7Pipe &bLiquid Starlight&7 (&fastralsorcery:liquid_starlight&7) directly into your &bDissolution Chamber&7.",
-				"&82. &7Add lunar &bIce Shards&7 and Martian &5Ostrum Dust&7.",
+				"&82. &7Add &b4x Ice Shards&7 and &51x Ostrum Ingot&7.",
 				"&83. &7Pure liquid &bCryo Fuel&7 (&fad_astra:cryo_fuel&7) flows directly out into your pipes with zero buckets!"
 			],
-			x: 29.0, y: 0.0,
+			x: 32.0, y: 0.0,
 			shape: "rsquare",
-			dependencies: ["F8BB6EE9EB71D928"],
+			dependencies: ["4A32628C6A8ECFA7"],
 			tasks: [
 				{ id: "A9411732456AB4A3", type: "item", item: "ad_astra:ice_shard", count: 16 },
 				{ id: "A9411732456AB4A4", type: "item", item: "industrialforegoing:dissolution_chamber", count: 1 }
 			],
 			rewards: [
-				{ id: "B32DF3CF93867870", type: "item", item: "ad_astra:ice_shard", count: 16 },
+				{ id: "B32DF3CF93867870", type: "item", item: "astralsorcery:aquamarine", count: 16 },
+				{ id: "F4E1000000000004", type: "item", item: "astralsorcery:resonating_gem", count: 4 },
 				{ id: "7E9873C5EF140BB2", type: "xp_levels", xp_levels: 4 }
 			]
 		},
@@ -663,15 +705,14 @@
 				"&7The &4Tier 4 Calorite Engine&7 is NOT crafted in a Crafting Table with buckets! Instead, it is synthesized directly inside your &bIF Dissolution Chamber&7!",
 				"",
 				"&6&lBucket-Free Tier 4 Engine Recipe (IF Dissolution Chamber):",
-				"&8• &5Ostrum Plates &7(Mars)",
+				"&8• &5Ostrum Plates &7(Mars) & &5Ostrum Engine",
 				"&8• &cFire Dragonsteel &7& &9Lightning Dragonsteel Ingots",
-				"&8• &bIce Shards &7(Moon)",
-				"&8• &6Supreme Machine Frame &7(IF Tier 4)",
-				"&8• &3Direct Liquid Input: &7Pipe in &32,000 mB of Ether Gas&7 (or &bCryo Fuel&7)!",
+				"&8• &bIce Shards &7(Moon) & &6Supreme Machine Frame &7(IF Tier 4)",
+				"&8• &3Direct Liquid Input: &7Pipe in &32,000 mB of Ether Gas&7!",
 				"",
-				"&7Assemble your &4Tier 4 Rocket&7 and launch beyond our solar system to &bGlacio&7!"
+				"&7Assemble your &4Tier 4 Rocket&7 (built with Venusian &4Calorite Plates&7, &cFire & 9Lightning Dragonsteel&7, and your &4Calorite Engine&7) in the NASA Workbench, fuel it with &bCryo Fuel&7, and launch beyond our solar system to &bGlacio&7!"
 			],
-			x: 32.0, y: 0.0,
+			x: 35.0, y: 0.0,
 			size: 1.6,
 			shape: "gear",
 			dependencies: ["1256289C5FC09884", "859C36AF019CB77D"],
@@ -688,60 +729,24 @@
 			]
 		},
 		{
-			id: "4A32628C6A8ECFA7",
-			title: "&4Mining Glacio: Calorite!",
-			description: [
-				"&7Welcome to &bGlacio&7! Descend beneath the permafrost to mine the highest tier of planetary metal: &4Calorite Ore&7!",
-				"",
-				"&7Multiply it through your 5x Mekanism line into &4Calorite Ingots&7 and &4Calorite Plates&7."
-			],
-			x: 35.0, y: 0.0,
-			size: 1.4,
-			shape: "hexagon",
-			dependencies: ["C578790FA13463F1"],
-			tasks: [
-				{ id: "DFFCDA8512B5DF81", type: "item", item: "ad_astra:calorite_ingot", count: 16 },
-				{ id: "018BE887252E343E", type: "item", item: "ad_astra:calorite_plate", count: 8 }
-			],
-			rewards: [
-				{ id: "2BFFE8778E25D33D", type: "item", item: "ad_astra:calorite_ingot", count: 8 },
-				{ id: "E69EF8C58FAB4AE1", type: "xp_levels", xp_levels: 5 }
-			]
-		},
-		{
-			id: "P4Q0000000000013",
-			title: "&4Hermetic Seal Step 3: Jet Suit Decomposition",
-			description: [
-				"&7Craft the &4Jet Suit&7 using Calorite and decompose it to extract the final &bCryo / Extreme Environment Protection&7 Enchanted Books for your &aSacred Vibranium Armor&7!",
-				"",
-				"&7Your Vibranium Armor is now 100% hermetically sealed against vacuum, acid rain, Venusian heat, and Glacio's sub-zero frost!"
-			],
-			x: 35.0, y: -2.5,
-			dependencies: ["4A32628C6A8ECFA7", "P4Q0000000000012"],
-			tasks: [ { id: "P4T0000000000025", type: "item", item: "ad_astra:jet_suit", count: 1 } ],
-			rewards: [
-				{ id: "P4R0000000000025", type: "item", item: "ad_astra:calorite_plate", count: 4 },
-				{ id: "P4R0000000000026", type: "xp_levels", xp_levels: 4 }
-			]
-		},
-		{
 			id: "59E3307491EF64B8",
 			title: "&b&lHunting Glacio's Apex: Ice Dragons!",
 			description: [
-				"&7Glacio is not uninhabited! Roaming its icy wastes and subterranean caverns are deadly 2x-boosted &bIce Dragons&7!",
+				"&7Glacio is not uninhabited! Roaming its icy wastes and subterranean caverns are deadly 1,500-HP &bIce Dragons&7!",
 				"",
 				"&7Slay them in your Hermetic Vibranium Armor to harvest &bIce Dragon Hearts&7, &bIce Dragon Blood&7, and &bIce Dragon Eggs&7 (to hatch a tamed Ice Dragon)."
 			],
 			x: 38.0, y: 0.0,
 			size: 1.5,
 			shape: "octagon",
-			dependencies: ["4A32628C6A8ECFA7"],
+			dependencies: ["C578790FA13463F1"],
 			tasks: [
 				{ id: "7CD36BDA771A23B8", type: "item", item: "iceandfire:ice_dragon_heart", count: 1 },
 				{ id: "EE91945E4D7D2A8E", type: "item", item: "iceandfire:ice_dragon_blood", count: 4 }
 			],
 			rewards: [
-				{ id: "6BED992842DF261A", type: "item", item: "iceandfire:ice_dragon_blood", count: 6 },
+				{ id: "6BED992842DF261A", type: "item", item: "iceandfire:dragonbone", count: 16 },
+				{ id: "F4E1000000000005", type: "item", item: "iceandfire:dragon_meal", count: 16 },
 				{ id: "ECF0305699F038F6", type: "xp_levels", xp_levels: 5 }
 			]
 		},
@@ -784,7 +789,8 @@
 			dependencies: ["59E3307491EF64B8", "P4Q0000000000014"],
 			tasks: [ { id: "50353701FFDB028E", type: "item", item: "iceandfire:dragonsteel_ice_ingot", count: 4 } ],
 			rewards: [
-				{ id: "6992B01B6C4053B8", type: "item", item: "iceandfire:dragonsteel_ice_ingot", count: 4 },
+				{ id: "6992B01B6C4053B8", type: "item", item: "ad_astra:calorite_ingot", count: 8 },
+				{ id: "F4E1000000000006", type: "item", item: "mekanism:ultimate_control_circuit", count: 2 },
 				{ id: "42A6F0371FB75025", type: "xp_levels", xp_levels: 5 }
 			]
 		},
@@ -802,7 +808,8 @@
 			dependencies: ["p4_ice_dragonforge", "4D1F6004C8F00893", "P4Q0000000000010"],
 			tasks: [ { id: "52591D459D47DB9D", type: "item", item: "mekanism:sps_casing", count: 4 } ],
 			rewards: [
-				{ id: "8903D88AC5ED6B17", type: "item", item: "mekanism:sps_casing", count: 4 },
+				{ id: "8903D88AC5ED6B17", type: "item", item: "mekanism:sps_port", count: 1 },
+				{ id: "F4E1000000000007", type: "item", item: "mekanism:pellet_polonium", count: 2 },
 				{ id: "0C55BAFBF6852513", type: "xp_levels", xp_levels: 5 }
 			]
 		},
@@ -820,7 +827,7 @@
 			dependencies: ["p4_ice_dragonforge"],
 			tasks: [ { id: "75A1BE17A0DE6CC6", type: "item", item: "mekanism:ultimate_tier_installer", count: 2 } ],
 			rewards: [
-				{ id: "C0CA631F12078363", type: "item", item: "mekanism:ultimate_tier_installer", count: 2 },
+				{ id: "C0CA631F12078363", type: "item", item: "mekanism:ultimate_control_circuit", count: 4 },
 				{ id: "A2FBE66E78EE38E7", type: "item", item: "mekanism:alloy_atomic", count: 16 },
 				{ id: "F20325FB6E339D13", type: "xp_levels", xp_levels: 5 }
 			]

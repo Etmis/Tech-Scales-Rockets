@@ -1,0 +1,15 @@
+{
+	id: "apothic_arcana",
+	title: "&5Apothic Arcana & Gems Cache",
+	icon: "apotheosis:gem_dust",
+	rewards: [
+		{ item: "apotheosis:gem_dust", count: 12, weight: 12 },
+		{ item: "apothic_enchanting:scrap_tome", count: 4, weight: 9 },
+		{ item: "minecraft:lapis_lazuli", count: 32, weight: 10 },
+		{ item: "minecraft:experience_bottle", count: 16, weight: 10 },
+		{ item: "apotheosis:mysterious_scrap_metal", count: 6, weight: 9 },
+		{ item: "apotheosis:timeworn_fabric", count: 6, weight: 8 },
+		{ item: "apotheosis:luminous_crystal_shard", count: 4, weight: 7 },
+		{ item: "apotheosis:sigil_of_rebirth", count: 4, weight: 6 }
+	]
+}

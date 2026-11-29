@@ -9,15 +9,15 @@
 			id: "ae2_001_welcome",
 			title: "&d&l1. Welcome to Digital Logistics (AE2 & ExtendedAE)",
 			description: [
-				"&7Welcome to the ultimate, 104-quest masterclass for &bApplied Energistics 2&7, &dExtendedAE&7, and all their addons!",
+				"&7Welcome to the complete, 104-quest masterclass for &bApplied Energistics 2&7, &dExtendedAE&7, &9Applied Mekanistics&7, &6Applied Delight&7, and &aApplied Experienced&7!",
 				"",
-				"&6&lHow AE2 Works in Tech, Scales & Rockets:",
-				"&8• &ePhase 0 (Ad-Hoc Era): &7The &dME Controller&7 is locked! However, as soon as you make &fIndustrial Foregoing Plastic&7, you can craft &dFluix Glass Cables&7 and build an &b8-Channel Ad-Hoc Network&7.",
-				"&8• &ePhase 1B (Controller Era): &7Defeating the Hydra, Alpha Yeti, and Snow Queen unlocks the &dME Controller&7 (32 channels per face!), P2P Tunnels, and full Autocrafting.",
-				"&8• &ePhase 2 & 3 (Quantum Era): &7Allthemodium, Starmetal, and Vibranium unlock the &dQuantum Bridge&7 and &5Infinite Wireless Terminals&7.",
-				"&8• &ePhase 6 (ExtendedAE Era): &7Unlocks &dExtendedAE&7 mega-machines and the &dME Assembler Matrix&7!",
+				"&6&lAE2 Progression in Tech, Scales & Rockets:",
+				"&8• &ePhase 0 (Ad-Hoc Era): &7The &dME Controller&7 is locked! However, as soon as you craft &fIF Plastic&7, you unlock &dFluix Glass Cables&7 for an &b8-Channel Ad-Hoc Network&7.",
+				"&8• &ePhase 1B (Controller Era): &7Defeating the Hydra, Alpha Yeti, and Snow Queen unlocks the &dME Controller&7 (32 channels per face!), P2P Tunnels, &aExperience Cell Housings&7, and full Autocrafting.",
+				"&8• &ePhase 2 & 3 (Quantum Era): &7Starmetal, Allthemodium, and Vibranium unlock &9Chemical Cell Housings&7, the &6ME Cooking Pot&7, &dQuantum Bridges&7, and &5Infinite Wireless Terminals&7.",
+				"&8• &ePhase 6 (ExtendedAE Era): &7Unobtainium, Ignitium, and Calorite unlock &dExtended Molecular Assemblers&7 and the &dME Assembler Matrix&7!",
 				"",
-				"&bTip: &7Hold &eG&7 over any AE2 item in JEI to open the interactive &bGuideME&7 manual!"
+				"&bPro Tip: &7Hold &eG&7 over any AE2 item in JEI to open the interactive &bGuideME&7 manual!"
 			],
 			x: 0.0, y: 0.0,
 			size: 1.75,
@@ -57,8 +57,9 @@
 			dependencies: ["ae2_002_meteorite_compass"],
 			tasks: [ { type: "item", item: "ae2:sky_stone_block", count: 16 } ],
 			rewards: [
-				{ type: "item", item: "ae2:sky_stone_block", count: 32 },
-				{ type: "xp", xp: 75 }
+				{ id: "C5D4A6F95C28CF06", type: "item", item: "ae2:certus_quartz_crystal", count: 16 },
+				{ id: "2991C071ECF2E1D2", type: "random", table_id: "tier_0_starter" },
+				{ id: "92FEE3DEC2B3D870", type: "xp", xp: 75 }
 			]
 		},
 		{
@@ -99,8 +100,9 @@
 				{ type: "item", item: "ae2:certus_quartz_dust", count: 8 }
 			],
 			rewards: [
-				{ type: "item", item: "ae2:certus_quartz_crystal", count: 16 },
-				{ type: "xp", xp: 75 }
+				{ id: "220D1549E20BA858", type: "item", item: "minecraft:redstone", count: 24 },
+				{ id: "840FBCCBC7C901F7", type: "random", table_id: "ae2_logistics" },
+				{ id: "32FCB46A46DD261F", type: "xp", xp: 75 }
 			]
 		},
 		{
@@ -124,9 +126,7 @@
 		{
 			id: "ae2_007_quartz_glass_wrench",
 			title: "&f7. Nether Quartz Wrench & Quartz Glass",
-			description: [
-				"&7Before placing any AE2 machines, craft a &fCertus or Nether Quartz Wrench&7 (lets you rotate AE2 blocks and Shift+Right-Click to dismantle cables/parts instantly) and &bQuartz Glass&7 (smelted Glass + Certus Quartz Dust)."
-			],
+			description: ["&7Before placing any AE2 machines, craft a &fCertus or Nether Quartz Wrench&7 (lets you rotate AE2 blocks and Shift+Right-Click to dismantle cables/parts instantly) and &bQuartz Glass&7 (smelted Glass + Certus Quartz Dust)."],
 			x: 10.0, y: -2.5,
 			dependencies: ["ae2_005_certus_quartz"],
 			tasks: [
@@ -154,8 +154,9 @@
 				{ type: "item", item: "ae2:charged_certus_quartz_crystal", count: 8 }
 			],
 			rewards: [
-				{ type: "item", item: "ae2:charged_certus_quartz_crystal", count: 8 },
-				{ type: "xp", xp: 100 }
+				{ id: "E7050C90C8C379E0", type: "item", item: "ae2:fluix_crystal", count: 8 },
+				{ id: "34CCE1C376859865", type: "random", table_id: "ae2_logistics" },
+				{ id: "F8C0E2BD6E8EA3AC", type: "xp", xp: 100 }
 			]
 		},
 		{
@@ -178,8 +179,9 @@
 				{ type: "item", item: "ae2:fluix_dust", count: 8 }
 			],
 			rewards: [
-				{ type: "item", item: "ae2:fluix_crystal", count: 16 },
-				{ type: "xp", xp: 100 }
+				{ id: "C020591683DA594B", type: "item", item: "ae2:silicon", count: 16 },
+				{ id: "952A8CC13FD251B2", type: "random", table_id: "ae2_logistics" },
+				{ id: "FA308365CF80E5FB", type: "xp", xp: 100 }
 			]
 		},
 		{
@@ -211,8 +213,9 @@
 			dependencies: ["ae2_009_fluix_crystals"],
 			tasks: [ { type: "item", item: "ae2:silicon", count: 32 } ],
 			rewards: [
-				{ type: "item", item: "ae2:silicon", count: 32 },
-				{ type: "xp", xp: 75 }
+				{ id: "23A9216E76099EA1", type: "item", item: "ae2:printed_silicon", count: 8 },
+				{ id: "13F024425BBA99AA", type: "random", table_id: "ae2_logistics" },
+				{ id: "A788FB7504FEA9E9", type: "xp", xp: 75 }
 			]
 		},
 		{
@@ -232,22 +235,22 @@
 			dependencies: ["ae2_009_fluix_crystals"],
 			tasks: [ { type: "item", item: "ae2:inscriber", count: 1 } ],
 			rewards: [
-				{ id: "11F12CFA41AA907C", type: "item", item: "ae2:inscriber" },
-				{ type: "xp", xp: 125 }
+				{ id: "B8106A5A540DB809", type: "item", item: "ae2:silicon", count: 16 },
+				{ id: "6A835C64A455F6F5", type: "random", table_id: "ae2_logistics" },
+				{ id: "1BBB31968829D17F", type: "xp", xp: 125 }
 			]
 		},
 		{
 			id: "ae2_013_printed_silicon",
 			title: "&713. Pressing Printed Silicon",
-			description: [
-				"&7Place your &7Inscriber Silicon Press&7 into the top slot of the Inscriber and feed &7Silicon&7 into the middle slot to stamp &7Printed Silicon&7."
-			],
+			description: ["&7Place your &7Inscriber Silicon Press&7 into the top slot of the Inscriber and feed &7Silicon&7 into the middle slot to stamp &7Printed Silicon&7."],
 			x: 17.5, y: -2.5,
 			dependencies: ["ae2_011_silicon_smelting", "ae2_012_the_inscriber"],
 			tasks: [ { type: "item", item: "ae2:printed_silicon", count: 16 } ],
 			rewards: [
-				{ type: "item", item: "ae2:printed_silicon", count: 8 },
-				{ type: "xp", xp: 75 }
+				{ id: "A9D2054E22F3F342", type: "item", item: "minecraft:redstone", count: 32 },
+				{ id: "A899EA1841DE8CB8", type: "random", table_id: "ae2_logistics" },
+				{ id: "EADFA1BABF1694FD", type: "xp", xp: 75 }
 			]
 		},
 		{
@@ -264,8 +267,9 @@
 				{ type: "item", item: "ae2:logic_processor", count: 8 }
 			],
 			rewards: [
-				{ type: "item", item: "ae2:logic_processor", count: 8 },
-				{ type: "xp", xp: 100 }
+				{ id: "F25528B1C225865B", type: "item", item: "ae2:calculation_processor", count: 4 },
+				{ id: "D2F75A8D76407175", type: "random", table_id: "ae2_logistics" },
+				{ id: "77D908F0A8FC818A", type: "xp", xp: 100 }
 			]
 		},
 		{
@@ -282,8 +286,9 @@
 				{ type: "item", item: "ae2:calculation_processor", count: 8 }
 			],
 			rewards: [
-				{ type: "item", item: "ae2:calculation_processor", count: 8 },
-				{ type: "xp", xp: 100 }
+				{ id: "FD436E33D9D7CE6F", type: "item", item: "ae2:engineering_processor", count: 4 },
+				{ id: "EA5404D3CC6F2369", type: "random", table_id: "ae2_logistics" },
+				{ id: "4664E4F9E4EA9716", type: "xp", xp: 100 }
 			]
 		},
 		{
@@ -300,15 +305,16 @@
 				{ type: "item", item: "ae2:engineering_processor", count: 8 }
 			],
 			rewards: [
-				{ type: "item", item: "ae2:engineering_processor", count: 8 },
-				{ type: "xp", xp: 125 }
+				{ id: "F05D62B0EB80F5A9", type: "item", item: "ae2:quartz_glass", count: 16 },
+				{ id: "E3E742890039D47B", type: "random", table_id: "ae2_logistics" },
+				{ id: "EB69E5B276A77858", type: "xp", xp: 125 }
 			]
 		},
 		{
 			id: "ae2_017_acceleration_cards",
 			title: "&a17. Speeding It Up: Acceleration Cards",
 			description: [
-				"&7Is your Inscriber too slow? Craft &bBasic Cards&7 and &dAdvanced Cards&7, then turn Advanced Cards + Fluix Crystals into &aAcceleration Cards&7 (&fae2:speed_card&7)!",
+				"&7Is your Inscriber too slow? Craft &bBasic Cards&7 and &dAdvanced Cards&7, then turn Advanced Cards + Fluix Crystals into &aAcceleration Cards&7!",
 				"",
 				"&7Insert up to 4 Acceleration Cards into your Inscriber, Charger, or Import/Export Buses for a massive speed boost!"
 			],
@@ -320,8 +326,9 @@
 				{ type: "item", item: "ae2:speed_card", count: 4 }
 			],
 			rewards: [
-				{ type: "item", item: "ae2:speed_card", count: 4 },
-				{ type: "xp", xp: 125 }
+				{ id: "35BA9314C06481C6", type: "item", item: "ae2:capacity_card", count: 4 },
+				{ id: "FF6D3163FD33700D", type: "random", table_id: "ae2_logistics" },
+				{ id: "CC0DF81869084311", type: "xp", xp: 125 }
 			]
 		},
 		{
@@ -347,10 +354,11 @@
 			id: "ae2_019_quartz_fiber_plastic_cables",
 			title: "&d19. Quartz Fiber & Fluix Glass Cables (Plastic Gate!)",
 			description: [
-				"&7First, craft &fQuartz Fiber&7 (Glass + Certus Dust). Placed between two cables, Quartz Fiber transfers &aAE Power ONLY (no data/channels)&7—which is crucial for building Sub-Networks later!",
+				"&7First, craft &fQuartz Fiber&7 (Glass + Certus Dust). Placed between two cables, Quartz Fiber transfers &aAE Power ONLY (no data or channels)&7—essential for building 0-channel Sub-Networks!",
 				"",
-				"&c&lCustom KubeJS Recipe – ME Fluix Glass Cable:",
-				"&7Combine &fQuartz Fiber&7 + &dFluix Crystals&7 + &fIndustrial Foregoing Plastic&7 to craft your first &dME Fluix Glass Cables&7! Standard Glass Cables carry up to &e8 Channels&7."
+				"&6&lPack Recipe – ME Fluix Glass Cable:",
+				"&8• &fQuartz Fiber &7+ &dFluix Crystals &7+ &fIndustrial Foregoing Plastic",
+				"&8• &7Standard Glass Cables carry up to &e8 Channels&7."
 			],
 			x: 25.5, y: 0.0,
 			size: 1.4,
@@ -361,8 +369,9 @@
 				{ type: "item", item: "ae2:fluix_glass_cable", count: 16 }
 			],
 			rewards: [
-				{ type: "item", item: "ae2:fluix_glass_cable", count: 16 },
-				{ type: "xp", xp: 150 }
+				{ id: "400F09C0DE9EDE0D", type: "item", item: "ae2:fluix_smart_cable", count: 16 },
+				{ id: "1A16B22946F41D9A", type: "random", table_id: "ae2_logistics" },
+				{ id: "0249455DFE4DE8A9", type: "xp", xp: 150 }
 			]
 		},
 		{
@@ -381,8 +390,9 @@
 				{ type: "item", item: "ae2:fluix_smart_cable", count: 8 }
 			],
 			rewards: [
-				{ type: "item", item: "ae2:fluix_smart_cable", count: 16 },
-				{ type: "xp", xp: 125 }
+				{ id: "CD93AD5B36A176D2", type: "item", item: "ae2:cable_anchor", count: 16 },
+				{ id: "B03EEAEBA7E63B6F", type: "random", table_id: "ae2_logistics" },
+				{ id: "0EFDB4B7B1227BA7", type: "xp", xp: 125 }
 			]
 		},
 		{
@@ -392,7 +402,7 @@
 				"&6&lBuilding Your First Phase 0 Ad-Hoc Network (Step 1 of 5):",
 				"&7Because the ME Controller is locked until Phase 1B, you will build a controller-less &bAd-Hoc Network&7! An entire Ad-Hoc Network can support &eup to 8 channel-using devices total&7.",
 				"",
-				"&81. &7Craft an &bEnergy Acceptor&7 (&fae2:energy_acceptor&7) and connect it to your Mekanism power cables.",
+				"&81. &7Craft an &bEnergy Acceptor&7 and connect it to your Mekanism power cables.",
 				"&82. &7Attach your &bME Fluix Smart Cable&7 to any side of the Energy Acceptor. (&aThe Energy Acceptor uses 0 channels!&7)"
 			],
 			x: 25.5, y: 5.0,
@@ -420,8 +430,9 @@
 				{ type: "item", item: "ae2:dense_energy_cell", count: 1 }
 			],
 			rewards: [
-				{ type: "item", item: "ae2:energy_cell", count: 2 },
-				{ type: "xp", xp: 150 }
+				{ id: "C22E2C9FAA9B709F", type: "item", item: "ae2:fluix_smart_cable", count: 16 },
+				{ id: "BA5DC0D0F2E0CF7D", type: "random", table_id: "ae2_logistics" },
+				{ id: "BD149DB415EEF46F", type: "xp", xp: 150 }
 			]
 		},
 		{
@@ -441,9 +452,9 @@
 				{ type: "item", item: "ae2:semi_dark_monitor", count: 3 }
 			],
 			rewards: [
-				{ type: "item", item: "ae2:formation_core", count: 4 },
-				{ type: "item", item: "ae2:annihilation_core", count: 4 },
-				{ type: "xp", xp: 125 }
+				{ id: "B0D0D1BEDDC8A647", type: "item", item: "ae2:logic_processor", count: 8 },
+				{ id: "77A5996F5913480E", type: "random", table_id: "ae2_logistics" },
+				{ id: "EA865CB1747BDA81", type: "xp", xp: 125 }
 			]
 		},
 		{
@@ -463,7 +474,11 @@
 				{ type: "item", item: "ae2:terminal", count: 1 },
 				{ type: "item", item: "ae2:crafting_terminal", count: 1 }
 			],
-			rewards: [ { type: "xp", xp: 150 } ]
+			rewards: [
+				{ id: "45330B67F6D267FF", type: "item", item: "ae2:fluix_smart_cable", count: 16 },
+				{ id: "2F2F4C178E4D95ED", type: "random", table_id: "ae2_logistics" },
+				{ id: "D543549EEF6C2795", type: "xp", xp: 150 }
+			]
 		},
 		{
 			id: "ae2_025_storage_bus_drawers",
@@ -481,8 +496,9 @@
 			dependencies: ["ae2_024_crafting_terminal"],
 			tasks: [ { type: "item", item: "ae2:storage_bus", count: 1 } ],
 			rewards: [
-				{ id: "380A275F969D5098", type: "item", item: "ae2:storage_bus" },
-				{ type: "xp", xp: 150 }
+				{ id: "A2B30B2A7CEB540F", type: "item", item: "ae2:interface", count: 2 },
+				{ id: "404C351F61ABA686", type: "random", table_id: "ae2_logistics" },
+				{ id: "7B241A18A578F598", type: "xp", xp: 150 }
 			]
 		},
 		{
@@ -527,17 +543,16 @@
 				{ type: "item", item: "ae2:item_storage_cell_4k", count: 1 }
 			],
 			rewards: [
-				{ type: "item", item: "ae2:item_storage_cell_4k", count: 2 },
-				{ type: "toast", title: "First AE2 Network Online!", description: "You built your 8-channel Ad-Hoc Network!" },
-				{ type: "xp_levels", xp_levels: 3 }
+				{ id: "1C9BCC6D18AB3A5D", type: "item", item: "ae2:item_cell_housing", count: 2 },
+				{ id: "8A3E8C5E45F69AC0", type: "random", table_id: "ae2_logistics" },
+				{ id: "840A7D9EC66AF4BC", type: "toast", title: "First AE2 Network Online!", description: "You built your 8-channel Ad-Hoc Network!" },
+				{ id: "A1267BF1E1F7D379", type: "xp_levels", xp_levels: 3 }
 			]
 		},
 		{
 			id: "ae2_028_wireless_booster_early",
 			title: "&b28. Local Wireless Access Point & Boosters",
-			description: [
-				"&7Even before unlocking the Phase 3 Quantum Bridge Card, you can attach an &bME Wireless Access Point&7 to your network (uses 1 channel) and fill it with &bWireless Boosters&7 for short-range wireless access around your base room!"
-			],
+			description: ["&7Even before unlocking the Phase 3 Quantum Bridge Card, you can attach an &bME Wireless Access Point&7 to your network (uses 1 channel) and fill it with &bWireless Boosters&7 for short-range wireless access around your base room!"],
 			x: 10.5, y: 2.5,
 			dependencies: ["ae2_027_1k_4k_cells"],
 			optional: true,
@@ -546,8 +561,9 @@
 				{ type: "item", item: "ae2:wireless_booster", count: 8 }
 			],
 			rewards: [
-				{ type: "item", item: "ae2:wireless_booster", count: 8 },
-				{ type: "xp", xp: 125 }
+				{ id: "D820FEB4DAE265A1", type: "item", item: "ae2:fluix_smart_cable", count: 16 },
+				{ id: "9D74018282931C8A", type: "random", table_id: "ae2_logistics" },
+				{ id: "AF073650D7333A57", type: "xp", xp: 125 }
 			]
 		},
 		{
@@ -565,16 +581,15 @@
 				{ type: "item", item: "ae2:item_storage_cell_64k", count: 1 }
 			],
 			rewards: [
-				{ id: "6AE02A996647A7FB", type: "item", item: "ae2:item_storage_cell_16k" },
-				{ type: "xp_levels", xp_levels: 3 }
+				{ id: "CE94CBB47CE9D27D", type: "item", item: "ae2:item_cell_housing", count: 2 },
+				{ id: "B8D8DC299A7B0D6A", type: "random", table_id: "ae2_logistics" },
+				{ id: "E35FCAC0AA0866CC", type: "xp_levels", xp_levels: 3 }
 			]
 		},
 		{
 			id: "ae2_030_256k_cells",
 			title: "&d30. Maximum Base Density: 256k Item Storage Cell",
-			description: [
-				"&7Using &8Sky Dust&7 (crushed Sky Stone), craft the massive &d256k ME Item Storage Cell&7—capable of storing hundreds of thousands of items inside a single drive slot!"
-			],
+			description: ["&7Using &8Sky Dust&7 (crushed Sky Stone), craft the massive &d256k ME Item Storage Cell&7—capable of storing hundreds of thousands of items inside a single drive slot!"],
 			x: 5.0, y: 5.0,
 			dependencies: ["ae2_029_16k_64k_cells"],
 			tasks: [
@@ -601,8 +616,9 @@
 				{ type: "item", item: "ae2:fluid_storage_cell_16k", count: 1 }
 			],
 			rewards: [
-				{ id: "505E6A6A100293F1", type: "item", item: "ae2:fluid_storage_cell_16k" },
-				{ type: "xp_levels", xp_levels: 3 }
+				{ id: "FE73CB50D8ED8CF5", type: "item", item: "ae2:item_storage_cell_16k" },
+				{ id: "23849BB7FF177E29", type: "random", table_id: "ae2_logistics" },
+				{ id: "D8C589DF1A58E5B9", type: "xp_levels", xp_levels: 3 }
 			]
 		},
 		{
@@ -616,7 +632,11 @@
 			x: 5.0, y: 2.5,
 			dependencies: ["ae2_029_16k_64k_cells"],
 			tasks: [ { type: "item", item: "ae2:cell_workbench", count: 1 } ],
-			rewards: [ { type: "xp", xp: 150 } ]
+			rewards: [
+				{ id: "196C383626B25D9B", type: "item", item: "ae2:equal_distribution_card", count: 2 },
+				{ id: "DE823C15B6ADBCBF", type: "item", item: "ae2:void_card", count: 2 },
+				{ id: "F7855FA5D349F572", type: "xp", xp: 150 }
+			]
 		},
 		{
 			id: "ae2_033_cell_upgrade_cards",
@@ -633,8 +653,9 @@
 				{ type: "item", item: "ae2:void_card", count: 1 }
 			],
 			rewards: [
-				{ type: "item", item: "ae2:void_card", count: 2 },
-				{ type: "xp", xp: 150 }
+				{ id: "6D2A6654A1519540", type: "item", item: "ae2:capacity_card", count: 2 },
+				{ id: "AD063B56CF58EDF3", type: "random", table_id: "ae2_logistics" },
+				{ id: "D254DF107F22348D", type: "xp", xp: 150 }
 			]
 		},
 		{
@@ -656,14 +677,16 @@
 		{
 			id: "ae2_035_portable_cells",
 			title: "&a35. Portable Cells (Digital Backpacks)",
-			description: [
-				"&7Combine an ME Chest, Energy Cell, and Storage Component to craft a &aPortable Item or Fluid Cell&7—a handheld battery-powered mini-terminal you can take on mining trips!"
-			],
+			description: ["&7Combine an ME Chest, Energy Cell, and Storage Component to craft a &aPortable Item or Fluid Cell&7—a handheld battery-powered mini-terminal you can take on mining trips!"],
 			x: 0.0, y: 5.0,
 			dependencies: ["ae2_034_io_port"],
 			optional: true,
 			tasks: [ { type: "item", item: "ae2:portable_item_cell_4k", count: 1 } ],
-			rewards: [ { type: "xp", xp: 125 } ]
+			rewards: [
+				{ id: "CD819E91A24C5B9C", type: "item", item: "ae2:energy_cell" },
+				{ id: "B7F743B78CE8EF9A", type: "random", table_id: "ae2_logistics" },
+				{ id: "0BD985517D8C19A1", type: "xp", xp: 125 }
+			]
 		},
 		{
 			id: "ae2_036_me_controller",
@@ -671,12 +694,14 @@
 			description: [
 				"&7Once you slay the Hydra, Alpha Yeti, and Snow Queen in Phase 1B, you unlock the heart of AE2: the &dME Controller&7!",
 				"",
-				"&6&lCustom KubeJS Recipe:",
-				"&8• &cFiery Blood &7(Hydra) + &fAlpha Yeti Fur &7+ &bIce Bomb &7(Snow Queen) + &bAquamarine &7(Astral Sorcery) + &8Smooth Sky Stone &7+ &dEngineering Processor&7.",
+				"&6&lPack Recipe:",
+				"&8• &8Smooth Sky Stone &7+ &fAlpha Yeti Fur &7+ &cFiery Blood &7(Hydra)",
+				"&8• &bIce Bomb &7(Snow Queen) + &dEngineering Processor",
+				"&8• &bAquamarine &7+ &eIllumination Powder &7(Astral Sorcery)",
 				"",
 				"&a&lHow ME Controller Multiblocks Work:",
 				"&81. &7Each exposed face of an ME Controller outputs &a32 Channels&7!",
-				"&82. &7You can connect multiple ME Controllers together in a hollow frame or cross up to &e7x7x7&7.",
+				"&82. &7You can connect multiple Controllers in a hollow frame or cross up to &e7x7x7&7.",
 				"&83. &cRule: &7No single controller block may touch more than 3 other controller blocks along the same axis (no 2x2 solid squares), and a network can only have ONE connected Controller multiblock!"
 			],
 			x: 0.0, y: 8.5,
@@ -685,8 +710,9 @@
 			dependencies: ["ae2_027_1k_4k_cells", "p1b_slay_snow_queen"],
 			tasks: [ { type: "item", item: "ae2:controller", count: 1 } ],
 			rewards: [
-				{ type: "item", item: "ae2:controller", count: 3 },
-				{ type: "xp_levels", xp_levels: 4 }
+				{ id: "91E4D14E50928EB7", type: "item", item: "ae2:fluix_smart_dense_cable", count: 16 },
+				{ id: "248E3CAA97B8F9BC", type: "random", table_id: "tier_1_twilight" },
+				{ id: "C564924CA6AF98B5", type: "xp_levels", xp_levels: 4 }
 			]
 		},
 		{
@@ -706,8 +732,9 @@
 				{ type: "item", item: "ae2:fluix_smart_dense_cable", count: 8 }
 			],
 			rewards: [
-				{ type: "item", item: "ae2:fluix_smart_dense_cable", count: 16 },
-				{ type: "xp_levels", xp_levels: 3 }
+				{ id: "8386AB9B8248CE5B", type: "item", item: "ae2:me_p2p_tunnel", count: 2 },
+				{ id: "EDB0601E247253FF", type: "random", table_id: "ae2_logistics" },
+				{ id: "E5749019BAC9348A", type: "xp_levels", xp_levels: 3 }
 			]
 		},
 		{
@@ -724,20 +751,23 @@
 			dependencies: ["ae2_037_dense_smart_cables"],
 			tasks: [ { type: "item", item: "ae2:cable_anchor", count: 16 } ],
 			rewards: [
-				{ type: "item", item: "ae2:cable_anchor", count: 32 },
-				{ type: "xp", xp: 150 }
+				{ id: "2BE5D863B48FE485", type: "item", item: "ae2:fluix_smart_cable", count: 16 },
+				{ id: "35C7C269BEC2A058", type: "random", table_id: "ae2_logistics" },
+				{ id: "4BD0027B1C73D2C2", type: "xp", xp: 150 }
 			]
 		},
 		{
 			id: "ae2_039_network_tool",
 			title: "&b39. Diagnostics: The Network Tool",
-			description: [
-				"&7Craft a &bNetwork Tool&7! Right-clicking any cable or machine on your AE2 network opens a diagnostic window showing total power draw, energy storage, and every active block and channel on the network. Plus, it acts as a 9-slot pouch for your Upgrade Cards!"
-			],
+			description: ["&7Craft a &bNetwork Tool&7! Right-clicking any cable or machine on your AE2 network opens a diagnostic window showing total power draw, energy storage, and every active block and channel on the network. Plus, it acts as a 9-slot pouch for your Upgrade Cards!"],
 			x: 6.0, y: 11.0,
 			dependencies: ["ae2_038_colored_cables_anchors"],
 			tasks: [ { type: "item", item: "ae2:network_tool", count: 1 } ],
-			rewards: [ { type: "xp", xp: 125 } ]
+			rewards: [
+				{ id: "F183A0B6B9468F9B", type: "item", item: "ae2:speed_card", count: 4 },
+				{ id: "8DB478997E7B023E", type: "random", table_id: "ae2_logistics" },
+				{ id: "88995D541B5A80EF", type: "xp", xp: 125 }
+			]
 		},
 		{
 			id: "ae2_040_p2p_tunnels_guide",
@@ -761,8 +791,9 @@
 				{ type: "item", item: "ae2:memory_card", count: 1 }
 			],
 			rewards: [
-				{ type: "item", item: "ae2:me_p2p_tunnel", count: 4 },
-				{ type: "xp_levels", xp_levels: 3 }
+				{ id: "EB0E9F1EC657C122", type: "item", item: "ae2:fluix_smart_dense_cable", count: 16 },
+				{ id: "B1D1268EDD50563E", type: "random", table_id: "ae2_logistics" },
+				{ id: "83FD965B6448B219", type: "xp_levels", xp_levels: 3 }
 			]
 		},
 		{
@@ -821,8 +852,9 @@
 				{ type: "item", item: "ae2:inverter_card", count: 1 }
 			],
 			rewards: [
-				{ type: "item", item: "ae2:capacity_card", count: 2 },
-				{ type: "xp", xp: 150 }
+				{ id: "55BF758301FE923D", type: "item", item: "ae2:speed_card", count: 4 },
+				{ id: "338A68CED14F8808", type: "random", table_id: "ae2_logistics" },
+				{ id: "5594E3DF80F1FEA4", type: "xp", xp: 150 }
 			]
 		},
 		{
@@ -863,22 +895,27 @@
 				{ type: "item", item: "ae2:crafting_card", count: 2 }
 			],
 			rewards: [
-				{ type: "item", item: "ae2:interface", count: 2 },
-				{ type: "xp_levels", xp_levels: 3 }
+				{ id: "D3158360575ABDC7", type: "item", item: "ae2:speed_card", count: 4 },
+				{ id: "A2C122796970D4DB", type: "random", table_id: "ae2_logistics" },
+				{ id: "2F1A84426690C739", type: "xp_levels", xp_levels: 3 }
 			]
 		},
 		{
 			id: "ae2_046_level_emitters",
 			title: "&c46. Stock Control: ME Level Emitters",
 			description: [
-				"&7Want your Wither Skull Ritual or Latex line to automatically stop once you have 1,000 Plastic in storage?",
+				"&7Want your Latex line or Alloy production to automatically stop once you have 1,000 Plastic in storage?",
 				"",
 				"&7Point an &cME Level Emitter&7 at your machine or Export Bus (with a Redstone Card), put Plastic in the Emitter's filter, type `1000`, and set it to emit/stop a redstone signal when that threshold is reached!"
 			],
 			x: 18.0, y: 11.0,
 			dependencies: ["ae2_045_me_interface_stockkeeping"],
 			tasks: [ { type: "item", item: "ae2:level_emitter", count: 2 } ],
-			rewards: [ { type: "xp", xp: 150 } ]
+			rewards: [
+				{ id: "1320338ECA0F067C", type: "item", item: "ae2:redstone_card", count: 2 },
+				{ id: "0BD3B8FBC43A365B", type: "random", table_id: "ae2_logistics" },
+				{ id: "F5201EB6EC336733", type: "xp", xp: 150 }
+			]
 		},
 		{
 			id: "ae2_047_blank_patterns_encoding",
@@ -900,8 +937,9 @@
 				{ type: "item", item: "ae2:pattern_encoding_terminal", count: 1 }
 			],
 			rewards: [
-				{ type: "item", item: "ae2:blank_pattern", count: 32 },
-				{ type: "xp_levels", xp_levels: 3 }
+				{ id: "C3E692AF488AB19D", type: "item", item: "ae2:engineering_processor", count: 8 },
+				{ id: "BDFD78CF65A05BD1", type: "random", table_id: "ae2_logistics" },
+				{ id: "ED87BEF52D1D99E1", type: "xp_levels", xp_levels: 3 }
 			]
 		},
 		{
@@ -922,8 +960,9 @@
 				{ type: "item", item: "ae2:crafting_monitor", count: 1 }
 			],
 			rewards: [
-				{ type: "item", item: "ae2:crafting_accelerator", count: 2 },
-				{ type: "xp_levels", xp_levels: 3 }
+				{ id: "25C41E8970B5533D", type: "item", item: "ae2:4k_crafting_storage" },
+				{ id: "82B9D238138073AE", type: "random", table_id: "ae2_logistics" },
+				{ id: "D632EEA032E095DD", type: "xp_levels", xp_levels: 3 }
 			]
 		},
 		{
@@ -942,8 +981,7 @@
 			dependencies: ["ae2_048_crafting_cpu_units"],
 			tasks: [
 				{ type: "item", item: "ae2:4k_crafting_storage", count: 1 },
-				{ type: "item", item: "ae2:16k_crafting_storage", count: 1 },
-				{ type: "item", item: "ae2:64k_crafting_storage", count: 1 }
+				{ type: "item", item: "ae2:16k_crafting_storage", count: 1 }
 			],
 			rewards: [
 				{ id: "B4C1048C478C8008", type: "item", item: "ae2:64k_crafting_storage" },
@@ -971,9 +1009,9 @@
 				{ type: "item", item: "ae2:molecular_assembler", count: 6 }
 			],
 			rewards: [
-				{ type: "item", item: "ae2:pattern_provider", count: 2 },
-				{ type: "item", item: "ae2:molecular_assembler", count: 4 },
-				{ type: "xp_levels", xp_levels: 4 }
+				{ id: "A7BCC2B30519F254", type: "item", item: "ae2:blank_pattern", count: 32 },
+				{ id: "B9E96F4696961CD7", type: "item", item: "ae2:speed_card", count: 8 },
+				{ id: "0D9F33267C5BA898", type: "xp_levels", xp_levels: 4 }
 			]
 		},
 		{
@@ -1001,8 +1039,8 @@
 				"",
 				"&81. &7Place an &bME Pattern Provider&7 directly touching the back of your Mekanism machine.",
 				"&82. &7Open the Mekanism machine's &eSide Config&7 -> &cItems&7 tab:",
-				"   &8• &7Set the back face (touching the Pattern Provider) to &dInput/Output (Purple)&7 and click &aAuto-Eject ON&7!",
-				"   &8• &7Set another face (or the same face if using Enriched Carbon/Redstone via an Export Bus!) to &eExtra (Yellow)&7 to keep the machine permanently filled with Enriched Redstone/Carbon/Diamond!",
+				" &8• &7Set the back face (touching the Pattern Provider) to &dInput/Output (Purple)&7 and click &aAuto-Eject ON&7!",
+				" &8• &7Set another face (or the same face if using Enriched Carbon/Redstone via an Export Bus!) to &eExtra (Yellow)&7 to keep the machine permanently filled with Enriched Redstone/Carbon/Diamond!",
 				"&83. &7Encode a &6Processing Pattern&7 (e.g., 1x Iron Ingot -> 1x Infused Alloy) and place it inside the Pattern Provider!"
 			],
 			x: 21.0, y: 11.5,
@@ -1043,13 +1081,17 @@
 		},
 		{
 			id: "ae2_054_applied_delight_kitchen_autocrafting",
-			title: "&654. Applied Delight: Automating the Cooking Pot & Cutting Board!",
+			title: "&654. Applied Delight: ME Cooking Pot & Kitchen Automation",
 			description: [
-				"&7Thanks to &6Applied Delight&7, your AE2 network is also a 5-star Masterchef!",
+				"&7With &6Applied Delight&7, your AE2 network becomes an automated 5-star kitchen!",
 				"",
-				"&8• &7Place an &bME Pattern Provider&7 against a &6Farmer's Delight Cooking Pot&7 (over a Stove) or &fCutting Board&7.",
-				"&8• &7Encode Processing Patterns for &6Spicy Hoglin Stew&7, &cStriderloaf&7, &bGuardian Soup&7, &5Dragon Leg with Sauce&7, and eventually &6The Allthemodium Apple&7!",
-				"&8• &7Pull finished dishes out into your Pattern Provider or via an Import Bus!"
+				"&6&lPack Recipe – ME Cooking Pot (Phase 2):",
+				"&8• &9Starmetal Ingots &7+ &6Allthemodium Nugget &7+ &bWireless Receiver",
+				"&8• &6Farmer's Delight Cooking Pot &7+ &fIF Plastic &7+ &dEngineering Processor",
+				"",
+				"&a&lKitchen Automation Tips:",
+				"&8• &7The &6ME Cooking Pot&7 connects directly to your ME Network to autocraft Cooking Pot recipes using stored ingredients and container items!",
+				"&8• &7You can also place an &bME Pattern Provider&7 against a standard Cooking Pot or &fCutting Board&7 for dishes like &cStriderloaf&7, &bGuardian Soup&7, &5Dragon Leg with Sauce&7, and &6The Allthemodium Apple&7!"
 			],
 			x: 21.0, y: 14.0,
 			size: 1.35,
@@ -1057,11 +1099,13 @@
 			dependencies: ["ae2_052_machine_autocrafting_mekanism"],
 			tasks: [
 				{ type: "item", item: "farmersdelight:cooking_pot", count: 1 },
-				{ type: "item", item: "farmersdelight:cutting_board", count: 1 }
+				{ type: "item", item: "farmersdelight:cutting_board", count: 1 },
+				{ type: "item", item: "applieddelight:me_cooking_pot", count: 1 }
 			],
 			rewards: [
-				{ type: "random", table_id: "delight_feast" },
-				{ type: "xp_levels", xp_levels: 3 }
+				{ id: "3E69D774173DADCA", type: "item", item: "ae2:blank_pattern", count: 8 },
+				{ id: "2AE5639160D335E9", type: "random", table_id: "delight_feast" },
+				{ id: "562D1DFA6294C2D5", type: "xp_levels", xp_levels: 3 }
 			]
 		},
 		{
@@ -1075,22 +1119,29 @@
 			x: 24.0, y: 14.0,
 			dependencies: ["ae2_050_pattern_providers_molecular_assemblers"],
 			tasks: [ { type: "checkmark" } ],
-			rewards: [ { type: "xp", xp: 150 } ]
+			rewards: [
+				{ id: "7B01ADE059582D54", type: "item", item: "ae2:crafting_accelerator", count: 2 },
+				{ id: "A39A9DF626454EB3", type: "random", table_id: "ae2_logistics" },
+				{ id: "F5DDC642431AC5BB", type: "xp", xp: 150 }
+			]
 		},
 		{
 			id: "ae2_056_appmek_housing",
 			title: "&956. Applied Mekanistics: Chemical Cell Housing",
 			description: [
-				"&7With &9Applied Mekanistics&7, your AE2 network can store, transport, and autocraft with every &bMekanism Gas, Infuse Type, Pigment, and Ore Slurry&7!",
+				"&7With &9Applied Mekanistics&7, your AE2 network stores, transports, and autocrafts with every &bMekanism Chemical&7 (Gases, Infuse Types, Pigments, and Ore Slurries)!",
 				"",
-				"&7Start by crafting an &bME Chemical Cell Housing&7 using Osmium Ingots, Quartz Glass, and Redstone."
+				"&6&lPack Recipe – ME Chemical Cell Housing (Phase 2):",
+				"&8• &bQuartz Glass &7+ &fIF Plastic",
+				"&8• &bOsmium Ingots &7+ &6Allthemodium Nugget"
 			],
 			x: 15.0, y: 14.0,
 			dependencies: ["ae2_053_dissolution_chamber_autocrafting"],
 			tasks: [ { type: "item", item: "appmek:chemical_cell_housing", count: 2 } ],
 			rewards: [
-				{ type: "item", item: "appmek:chemical_cell_housing", count: 2 },
-				{ type: "xp", xp: 150 }
+				{ id: "B6BA1129097D768F", type: "item", item: "appmek:chemical_storage_cell_1k" },
+				{ id: "A037654EBF9FD044", type: "random", table_id: "tier_2_allthemodium" },
+				{ id: "FD1E91A30470DAD7", type: "xp", xp: 150 }
 			]
 		},
 		{
@@ -1105,8 +1156,7 @@
 			dependencies: ["ae2_056_appmek_housing"],
 			tasks: [
 				{ type: "item", item: "appmek:chemical_storage_cell_1k", count: 1 },
-				{ type: "item", item: "appmek:chemical_storage_cell_4k", count: 1 },
-				{ type: "item", item: "appmek:chemical_storage_cell_16k", count: 1 }
+				{ type: "item", item: "appmek:chemical_storage_cell_4k", count: 1 }
 			],
 			rewards: [
 				{ id: "536BF029D2817827", type: "item", item: "appmek:chemical_storage_cell_16k" },
@@ -1124,12 +1174,12 @@
 			x: 9.0, y: 14.0,
 			dependencies: ["ae2_057_appmek_1k_to_16k_cells"],
 			tasks: [
-				{ type: "item", item: "appmek:chemical_storage_cell_64k", count: 1 },
-				{ type: "item", item: "appmek:chemical_storage_cell_256k", count: 1 }
+				{ type: "item", item: "appmek:chemical_storage_cell_64k", count: 1 }
 			],
 			rewards: [
-				{ id: "CCEDD9DE029F4288", type: "item", item: "appmek:chemical_storage_cell_64k" },
-				{ type: "xp_levels", xp_levels: 4 }
+				{ id: "46BEEC210CFCF55C", type: "item", item: "mekanism:ultimate_chemical_tank" },
+				{ id: "35C88B03ED499224", type: "random", table_id: "tier_4_cosmic" },
+				{ id: "33A0D0F21DEECCB2", type: "xp_levels", xp_levels: 4 }
 			]
 		},
 		{
@@ -1151,17 +1201,27 @@
 		},
 		{
 			id: "ae2_060_applied_experienced",
-			title: "&a60. Applied Experienced: Digital XP Cells",
+			title: "&a60. Applied Experienced: Digital XP Storage",
 			description: [
-				"&7With &aApplied Experienced&7, you can craft &aExperience Storage Cells&7 and an &aExperience Terminal / Acceptor&7!",
+				"&7With &aApplied Experienced&7, you can digitize player XP into &aExperience Storage Cells&7 and access it through an Experience Terminal!",
 				"",
-				"&7Drain your player XP levels directly into your AE2 drives before fighting bosses, and withdraw exact levels whenever you use your &5Apothic Enchanting Table&7!"
+				"&6&lPack Recipe – Experience Cell Housing (Phase 1B):",
+				"&8• &bQuartz Glass &7+ &cCarminite &7+ &bOsmium Ingots",
+				"&8• &cApothic Hellshelf &7+ &9Apothic Seashelf",
+				"",
+				"&ePro Tip: &7Store your XP levels inside your AE2 drives before boss fights, then withdraw exact levels whenever you enchant!"
 			],
 			x: 6.0, y: 14.0,
 			shape: "rsquare",
 			dependencies: ["ae2_057_appmek_1k_to_16k_cells"],
-			tasks: [ { type: "checkmark" } ],
-			rewards: [ { type: "xp_levels", xp_levels: 5 } ]
+			tasks: [
+				{ type: "item", item: "appex:experience_cell_housing", count: 1 }
+			],
+			rewards: [
+				{ id: "27769255B9304AB5", type: "item", item: "appex:experience_storage_cell_1k" },
+				{ id: "8E67C53C7E722AF2", type: "random", table_id: "apothic_arcana" },
+				{ id: "F349BB27D502239A", type: "xp_levels", xp_levels: 5 }
+			]
 		},
 		{
 			id: "ae2_061_spatial_pylons_io",
@@ -1180,8 +1240,9 @@
 				{ type: "item", item: "ae2:spatial_storage_cell_2", count: 1 }
 			],
 			rewards: [
-				{ type: "item", item: "ae2:spatial_pylon", count: 8 },
-				{ type: "xp_levels", xp_levels: 4 }
+				{ id: "F4D02DE3B41457DF", type: "item", item: "ae2:dense_energy_cell" },
+				{ id: "E74F9CDFBBE1D9F3", type: "random", table_id: "ae2_logistics" },
+				{ id: "CCCBD3959FEDA9A9", type: "xp_levels", xp_levels: 4 }
 			]
 		},
 		{
@@ -1191,7 +1252,7 @@
 				"&7To build a cross-dimensional &dQuantum Network Bridge&7 in Phase 2, you first need a &dSingularity&7!",
 				"",
 				"&6&lHow to Condense 256,000 Items in Seconds:",
-				"&81. &7Craft a &5Matter Condenser&7 (&fae2:condenser&7).",
+				"&81. &7Craft a &5Matter Condenser&7.",
 				"&82. &7Insert a &664k ME Storage Component&7 into the top-right slot and toggle the mode button to &dSingularity (256,000 items)&7.",
 				"&83. &7Pump infinite Water (from an Electric Pump with speed upgrades or a Sink) or pipe Cobblestone directly into the Matter Condenser—every mB/item counts toward the 256,000 total!"
 			],
@@ -1205,8 +1266,9 @@
 				{ type: "item", item: "ae2:singularity", count: 2 }
 			],
 			rewards: [
-				{ type: "item", item: "ae2:singularity", count: 2 },
-				{ type: "xp_levels", xp_levels: 4 }
+				{ id: "3E955BFC1EA61C05", type: "item", item: "ae2:ender_dust", count: 4 },
+				{ id: "45E866D68C21F0E2", type: "item", item: "ae2:tiny_tnt", count: 2 },
+				{ id: "795EBD5E5C676A48", type: "xp_levels", xp_levels: 4 }
 			]
 		},
 		{
@@ -1230,9 +1292,9 @@
 				{ type: "item", item: "ae2:quantum_entangled_singularity", count: 2 }
 			],
 			rewards: [
-				{ type: "item", item: "ae2:singularity", count: 2 },
-				{ type: "item", item: "ae2:ender_dust", count: 2 },
-				{ type: "xp_levels", xp_levels: 4 }
+				{ id: "F3EE9B5B162451EC", type: "item", item: "ae2:fluix_smart_dense_cable", count: 16 },
+				{ id: "750721AE4385A571", type: "random", table_id: "tier_2_allthemodium" },
+				{ id: "CA5EDB83C4F67860", type: "xp_levels", xp_levels: 4 }
 			]
 		},
 		{
@@ -1256,9 +1318,9 @@
 				{ type: "item", item: "ae2:quantum_link", count: 2 }
 			],
 			rewards: [
-				{ type: "item", item: "ae2:quantum_ring", count: 8 },
-				{ id: "641F148E960DF1FB", type: "item", item: "ae2:quantum_link" },
-				{ type: "xp_levels", xp_levels: 5 }
+				{ id: "C868B3818E215AD9", type: "item", item: "ae2:quantum_entangled_singularity", count: 2 },
+				{ id: "64724308DCBF3435", type: "random", table_id: "tier_2_allthemodium" },
+				{ id: "A9A44B810A289E7B", type: "xp_levels", xp_levels: 5 }
 			]
 		},
 		{
@@ -1274,15 +1336,19 @@
 			shape: "rsquare",
 			dependencies: ["ae2_064_quantum_ring_link_chamber", "p3_mine_vibranium"],
 			tasks: [ { type: "item", item: "ae2:wireless_crafting_terminal", count: 1 } ],
-			rewards: [ { type: "xp_levels", xp_levels: 4 } ]
+			rewards: [
+				{ id: "628F84816EF2A3D2", type: "item", item: "ae2:wireless_booster", count: 16 },
+				{ id: "F7FA2F7B44BDD623", type: "random", table_id: "tier_3_draconic" },
+				{ id: "45422B6473D3B154", type: "xp_levels", xp_levels: 4 }
+			]
 		},
 		{
 			id: "ae2_066_wireless_pattern_terminals",
 			title: "&566. AE2WTLib: Wireless Pattern Encoding & Access Terminals",
 			description: [
 				"&7With &5AE2WTLib&7, you can also craft:",
-				"&8• &bWireless Pattern Encoding Terminal (&fae2wtlib:wireless_pattern_encoding_terminal&7)",
-				"&8• &bWireless Pattern Access Terminal (&fae2wtlib:wireless_pattern_access_terminal&7)",
+				"&8• &bWireless Pattern Encoding Terminal",
+				"&8• &bWireless Pattern Access Terminal",
 				"",
 				"&7Combine all three Wireless Terminals in a Crafting Table to merge them into the all-in-one &dWireless Universal Terminal&7!"
 			],
@@ -1293,13 +1359,17 @@
 				{ type: "item", item: "ae2wtlib:wireless_pattern_access_terminal", count: 1 },
 				{ type: "item", item: "ae2wtlib:wireless_universal_terminal", count: 1 }
 			],
-			rewards: [ { type: "xp_levels", xp_levels: 5 } ]
+			rewards: [
+				{ id: "CB3930CED0BB1893", type: "item", item: "ae2:blank_pattern", count: 32 },
+				{ id: "1C70822841653CCC", type: "random", table_id: "tier_3_draconic" },
+				{ id: "9B7C00D8138858ED", type: "xp_levels", xp_levels: 5 }
+			]
 		},
 		{
 			id: "ae2_067_quantum_bridge_card",
 			title: "&d&l67. AE2WTLib: The Quantum Bridge Card (Infinite Range!)",
 			description: [
-				"&7Forget Wireless Boosters! Craft the &dQuantum Bridge Card&7 (&fae2wtlib:quantum_bridge_card&7) using &aVibranium&7, &cDragon Scales&7, &cDragon Blood&7, and an &dAE2 Quantum Ring&7!",
+				"&7Forget Wireless Boosters! Craft the &dQuantum Bridge Card&7 using &aVibranium&7, &cDragon Scales&7, &cDragon Blood&7, and an &dAE2 Quantum Ring&7!",
 				"",
 				"&7Insert the &dQuantum Bridge Card&7 into the upgrade slot of your Wireless Crafting / Universal Terminal—as long as your home Wireless Access Point is chunkloaded, you have &ainfinite range wireless access across all dimensions and planets&7!"
 			],
@@ -1309,22 +1379,28 @@
 			dependencies: ["ae2_065_wireless_crafting_terminal"],
 			tasks: [ { type: "item", item: "ae2wtlib:quantum_bridge_card", count: 1 } ],
 			rewards: [
-				{ type: "toast", title: "Omnipresent AE2!", description: "Infinite cross-dimensional wireless access unlocked!" },
-				{ type: "xp_levels", xp_levels: 6 }
+				{ id: "3F9CC0DB7424F2BF", type: "item", item: "ae2:dense_energy_cell" },
+				{ id: "697CB662B92DF16D", type: "random", table_id: "tier_3_draconic" },
+				{ id: "7740A69E5D3A84A6", type: "toast", title: "Omnipresent AE2!", description: "Infinite cross-dimensional wireless access unlocked!" },
+				{ id: "9CAE2FDAEE7E5DE5", type: "xp_levels", xp_levels: 6 }
 			]
 		},
 		{
 			id: "ae2_068_magnet_card",
 			title: "&b68. AE2WTLib: The Magnet Card",
 			description: [
-				"&7Craft a &bMagnet Card&7 (&fae2wtlib:magnet_card&7) and insert it into your Wireless Terminal!",
+				"&7Craft a &bMagnet Card&7 and insert it into your Wireless Terminal!",
 				"",
 				"&7Any items you mine anywhere in the universe are vacuumed straight into your home AE2 storage drives without ever touching your player inventory!"
 			],
 			x: 6.0, y: 22.5,
 			dependencies: ["ae2_067_quantum_bridge_card"],
 			tasks: [ { type: "item", item: "ae2wtlib:magnet_card", count: 1 } ],
-			rewards: [ { type: "xp_levels", xp_levels: 4 } ]
+			rewards: [
+				{ id: "F1FF2A98E3D6B0CF", type: "item", item: "ae2:item_storage_cell_64k" },
+				{ id: "42848498A528DD1C", type: "random", table_id: "ae2_logistics" },
+				{ id: "C6A6FC16BD2625C4", type: "xp_levels", xp_levels: 4 }
+			]
 		},
 		{
 			id: "ae2_069_extendedae_intro_entro_seed",
@@ -1333,8 +1409,8 @@
 				"&7Now that you have mastered standard AE2, it is time to upgrade your entire base with &dExtendedAE&7!",
 				"",
 				"&6&lHow to Start ExtendedAE:",
-				"&81. &7Craft &aEntro Dust&7 / &aEntro Seeds&7 (&fextendedae:entro_seed&7).",
-				"&82. &7Right-click an &aEntro Seed&7 onto a placed &dFluix Block&7 (&fae2:fluix_block&7)—it transforms the Fluix Block into a &aBudding Entroized Fluix&7 block!"
+				"&81. &7Craft &aEntro Dust&7 / &aEntro Seeds&7.",
+				"&82. &7Right-click an &aEntro Seed&7 onto a placed &dFluix Block&7—it transforms the Fluix Block into a &aBudding Entroized Fluix&7 block!"
 			],
 			x: 9.0, y: 20.0,
 			size: 1.5,
@@ -1345,17 +1421,18 @@
 				{ type: "item", item: "extendedae:entro_seed", count: 2 }
 			],
 			rewards: [
-				{ type: "item", item: "extendedae:entro_seed", count: 4 },
-				{ type: "xp_levels", xp_levels: 3 }
+				{ id: "076A4F4957444039", type: "item", item: "ae2:growth_accelerator", count: 4 },
+				{ id: "2C612EDAA003E1D3", type: "random", table_id: "ae2_logistics" },
+				{ id: "8CB83E3A10E8BE94", type: "xp_levels", xp_levels: 3 }
 			]
 		},
 		{
 			id: "ae2_070_entro_crystals_dust",
 			title: "&a70. Harvesting Entro Crystals & Entro Dust",
 			description: [
-				"&7Place &bCrystal Growth Accelerators&7 around your Budding Entroized Fluix block and harvest fully grown clusters to obtain &aEntro Crystals&7 (&fextendedae:entro_crystal&7)!",
+				"&7Place &bCrystal Growth Accelerators&7 around your Budding Entroized Fluix block and harvest fully grown clusters to obtain &aEntro Crystals&7!",
 				"",
-				"&7Crush half of your Entro Crystals into &aEntro Dust&7 (&fextendedae:entro_dust&7)."
+				"&7Crush half of your Entro Crystals into &aEntro Dust&7."
 			],
 			x: 12.0, y: 20.0,
 			dependencies: ["ae2_069_extendedae_intro_entro_seed"],
@@ -1364,16 +1441,15 @@
 				{ type: "item", item: "extendedae:entro_dust", count: 8 }
 			],
 			rewards: [
-				{ type: "item", item: "extendedae:entro_crystal", count: 16 },
-				{ type: "xp_levels", xp_levels: 3 }
+				{ id: "BA7F0A009450C2E7", type: "item", item: "extendedae:entro_ingot", count: 8 },
+				{ id: "7533F6108570DB86", type: "random", table_id: "ae2_logistics" },
+				{ id: "8C65CC2E03ADFCDB", type: "xp_levels", xp_levels: 3 }
 			]
 		},
 		{
 			id: "ae2_071_entro_ingots_blocks",
 			title: "&a71. Forging Entro Ingots & Entro Blocks",
-			description: [
-				"&7Combine &aEntro Dust&7, &6Gold/Iron&7, and &3Lapis/Ender Dust&7 (in water or inside the Crystal Assembler) to forge &aEntro Ingots&7 (&fextendedae:entro_ingot&7) and compress 9 of them into an &aEntro Block&7!"
-			],
+			description: ["&7Combine &aEntro Dust&7, &6Gold/Iron&7, and &3Lapis/Ender Dust&7 (in water or inside the Crystal Assembler) to forge &aEntro Ingots&7 and compress 9 of them into an &aEntro Block&7!"],
 			x: 15.0, y: 20.0,
 			dependencies: ["ae2_070_entro_crystals_dust"],
 			tasks: [
@@ -1381,15 +1457,16 @@
 				{ type: "item", item: "extendedae:entro_block", count: 1 }
 			],
 			rewards: [
-				{ type: "item", item: "extendedae:entro_ingot", count: 8 },
-				{ type: "xp_levels", xp_levels: 4 }
+				{ id: "862B065A53CABA73", type: "item", item: "extendedae:concurrent_processor_print", count: 8 },
+				{ id: "D7878DEC9B2735BE", type: "random", table_id: "ae2_logistics" },
+				{ id: "E71D0A2A4AD0557E", type: "xp_levels", xp_levels: 4 }
 			]
 		},
 		{
 			id: "ae2_072_concurrent_processor",
 			title: "&d72. ExtendedAE Chips: Concurrent Processors",
 			description: [
-				"&7Craft the &dConcurrent Processor Press&7 (&fextendedae:concurrent_processor_press&7), stamp &aEntro Crystals&7 into &dPrinted Concurrent Processors&7, and assemble them with Redstone and Printed Silicon into &dConcurrent Processors&7!",
+				"&7Craft the &dConcurrent Processor Press&7, stamp &aEntro Crystals&7 into &dPrinted Concurrent Processors&7, and assemble them with Redstone and Printed Silicon into &dConcurrent Processors&7!",
 				"",
 				"&7Concurrent Processors power every ExtendedAE mega-machine!"
 			],
@@ -1403,15 +1480,16 @@
 				{ type: "item", item: "extendedae:concurrent_processor", count: 8 }
 			],
 			rewards: [
-				{ type: "item", item: "extendedae:concurrent_processor", count: 8 },
-				{ type: "xp_levels", xp_levels: 4 }
+				{ id: "8A111E4AEAA98ACF", type: "item", item: "extendedae:entro_ingot", count: 16 },
+				{ id: "C24014A5FAD69003", type: "random", table_id: "ae2_logistics" },
+				{ id: "C11C7D12D5236E40", type: "xp_levels", xp_levels: 4 }
 			]
 		},
 		{
 			id: "ae2_073_crystal_assembler",
 			title: "&b73. The Crystal Assembler (Goodbye Water Puddles!)",
 			description: [
-				"&7Craft the &bCrystal Assembler&7 (&fextendedae:crystal_assembler&7)!",
+				"&7Craft the &bCrystal Assembler&7!",
 				"",
 				"&6&lWhat the Crystal Assembler Does:",
 				"&8• &7Has a 9-slot crafting grid + an internal &9Fluid Tank&7 (pipe Water into it!).",
@@ -1431,10 +1509,10 @@
 			id: "ae2_074_circuit_slicer",
 			title: "&b74. Bulk Chip Cutting: The Circuit Slicer!",
 			description: [
-				"&7Tired of stamping 1 processor at a time? Craft the &bCircuit Slicer&7 (&fextendedae:circuit_cutter&7)!",
+				"&7Tired of stamping 1 processor at a time? Craft the &bCircuit Slicer&7!",
 				"",
 				"&a&lHow It Works:",
-				"&7Feed it whole &6Blocks of Gold&7, &bBlocks of Diamond&7, &bCut Quartz Blocks&7, &7Silicon Blocks&7, or &aEntro Blocks&7—in a single slicing operation, it outputs &a9x Printed Circuits at once&7 without needing any Inscriber Presses!"
+				"&7Feed it whole &6Gold Blocks&7, &bDiamond Blocks&7, &bCertus Quartz Blocks&7, &7Silicon Blocks&7, or &aEntro Blocks&7—in a single slicing operation, it outputs &a9x Printed Circuits at once&7 without needing any Inscriber Presses!"
 			],
 			x: 24.0, y: 20.0,
 			size: 1.4,
@@ -1451,7 +1529,7 @@
 			id: "ae2_075_extended_inscriber_charger",
 			title: "&b75. Extended Inscriber & Extended Charger (4x Jobs at Once!)",
 			description: [
-				"&7Pair your Circuit Slicer with the &bExtended Inscriber&7 (&fextendedae:ex_inscriber&7) and &bExtended Charger&7 (&fextendedae:ex_charger&7)!",
+				"&7Pair your Circuit Slicer with the &bExtended Inscriber&7 and &bExtended Charger&7!",
 				"",
 				"&8• &bExtended Inscriber: &7Runs &a4 separate inscription jobs in parallel&7 inside 1 block (click the left/right page arrows in its GUI to configure all 4 internal slots!).",
 				"&8• &bExtended Charger: &7Charges &a4x Certus Quartz Crystals simultaneously&7!"
@@ -1465,15 +1543,16 @@
 				{ type: "item", item: "extendedae:ex_charger", count: 1 }
 			],
 			rewards: [
-				{ id: "6F536F4F13A1FD92", type: "item", item: "extendedae:ex_inscriber" },
-				{ type: "xp_levels", xp_levels: 5 }
+				{ id: "4EF194462E6443FB", type: "item", item: "extendedae:concurrent_processor", count: 8 },
+				{ id: "F1DBABDA2C1BA8EC", type: "random", table_id: "ae2_logistics" },
+				{ id: "DE2096CD27681F7B", type: "xp_levels", xp_levels: 5 }
 			]
 		},
 		{
 			id: "ae2_076_crystal_fixer",
 			title: "&a76. Immortal Geodes: The Crystal Fixer",
 			description: [
-				"&7Place a &aCrystal Fixer&7 (&fextendedae:crystal_fixer&7) pointing at any Budding Certus Quartz or Budding Entroized Fluix block and feed it Charged Certus Quartz / Entro Dust.",
+				"&7Place a &aCrystal Fixer&7 pointing at any Budding Certus Quartz or Budding Entroized Fluix block and feed it Charged Certus Quartz / Entro Dust.",
 				"",
 				"&7It automatically repairs degraded budding blocks back to &bFlawless&7 condition so your crystal farm never runs dry!"
 			],
@@ -1481,7 +1560,11 @@
 			dependencies: ["ae2_070_entro_crystals_dust"],
 			optional: true,
 			tasks: [ { type: "item", item: "extendedae:crystal_fixer", count: 1 } ],
-			rewards: [ { type: "xp_levels", xp_levels: 3 } ]
+			rewards: [
+				{ id: "14AE812962A9202F", type: "item", item: "ae2:charged_certus_quartz_crystal", count: 16 },
+				{ id: "1608556AA62E64C7", type: "item", item: "extendedae:entro_dust", count: 8 },
+				{ id: "E7DCA4EF03C9CFFA", type: "xp_levels", xp_levels: 3 }
+			]
 		},
 		{
 			id: "ae2_077_infinity_water_cobble_cells",
@@ -1489,7 +1572,7 @@
 			description: [
 				"&7Want infinite Water (for Mekanism Fission Reactors, Ore Washers, and Brine Towers) and infinite Cobblestone inside your AE2 network with &azero server lag&7?",
 				"",
-				"&7Craft the &9ME Infinity Water Cell&7 (&fextendedae:infinity_water_cell&7) and &7ME Infinity Cobblestone Cell&7 (&fextendedae:infinity_cobblestone_cell&7) and drop them into your ME Drive!"
+				"&7Craft the &9ME Infinity Water Cell&7 and &7ME Infinity Cobblestone Cell&7 and drop them into your ME Drive!"
 			],
 			x: 15.0, y: 22.5,
 			size: 1.4,
@@ -1499,7 +1582,11 @@
 				{ type: "item", item: "extendedae:infinity_water_cell", count: 1 },
 				{ type: "item", item: "extendedae:infinity_cobblestone_cell", count: 1 }
 			],
-			rewards: [ { type: "xp_levels", xp_levels: 5 } ]
+			rewards: [
+				{ id: "CC670C6AF05AF210", type: "item", item: "extendedae:ex_drive" },
+				{ id: "1BB78C891FE14E2C", type: "random", table_id: "tier_4_cosmic" },
+				{ id: "D5447A7BF130019C", type: "xp_levels", xp_levels: 5 }
+			]
 		},
 		{
 			id: "ae2_078_in_world_upgrade_items_guide",
@@ -1525,7 +1612,7 @@
 			id: "ae2_079_pattern_provider_upgrade",
 			title: "&e79. Pattern Provider Upgrade & Extended Pattern Provider (36 Slots!)",
 			description: [
-				"&7Craft a &ePattern Provider Upgrade&7 (&fextendedae:pattern_provider_upgrade&7) or craft an &bME Extended Pattern Provider&7 (&fextendedae:ex_pattern_provider&7) directly!",
+				"&7Craft a &ePattern Provider Upgrade&7 or craft an &bME Extended Pattern Provider&7 directly!",
 				"",
 				"&7Each Extended Pattern Provider holds &a36 Patterns&7 (4x more than a standard 9-slot provider)!"
 			],
@@ -1536,15 +1623,16 @@
 				{ type: "item", item: "extendedae:ex_pattern_provider", count: 2 }
 			],
 			rewards: [
-				{ type: "item", item: "extendedae:pattern_provider_upgrade", count: 2 },
-				{ type: "xp_levels", xp_levels: 5 }
+				{ id: "71D64CB97AA485BE", type: "item", item: "ae2:blank_pattern", count: 32 },
+				{ id: "2F9E895EA6D32FB8", type: "random", table_id: "ae2_logistics" },
+				{ id: "3EB73D3E84D09059", type: "xp_levels", xp_levels: 5 }
 			]
 		},
 		{
 			id: "ae2_080_interface_upgrade",
 			title: "&e80. Interface Upgrade & Extended Interface (36 Slots!)",
 			description: [
-				"&7Craft an &eInterface Upgrade&7 (&fextendedae:interface_upgrade&7) or an &bME Extended Interface&7 (&fextendedae:ex_interface&7).",
+				"&7Craft an &eInterface Upgrade&7 or an &bME Extended Interface&7.",
 				"",
 				"&7It expands your stock-keeping filter capacity from 9 slots to &a36 slots&7 in a single block!"
 			],
@@ -1555,15 +1643,16 @@
 				{ type: "item", item: "extendedae:ex_interface", count: 1 }
 			],
 			rewards: [
-				{ type: "item", item: "extendedae:interface_upgrade", count: 2 },
-				{ type: "xp_levels", xp_levels: 4 }
+				{ id: "AF93A6F9E8D4C471", type: "item", item: "ae2:crafting_card", count: 4 },
+				{ id: "25FD64AA71FE89FE", type: "random", table_id: "ae2_logistics" },
+				{ id: "2941D75B98CF5671", type: "xp_levels", xp_levels: 4 }
 			]
 		},
 		{
 			id: "ae2_081_io_bus_upgrade",
 			title: "&e81. I/O Bus Upgrade & Extended Import/Export Buses (8x Speed!)",
 			description: [
-				"&7Craft &eI/O Bus Upgrades&7 (&fextendedae:io_bus_upgrade&7) to upgrade your standard Import and Export Buses into &bME Extended Import Buses&7 (&fextendedae:ex_import_bus_part&7) and &bME Extended Export Buses&7 (&fextendedae:ex_export_bus_part&7)!",
+				"&7Craft &eI/O Bus Upgrades&7 to upgrade your standard Import and Export Buses into &bME Extended Import Buses&7 and &bME Extended Export Buses&7!",
 				"",
 				"&7They transfer items, fluids, and Mekanism gases at &a8x the speed&7 of standard buses!"
 			],
@@ -1575,15 +1664,16 @@
 				{ type: "item", item: "extendedae:ex_export_bus_part", count: 2 }
 			],
 			rewards: [
-				{ type: "item", item: "extendedae:io_bus_upgrade", count: 4 },
-				{ type: "xp_levels", xp_levels: 4 }
+				{ id: "79C465B8EFDA7736", type: "item", item: "ae2:speed_card", count: 16 },
+				{ id: "432F5837997D536C", type: "random", table_id: "ae2_logistics" },
+				{ id: "6410ACE9AD5B82DB", type: "xp_levels", xp_levels: 4 }
 			]
 		},
 		{
 			id: "ae2_082_drive_upgrade",
 			title: "&e82. Drive Upgrade & ME Extended Drive (20 Cells per Block!)",
 			description: [
-				"&7Craft a &eDrive Upgrade&7 (&fextendedae:drive_upgrade&7) or an &bME Extended Drive&7 (&fextendedae:ex_drive&7)!",
+				"&7Craft a &eDrive Upgrade&7 or an &bME Extended Drive&7!",
 				"",
 				"&7A single Extended Drive holds &a20 Storage Cells&7 while still consuming only &e1 Channel&7!"
 			],
@@ -1594,33 +1684,40 @@
 				{ type: "item", item: "extendedae:ex_drive", count: 1 }
 			],
 			rewards: [
-				{ id: "0DAA0496DBAC3A67", type: "item", item: "extendedae:drive_upgrade" },
-				{ type: "xp_levels", xp_levels: 5 }
+				{ id: "4F17E797C6D306AE", type: "item", item: "ae2:item_storage_cell_64k", count: 2 },
+				{ id: "E8070B18975423F7", type: "random", table_id: "ae2_logistics" },
+				{ id: "3FAD0C058E49F0F0", type: "xp_levels", xp_levels: 5 }
 			]
 		},
 		{
 			id: "ae2_083_extended_io_port",
 			title: "&b83. ME Extended IO Port (Instant Cell Transfer!)",
-			description: [
-				"&7Need to empty or fill 256k Storage Cells in the blink of an eye? Craft the &bME Extended IO Port&7 (&fextendedae:ex_io_port&7)—it transfers items/fluids at 8x the speed of a normal IO Port!"
-			],
+			description: ["&7Need to empty or fill 256k Storage Cells in the blink of an eye? Craft the &bME Extended IO Port&7—it transfers items/fluids at 8x the speed of a normal IO Port!"],
 			x: 15.0, y: 27.0,
 			dependencies: ["ae2_082_drive_upgrade"],
 			tasks: [ { type: "item", item: "extendedae:ex_io_port", count: 1 } ],
-			rewards: [ { type: "xp_levels", xp_levels: 4 } ]
+			rewards: [
+				{ id: "D2102C4AE0D4297F", type: "item", item: "ae2:speed_card", count: 8 },
+				{ id: "DD4ED48517A12F61", type: "random", table_id: "ae2_logistics" },
+				{ id: "C2F06A2BF1DD0E1A", type: "xp_levels", xp_levels: 4 }
+			]
 		},
 		{
 			id: "ae2_084_pattern_access_terminal_upgrade",
-			title: "&e84.ME Extended Pattern Access Terminal (Search & Highlight!)",
+			title: "&e84. ME Extended Pattern Access Terminal (Search & Highlight!)",
 			description: [
-				"&7Craft a &ePattern Access Terminal Upgrade&7 (&fextendedae:pattern_terminal_upgrade&7) or an &bME Extended Pattern Access Terminal&7 (&fextendedae:ex_pattern_access_part&7)!",
+				"&7Craft a &ePattern Access Terminal Upgrade&7 or an &bME Extended Pattern Access Terminal&7!",
 				"",
 				"&aBest Feature: &7Not only does it filter patterns by input/output name, it also has a &eHighlight in World&7 button that makes the exact Pattern Provider glow through walls so you can find it in your base!"
 			],
 			x: 12.0, y: 24.5,
 			dependencies: ["ae2_082_drive_upgrade"],
 			tasks: [ { type: "item", item: "extendedae:ex_pattern_access_part", count: 1 } ],
-			rewards: [ { type: "xp_levels", xp_levels: 4 } ]
+			rewards: [
+				{ id: "076D20CD224C949B", type: "item", item: "ae2:blank_pattern", count: 16 },
+				{ id: "835CBCE1F9F4A873", type: "random", table_id: "ae2_logistics" },
+				{ id: "B007CF8190F76560", type: "xp_levels", xp_levels: 4 }
+			]
 		},
 		{
 			id: "ae2_085_pattern_modifier",
@@ -1628,20 +1725,24 @@
 			description: [
 				"&7When upgrading to 11–17 slot &6Mekanism: Extras&7 factories, processing 1 item per pattern is too slow—you want your patterns to send 16x or 64x items at once!",
 				"",
-				"&7Craft the handheld &6Pattern Modifier&7 (&fextendedae:pattern_modifier&7)! Put your encoded Processing Patterns inside and click &a×2, ×3, ×8&7 (or ÷2) to multiply all inputs and outputs of the pattern in one click without re-encoding!"
+				"&7Craft the handheld &6Pattern Modifier&7! Put your encoded Processing Patterns inside and click &a×2, ×3, ×8&7 (or ÷2) to multiply all inputs and outputs of the pattern in one click without re-encoding!"
 			],
 			x: 12.0, y: 27.0,
 			size: 1.35,
 			shape: "rsquare",
 			dependencies: ["ae2_084_pattern_access_terminal_upgrade"],
 			tasks: [ { type: "item", item: "extendedae:pattern_modifier", count: 1 } ],
-			rewards: [ { type: "xp_levels", xp_levels: 4 } ]
+			rewards: [
+				{ id: "88354595EE884AC4", type: "item", item: "ae2:blank_pattern", count: 32 },
+				{ id: "92B09F9C2463B7F6", type: "random", table_id: "ae2_logistics" },
+				{ id: "A9C2AB3E6E2E6358", type: "xp_levels", xp_levels: 4 }
+			]
 		},
 		{
 			id: "ae2_086_wireless_connectors_hub",
 			title: "&a86. Wireless Connectors & Wireless Hubs",
 			description: [
-				"&7Craft &aME Wireless Connectors&7 (&fextendedae:wireless_connect&7) or the multi-link &aME Wireless Hub&7 (&fextendedae:wireless_hub&7) along with an &aME Wireless Setup Kit&7 (&fextendedae:wireless_tool&7)!",
+				"&7Craft &aME Wireless Connectors&7 or the multi-link &aME Wireless Hub&7 along with an &aME Wireless Setup Kit&7!",
 				"",
 				"&7Right-click two Wireless Connectors with the Setup Kit to link them—transmitting 32 channels and AE power wirelessly across your base without laying a single cable!"
 			],
@@ -1652,16 +1753,17 @@
 				{ type: "item", item: "extendedae:wireless_tool", count: 1 }
 			],
 			rewards: [
-				{ type: "item", item: "extendedae:wireless_connect", count: 2 },
-				{ type: "xp_levels", xp_levels: 4 }
+				{ id: "6619D0139A62824E", type: "item", item: "extendedae:wireless_hub" },
+				{ id: "3C5AB269A677730F", type: "random", table_id: "ae2_logistics" },
+				{ id: "F49937C1B38C54CC", type: "xp_levels", xp_levels: 4 }
 			]
 		},
 		{
 			id: "ae2_087_ingredient_buffer_caner",
 			title: "&b87. ME Ingredient Buffer & ME Caner",
 			description: [
-				"&8• &bME Ingredient Buffer (&fextendedae:ingredient_buffer&7): &7A universal 36-slot staging buffer that accepts items, fluids, AND Mekanism chemicals simultaneously.",
-				"&8• &bME Caner (&fextendedae:caner&7): &7Automatically fills or empties buckets, bottles, fluid tanks, and chemical tanks for recipes that require bucketed items (like Rocket Fuel Buckets or Ether Gas Buckets)!"
+				"&8• &bME Ingredient Buffer: &7A universal 36-slot staging buffer that accepts items, fluids, AND Mekanism chemicals simultaneously.",
+				"&8• &bME Caner: &7Automatically fills or empties buckets, bottles, fluid tanks, and chemical tanks for any crafting recipe that needs containerized inputs!"
 			],
 			x: 9.0, y: 27.0,
 			dependencies: ["ae2_086_wireless_connectors_hub"],
@@ -1669,7 +1771,11 @@
 				{ type: "item", item: "extendedae:ingredient_buffer", count: 1 },
 				{ type: "item", item: "extendedae:caner", count: 1 }
 			],
-			rewards: [ { type: "xp_levels", xp_levels: 4 } ]
+			rewards: [
+				{ id: "BB1E6594FAC08EE1", type: "item", item: "extendedae:concurrent_processor", count: 8 },
+				{ id: "935FD9E0AF9A69EC", type: "random", table_id: "ae2_logistics" },
+				{ id: "DE9C45617D2B5480", type: "xp_levels", xp_levels: 4 }
+			]
 		},
 		{
 			id: "ae2_088_tag_mod_precise_buses",
@@ -1687,14 +1793,18 @@
 				{ type: "item", item: "extendedae:mod_storage_bus", count: 1 },
 				{ type: "item", item: "extendedae:precise_export_bus", count: 1 }
 			],
-			rewards: [ { type: "xp_levels", xp_levels: 4 } ]
+			rewards: [
+				{ id: "9D2DC96D42D05D44", type: "item", item: "ae2:capacity_card", count: 4 },
+				{ id: "DDD648A8BA87D96B", type: "item", item: "ae2:inverter_card", count: 2 },
+				{ id: "1BB7C43684C39DF2", type: "xp_levels", xp_levels: 4 }
+			]
 		},
 		{
 			id: "ae2_089_active_formation_plane_threshold_emitter",
 			title: "&389. Active Formation Plane & Threshold Level Emitter",
 			description: [
-				"&8• &bME Active Formation Plane (&fextendedae:active_formation_plane&7): &7Unlike a normal Formation Plane (which acts passively as storage), an Active Formation Plane actively pushes and places blocks from your network like an Export Bus!",
-				"&8• &cME Threshold Level Emitter (&fextendedae:threshold_level_emitter&7): &7Allows you to set BOTH an Upper Bound (turn OFF at 10,000) and a Lower Bound (turn ON below 2,000) in a single emitter so your reactors/generators never rapid-cycle!"
+				"&8• &bME Active Formation Plane: &7Unlike a normal Formation Plane (which acts passively as storage), an Active Formation Plane actively pushes and places blocks from your network like an Export Bus!",
+				"&8• &cME Threshold Level Emitter: &7Allows you to set BOTH an Upper Bound (turn OFF at 10,000) and a Lower Bound (turn ON below 2,000) in a single emitter so your reactors/generators never rapid-cycle!"
 			],
 			x: 6.0, y: 27.0,
 			dependencies: ["ae2_088_tag_mod_precise_buses"],
@@ -1702,29 +1812,40 @@
 				{ type: "item", item: "extendedae:active_formation_plane", count: 1 },
 				{ type: "item", item: "extendedae:threshold_level_emitter", count: 1 }
 			],
-			rewards: [ { type: "xp_levels", xp_levels: 4 } ]
+			rewards: [
+				{ id: "E3D148395ACCE004", type: "item", item: "ae2:redstone_card", count: 4 },
+				{ id: "A94A70A68CB5FDD9", type: "random", table_id: "ae2_logistics" },
+				{ id: "20C88C7C01217DA2", type: "xp_levels", xp_levels: 4 }
+			]
 		},
 		{
 			id: "ae2_090_oversize_interface",
 			title: "&690. Oversize Interface (Exceeding Stack Limits!)",
 			description: [
-				"&7Craft the &6ME Oversize Interface&7 (&fextendedae:oversize_interface&7)!",
+				"&7Craft the &6ME Oversize Interface&7!",
 				"",
 				"&7While a normal Interface can only stock 64 of an item per slot, an Oversize Interface can stock up to &a1,024 items or 1,000+ Buckets per slot&7 for high-speed endgame processing!"
 			],
 			x: 3.0, y: 27.0,
 			dependencies: ["ae2_089_active_formation_plane_threshold_emitter"],
 			tasks: [ { type: "item", item: "extendedae:oversize_interface", count: 1 } ],
-			rewards: [ { type: "xp_levels", xp_levels: 4 } ]
+			rewards: [
+				{ id: "C9BE4EFDE2E90E9E", type: "item", item: "extendedae:entro_ingot", count: 16 },
+				{ id: "441C08DB2BECD7BB", type: "random", table_id: "ae2_logistics" },
+				{ id: "DDC5DF71A78C1B4E", type: "xp_levels", xp_levels: 4 }
+			]
 		},
 		{
 			id: "ae2_091_ex_molecular_assembler",
 			title: "&d&l91. Extended Molecular Assembler (Phase 6 – 8x Parallel!)",
 			description: [
-				"&7In Phase 6, craft the &dExtended Molecular Assembler&7 (&fextendedae:ex_molecular_assembler&7)!",
+				"&7In Phase 6, craft the &dExtended Molecular Assembler&7!",
 				"",
-				"&a&lWhy It Is 16x Better Than a Normal Molecular Assembler:",
-				"&7A single Extended Molecular Assembler executes &a8 separate crafting jobs in parallel&7, and each job runs at &a2x the speed&7 of a normal assembler!"
+				"&6&lPack Recipe (Phase 6):",
+				"&8• &4Calorite Plates &7+ &6Ignitium Ingots &7+ &3Coral Chunks &7+ &bMolecular Assembler",
+				"",
+				"&a&lWhy It Is 16x Better:",
+				"&7A single Extended Molecular Assembler executes &a8 separate crafting jobs in parallel&7, and each job runs at &a2x the speed&7 of a standard assembler!"
 			],
 			x: 3.0, y: 24.5,
 			size: 1.5,
@@ -1732,20 +1853,23 @@
 			dependencies: ["ae2_088_tag_mod_precise_buses", "p6_unobtainium_fusion"],
 			tasks: [ { type: "item", item: "extendedae:ex_molecular_assembler", count: 4 } ],
 			rewards: [
-				{ type: "item", item: "extendedae:ex_molecular_assembler", count: 2 },
-				{ type: "xp_levels", xp_levels: 6 }
+				{ id: "61B4E732798E2687", type: "item", item: "ae2:speed_card", count: 16 },
+				{ id: "D12159537A202BD0", type: "random", table_id: "tier_5_cataclysm" },
+				{ id: "77DABE00B97644EB", type: "xp_levels", xp_levels: 6 }
 			]
 		},
 		{
 			id: "ae2_092_ex_wireless_pattern_terminal",
 			title: "&592. Wireless Extended Pattern Access Terminal",
-			description: [
-				"&7Craft the &5Wireless Extended Pattern Access Terminal&7 (&fextendedae:wireless_ex_pat&7) so you can search, manage, and highlight all your Pattern Providers wirelessly from anywhere!"
-			],
+			description: ["&7Craft the &5Wireless Extended Pattern Access Terminal&7 so you can search, manage, and highlight all your Pattern Providers wirelessly from anywhere!"],
 			x: 0.0, y: 24.5,
 			dependencies: ["ae2_091_ex_molecular_assembler"],
 			tasks: [ { type: "item", item: "extendedae:wireless_ex_pat", count: 1 } ],
-			rewards: [ { type: "xp_levels", xp_levels: 5 } ]
+			rewards: [
+				{ id: "3EF11D704AF3F1CF", type: "item", item: "ae2:blank_pattern", count: 32 },
+				{ id: "67244F30D3A88B1E", type: "random", table_id: "tier_5_cataclysm" },
+				{ id: "8699FBF2AA4C2AD0", type: "xp_levels", xp_levels: 5 }
+			]
 		},
 		{
 			id: "ae2_093_matrix_intro",
@@ -1774,7 +1898,10 @@
 			id: "ae2_094_matrix_frames",
 			title: "&d94. Matrix Step 1: Assembler Matrix Frames",
 			description: [
-				"&7Craft &dAssembler Matrix Frames&7 (&fextendedae:assembler_matrix_frame&7) to construct the 12 outer edges and 8 corners of your multiblock cube.",
+				"&7Craft &dAssembler Matrix Frames&7 to construct the 12 outer edges and 8 corners of your multiblock cube.",
+				"",
+				"&6&lPack Recipe (Phase 6):",
+				"&8• &4Calorite Plates &7+ &6Ignitium Ingots &7+ &3Coral Chunks &7+ &dUnobtainium Ingots",
 				"",
 				"&eMath Tip: &7A starter 3x3x3 Matrix needs 20 Frames; a massive 7x7x7 Matrix needs 68 Frames!"
 			],
@@ -1782,43 +1909,42 @@
 			dependencies: ["ae2_093_matrix_intro"],
 			tasks: [ { type: "item", item: "extendedae:assembler_matrix_frame", count: 20 } ],
 			rewards: [
-				{ type: "item", item: "extendedae:assembler_matrix_frame", count: 8 },
-				{ type: "xp_levels", xp_levels: 5 }
+				{ id: "95A825B4F8A13204", type: "item", item: "extendedae:assembler_matrix_wall", count: 8 },
+				{ id: "8CF75C5DAF2C49F6", type: "random", table_id: "tier_5_cataclysm" },
+				{ id: "BEAE1EC0AD09E51C", type: "xp_levels", xp_levels: 5 }
 			]
 		},
 		{
 			id: "ae2_095_matrix_walls",
 			title: "&d95. Matrix Step 2: Assembler Matrix Walls",
-			description: [
-				"&7Craft &dAssembler Matrix Walls&7 (&fextendedae:assembler_matrix_wall&7) to enclose the 6 faces of your Matrix (and connect your AE2 cable to any Wall or Frame block)."
-			],
+			description: ["&7Craft &dAssembler Matrix Walls&7 to enclose the 6 faces of your Matrix (and connect your AE2 cable to any Wall or Frame block)."],
 			x: 6.0, y: 30.0,
 			dependencies: ["ae2_094_matrix_frames"],
 			tasks: [ { type: "item", item: "extendedae:assembler_matrix_wall", count: 6 } ],
 			rewards: [
-				{ type: "item", item: "extendedae:assembler_matrix_wall", count: 8 },
-				{ type: "xp_levels", xp_levels: 5 }
+				{ id: "D9FD65306311E968", type: "item", item: "extendedae:assembler_matrix_glass", count: 8 },
+				{ id: "11AC240CCEBD1B17", type: "random", table_id: "tier_5_cataclysm" },
+				{ id: "F28F61172E02D849", type: "xp_levels", xp_levels: 5 }
 			]
 		},
 		{
 			id: "ae2_096_matrix_glass",
 			title: "&b96. Matrix Step 3: Assembler Matrix Glass",
-			description: [
-				"&7Replace the outer face walls with &bAssembler Matrix Glass&7 (&fextendedae:assembler_matrix_glass&7) so you can admire the glowing Pattern, Craft, and Speed Cores humming inside your multiblock!"
-			],
+			description: ["&7Replace the outer face walls with &bAssembler Matrix Glass&7 so you can admire the glowing Pattern, Craft, and Speed Cores humming inside your multiblock!"],
 			x: 9.0, y: 30.0,
 			dependencies: ["ae2_095_matrix_walls"],
 			tasks: [ { type: "item", item: "extendedae:assembler_matrix_glass", count: 6 } ],
 			rewards: [
-				{ type: "item", item: "extendedae:assembler_matrix_glass", count: 12 },
-				{ type: "xp_levels", xp_levels: 5 }
+				{ id: "2C259B945482A5F3", type: "item", item: "extendedae:concurrent_processor", count: 8 },
+				{ id: "8C03081151CCE05D", type: "random", table_id: "tier_5_cataclysm" },
+				{ id: "67F25D10413E8944", type: "xp_levels", xp_levels: 5 }
 			]
 		},
 		{
 			id: "ae2_097_matrix_pattern_core",
 			title: "&b97. Matrix Step 4: Assembler Matrix Pattern Cores",
 			description: [
-				"&7Craft &bAssembler Matrix Pattern Cores&7 (&fextendedae:assembler_matrix_pattern&7) and place them inside the interior of your Matrix!",
+				"&7Craft &bAssembler Matrix Pattern Cores&7 and place them inside the interior of your Matrix!",
 				"",
 				"&7Each single Pattern Core holds &a36 Crafting, Smithing, or Stonecutting Patterns&7!"
 			],
@@ -1828,15 +1954,16 @@
 			dependencies: ["ae2_096_matrix_glass"],
 			tasks: [ { type: "item", item: "extendedae:assembler_matrix_pattern", count: 2 } ],
 			rewards: [
-				{ id: "A6A6F86372C1F700", type: "item", item: "extendedae:assembler_matrix_pattern" },
-				{ type: "xp_levels", xp_levels: 6 }
+				{ id: "19A2632C3BAD4352", type: "item", item: "ae2:blank_pattern", count: 32 },
+				{ id: "A3850769B4C3ED7F", type: "random", table_id: "tier_5_cataclysm" },
+				{ id: "CFBF1BE3B589E118", type: "xp_levels", xp_levels: 6 }
 			]
 		},
 		{
 			id: "ae2_098_matrix_crafter_core",
 			title: "&c98. Matrix Step 5: Assembler Matrix Craft Cores",
 			description: [
-				"&7Craft &cAssembler Matrix Craft Cores&7 (&fextendedae:assembler_matrix_crafter&7) and place them inside the interior of your Matrix!",
+				"&7Craft &cAssembler Matrix Craft Cores&7 and place them inside the interior of your Matrix!",
 				"",
 				"&7Each single Craft Core adds &a8 parallel crafting operations&7 that can run simultaneously inside the Matrix!"
 			],
@@ -1846,32 +1973,30 @@
 			dependencies: ["ae2_097_matrix_pattern_core"],
 			tasks: [ { type: "item", item: "extendedae:assembler_matrix_crafter", count: 2 } ],
 			rewards: [
-				{ id: "1601A48F2C8D9EE1", type: "item", item: "extendedae:assembler_matrix_crafter" },
-				{ type: "xp_levels", xp_levels: 6 }
+				{ id: "1D4A2C0B19263AA6", type: "item", item: "extendedae:concurrent_processor", count: 8 },
+				{ id: "A490C04882CCF3AF", type: "random", table_id: "tier_5_cataclysm" },
+				{ id: "6C0AF757C4BB35A4", type: "xp_levels", xp_levels: 6 }
 			]
 		},
 		{
 			id: "ae2_099_matrix_speed_core_1",
 			title: "&e99. Matrix Step 6: Assembler Matrix Speed Core",
-			description: [
-				"&7Craft an &eAssembler Matrix Speed Core&7 (&fextendedae:assembler_matrix_speed&7) and place it inside the interior of your Matrix to boost the speed of every Craft Core in the multiblock!"
-			],
+			description: ["&7Craft an &eAssembler Matrix Speed Core&7 and place it inside the interior of your Matrix to boost the speed of every Craft Core in the multiblock!"],
 			x: 18.0, y: 30.0,
 			size: 1.35,
 			shape: "rsquare",
 			dependencies: ["ae2_098_matrix_crafter_core"],
 			tasks: [ { type: "item", item: "extendedae:assembler_matrix_speed", count: 1 } ],
 			rewards: [
-				{ id: "F8E4F2672DBC31FA", type: "item", item: "extendedae:assembler_matrix_speed" },
-				{ type: "xp_levels", xp_levels: 6 }
+				{ id: "86D09FA9156EF24C", type: "item", item: "extendedae:assembler_matrix_pattern" },
+				{ id: "F6565208A55A590C", type: "random", table_id: "tier_5_cataclysm" },
+				{ id: "22A35B19066BA47C", type: "xp_levels", xp_levels: 6 }
 			]
 		},
 		{
 			id: "ae2_100_matrix_5_speed_cap",
 			title: "&e100. Maxing Matrix Velocity: All 5 Speed Cores!",
-			description: [
-				"&7An Assembler Matrix reaches its &amaximum possible speed multiplier with 5x Assembler Matrix Speed Cores&7 installed inside! (Adding a 6th Speed Core gives no extra speed—fill the rest of the interior with Pattern Cores and Craft Cores!)."
-			],
+			description: ["&7An Assembler Matrix reaches its &amaximum possible speed multiplier with 5x Assembler Matrix Speed Cores&7 installed inside! (Adding a 6th Speed Core gives no extra speed—fill the rest of the interior with Pattern Cores and Craft Cores!)."],
 			x: 21.0, y: 30.0,
 			size: 1.4,
 			shape: "hexagon",
@@ -1885,25 +2010,29 @@
 		{
 			id: "ae2_101_quartz_cutting_knife",
 			title: "&f101. Labeling Patterns & Terminals: Quartz Cutting Knife",
-			description: [
-				"&7With hundreds of Pattern Providers and P2P Tunnels, organization is everything! Craft a &fQuartz Cutting Knife&7—right-click it to open a naming GUI and stamp custom names onto &fInscriber Name Presses&7, or rename Pattern Providers directly so they appear organized inside your Extended Pattern Access Terminal!"
-			],
+			description: ["&7With hundreds of Pattern Providers and P2P Tunnels, organization is everything! Craft a &fQuartz Cutting Knife&7—right-click it to open a naming GUI and stamp custom names onto &fInscriber Name Presses&7, or rename Pattern Providers directly so they appear organized inside your Extended Pattern Access Terminal!"],
 			x: 18.0, y: 27.0,
 			dependencies: ["ae2_085_pattern_modifier"],
 			tasks: [ { type: "item", item: "ae2:certus_quartz_cutting_knife", count: 1 } ],
-			rewards: [ { type: "xp_levels", xp_levels: 3 } ]
+			rewards: [
+				{ id: "66D73B642B432ACF", type: "item", item: "ae2:blank_pattern", count: 16 },
+				{ id: "66070024A5E78EEF", type: "random", table_id: "ae2_logistics" },
+				{ id: "FC239211337B2EAE", type: "xp_levels", xp_levels: 3 }
+			]
 		},
 		{
 			id: "ae2_102_color_applicator",
 			title: "&d102. The Color Applicator (Master Electrician)",
-			description: [
-				"&7Craft a &dColor Applicator&7, charge it, and load it with Dyes or Snowballs (to wash color off)—paint entire lines of Dense Cables in a single click!"
-			],
+			description: ["&7Craft a &dColor Applicator&7, charge it, and load it with Dyes or Snowballs (to wash color off)—paint entire lines of Dense Cables in a single click!"],
 			x: 21.0, y: 27.0,
 			dependencies: ["ae2_101_quartz_cutting_knife"],
 			optional: true,
 			tasks: [ { type: "item", item: "ae2:color_applicator", count: 1 } ],
-			rewards: [ { type: "xp_levels", xp_levels: 3 } ]
+			rewards: [
+				{ id: "5E65B69DB1387094", type: "item", item: "ae2:fluix_smart_dense_cable", count: 16 },
+				{ id: "B81EF4C4FC13D8E9", type: "random", table_id: "ae2_logistics" },
+				{ id: "65AC93B69462F15F", type: "xp_levels", xp_levels: 3 }
+			]
 		},
 		{
 			id: "ae2_103_charged_staff_entropy",
@@ -1920,7 +2049,11 @@
 				{ type: "item", item: "ae2:entropy_manipulator", count: 1 },
 				{ type: "item", item: "ae2:matter_cannon", count: 1 }
 			],
-			rewards: [ { type: "xp_levels", xp_levels: 4 } ]
+			rewards: [
+				{ id: "C384338F11EE3173", type: "item", item: "ae2:matter_ball", count: 64 },
+				{ id: "8EF093848BCA4379", type: "random", table_id: "ae2_logistics" },
+				{ id: "FDA4DB33CBB361C4", type: "xp_levels", xp_levels: 4 }
+			]
 		},
 		{
 			id: "ae2_104_grand_master_finale",
@@ -1942,8 +2075,10 @@
 			],
 			tasks: [ { type: "checkmark" } ],
 			rewards: [
-				{ type: "toast", title: "104 AE2 Quests Mastered!", description: "You are a true Grand Architect of AE2 & ExtendedAE!" },
-				{ type: "xp_levels", xp_levels: 25 }
+				{ id: "4E4B98DF0479079A", type: "item", item: "extendedae:ex_molecular_assembler", count: 2 },
+				{ id: "A9DC5C3CD7D2FEF0", type: "random", table_id: "tier_7_endgame" },
+				{ id: "16F401FBFE8B0BCB", type: "toast", title: "104 AE2 Quests Mastered!", description: "You are a true Grand Architect of AE2 & ExtendedAE!" },
+				{ id: "B404442AB9FF2244", type: "xp_levels", xp_levels: 25 }
 			]
 		}
 	]

@@ -1,0 +1,15 @@
+{
+	id: "astral_starlight",
+	title: "&9Astral Observatory Cache",
+	icon: "astralsorcery:aquamarine",
+	rewards: [
+		{ item: "astralsorcery:marble_raw", count: 32, weight: 12 },
+		{ item: "astralsorcery:marble_runed", count: 16, weight: 10 },
+		{ item: "astralsorcery:aquamarine", count: 16, weight: 12 },
+		{ item: "astralsorcery:illumination_powder", count: 16, weight: 10 },
+		{ item: "astralsorcery:stardust", count: 6, weight: 8 },
+		{ item: "astralsorcery:glass_lens", count: 2, weight: 7 },
+		{ item: "astralsorcery:rock_crystal", count: 2, weight: 5 },
+		{ item: "astralsorcery:resonating_gem", count: 4, weight: 6 }
+	]
+}

@@ -105,74 +105,15 @@ ServerEvents.recipes(event => {
     }).id('kubejs:dissolution/liquid_cryo_fuel')
 
     // ========================================================================
-    // 3. HERMETIZACE VIBRANIUM BRNĚNÍ (Rozklad skafandrů -> Jádra -> Enchant Knihy)
+    // 3. HERMETIZACE VIBRANIUM BRNĚNÍ (Přímý rozklad Space Suit -> Netherite -> Jet Suit na Enchant Knihy!)
+    //    - Bez pomocných custom itemů (100% nativní 1.21.1 Data Components)
     // ========================================================================
-
-    // KROK A: Rozklad skafandrů v Dissolution Chamberu na technologická jádra
-    event.custom({
-        type: 'industrialforegoing:dissolution_chamber',
-        input: [
-            { item: 'ad_astra:space_helmet' },
-            { item: 'ad_astra:space_suit' },
-            { item: 'astralsorcery:aquamarine' }
-        ],
-        inputFluid: { amount: 250, fluid: 'astralsorcery:liquid_starlight' },
-        output: { count: 1, id: 'kubejs:core_space_breathing' },
-        processingTime: 200
-    }).id('kubejs:dissolution/core_space_breathing')
-
-    event.custom({
-        type: 'industrialforegoing:dissolution_chamber',
-        input: [
-            { item: 'ad_astra:netherite_space_suit' },
-            { item: 'iceandfire:dragonsteel_fire_ingot' },
-            { item: 'ad_astra:ostrum_plate' }
-        ],
-        inputFluid: { amount: 500, fluid: 'astralsorcery:liquid_starlight' },
-        output: { count: 1, id: 'kubejs:core_space_fire_proof' },
-        processingTime: 250
-    }).id('kubejs:dissolution/core_space_fire_proof')
-
-    event.custom({
-        type: 'industrialforegoing:dissolution_chamber',
-        input: [
-            { item: 'ad_astra:netherite_space_helmet' },
-            { item: 'ad_astra:netherite_space_pants' },
-            { item: 'ad_astra:ostrum_plate' }
-        ],
-        inputFluid: { amount: 500, fluid: 'astralsorcery:liquid_starlight' },
-        output: { count: 1, id: 'kubejs:core_acid_rain_proof' },
-        processingTime: 250
-    }).id('kubejs:dissolution/core_acid_rain_proof')
-
-    event.custom({
-        type: 'industrialforegoing:dissolution_chamber',
-        input: [
-            { item: 'ad_astra:netherite_space_boots' },
-            { item: 'iceandfire:dragonsteel_lightning_ingot' },
-            { item: 'ad_astra:desh_plate' }
-        ],
-        inputFluid: { amount: 500, fluid: 'astralsorcery:liquid_starlight' },
-        output: { count: 1, id: 'kubejs:core_gravity_normalizing' },
-        processingTime: 250
-    }).id('kubejs:dissolution/core_gravity_normalizing')
-
-    // KROK B: Zapsání jader do Enchanted Books (1.21.1 Data Components formát!)
-    const spaceBooks = [
-        ['kubejs:core_space_breathing', 'ad_astra_giselle_addon:space_breathing'],
-        ['kubejs:core_space_fire_proof', 'ad_astra_giselle_addon:space_fire_proof'],
-        ['kubejs:core_acid_rain_proof', 'ad_astra_giselle_addon:acid_rain_proof'],
-        ['kubejs:core_gravity_normalizing', 'ad_astra_giselle_addon:gravity_normalizing']
-    ]
-
-    spaceBooks.forEach(([coreItem, enchId]) => {
+    const registerSpaceBookRecipe = (idSuffix, enchId, pattern, key) => {
         event.custom({
-            type: 'minecraft:crafting_shapeless',
+            type: 'minecraft:crafting_shaped',
             category: 'misc',
-            ingredients: [
-                { item: 'minecraft:book' },
-                { item: coreItem }
-            ],
+            pattern: pattern,
+            key: key,
             result: {
                 id: 'minecraft:enchanted_book',
                 count: 1,
@@ -184,11 +125,67 @@ ServerEvents.recipes(event => {
                     }
                 }
             }
-        }).id(`kubejs:bind_${enchId.split(':')[1]}`)
+        }).id(`kubejs:hermetic_${idSuffix}`)
+    }
+
+    // Krok 1 (Před Měsícem): Kompletní Space Suit -> Space Breathing
+    registerSpaceBookRecipe('space_breathing', 'ad_astra_giselle_addon:space_breathing', [
+        'AHA',
+        'SBP',
+        'IOI'
+    ], {
+        A: { item: 'astralsorcery:aquamarine' },
+        H: { item: 'ad_astra:space_helmet' },
+        S: { item: 'ad_astra:space_suit' },
+        B: { item: 'minecraft:book' },
+        P: { item: 'ad_astra:space_pants' },
+        I: { item: 'astralsorcery:illumination_powder' },
+        O: { item: 'ad_astra:space_boots' }
+    })
+
+    // Krok 2A (Před Venuší): Netherite Space Helmet & Pants + Ostrum -> Acid Rain Proof
+    registerSpaceBookRecipe('acid_rain_proof', 'ad_astra_giselle_addon:acid_rain_proof', [
+        'DHD',
+        'OBO',
+        'IPI'
+    ], {
+        D: { item: 'ad_astra:desh_plate' },
+        H: { item: 'ad_astra:netherite_space_helmet' },
+        O: { item: 'ad_astra:ostrum_plate' },
+        B: { item: 'minecraft:book' },
+        I: { item: 'astralsorcery:illumination_powder' },
+        P: { item: 'ad_astra:netherite_space_pants' }
+    })
+
+    // Krok 2B (Před Venuší): Netherite Space Boots + Fire Dragonsteel + Ostrum -> Space Fire Proof
+    // (Netherite Space Suit hrudní plát si hráč ponechá pro vylepšení na Jet Suit!)
+    registerSpaceBookRecipe('space_fire_proof', 'ad_astra_giselle_addon:space_fire_proof', [
+        'FOF',
+        'OBO',
+        'ISI'
+    ], {
+        F: { item: 'iceandfire:dragonsteel_fire_ingot' },
+        O: { item: 'ad_astra:ostrum_plate' },
+        B: { item: 'minecraft:book' },
+        I: { item: 'astralsorcery:illumination_powder' },
+        S: { item: 'ad_astra:netherite_space_boots' }
+    })
+
+    // Krok 3 (Po vytěžení Caloritu na Venuši, před Glaciem): Jet Suit + Calorite + Lightning Dragonsteel -> Gravity Normalizing
+    registerSpaceBookRecipe('gravity_normalizing', 'ad_astra_giselle_addon:gravity_normalizing', [
+        'LCL',
+        'CBJ',
+        'ICI'
+    ], {
+        L: { item: 'iceandfire:dragonsteel_lightning_ingot' },
+        C: { item: 'ad_astra:calorite_plate' },
+        B: { item: 'minecraft:book' },
+        J: { item: 'ad_astra:jet_suit' },
+        I: { item: 'astralsorcery:illumination_powder' }
     })
 
     // ========================================================================
-    // 4. ZÁMKY RAKETOVÝCH MOTORŮ (T1 až T4 - 100% BEZ KYBLÍKŮ!)
+    // 4. ZÁMKY RAKETOVÝCH MOTORŮ A TRUPŮ V NASA WORKBENCHI (T1 až T4 - 100% BEZ KYBLÍKŮ!)
     // ========================================================================
 
     // Raketa Tier 1 - Steel Engine
@@ -258,19 +255,83 @@ ServerEvents.recipes(event => {
         processingTime: 400
     }).id('kubejs:dissolution/calorite_engine_no_buckets')
 
+    // Úprava samotných trupů Raket Tier 1 až Tier 4 v NASA Workbenchi
+    const rocketHullUpgrades = {
+        'ad_astra:tier_1_rocket': [
+            { item: 'allthemodium:vibranium_ingot' },
+            { item: 'allthemodium:vibranium_ingot' },
+            { item: 'astralsorcery:glass_lens' },
+            { item: 'astralsorcery:glass_lens' }
+        ],
+        'ad_astra:tier_2_rocket': [
+            { item: 'iceandfire:dragonsteel_lightning_ingot' },
+            { item: 'iceandfire:dragonsteel_lightning_ingot' }
+        ],
+        'ad_astra:tier_3_rocket': [
+            { item: 'iceandfire:dragonsteel_fire_ingot' },
+            { item: 'iceandfire:dragonsteel_fire_ingot' }
+        ],
+        'ad_astra:tier_4_rocket': [
+            { item: 'iceandfire:dragonsteel_fire_ingot' },
+            { item: 'iceandfire:dragonsteel_lightning_ingot' }
+        ]
+    }
+
+    const modifiedRockets = []
+    event.forEachRecipe({ type: 'ad_astra:nasa_workbench' }, recipe => {
+        const rawJson = JSON.parse(recipe.json.toString())
+        const resultId = rawJson.result ? (rawJson.result.id || rawJson.result.item) : null
+        if (!resultId || !rocketHullUpgrades[resultId]) return
+
+        const replacements = rocketHullUpgrades[resultId]
+        let replaced = 0
+        rawJson.ingredients = rawJson.ingredients.map(ing => {
+            const ingStr = JSON.stringify(ing)
+            const isHullBlock = !ingStr.includes('nose_cone') && !ingStr.includes('fin') && !ingStr.includes('tank') && !ingStr.includes('engine')
+            if (isHullBlock && replaced < replacements.length) {
+                const nextIng = replacements[replaced]
+                replaced++
+                return nextIng
+            }
+            return ing
+        })
+
+        modifiedRockets.push({ oldId: recipe.getId(), rocketId: resultId, newJson: rawJson })
+    })
+
+    modifiedRockets.forEach(({ oldId, rocketId, newJson }) => {
+        event.remove({ id: oldId })
+        event.custom(newJson).id(`kubejs:nasa_workbench/${rocketId.split(':')[1]}`)
+    })
+
     // ========================================================================
-    // 5. FISSION REACTOR, SPS & SOLÁRNÍ AKTIVÁTOR
+    // 5. FISSION REACTOR, INDUSTRIAL TURBINE, SPS & SOLÁRNÍ AKTIVÁTOR
     // ========================================================================
 
     event.remove({ output: 'mekanismgenerators:fission_reactor_casing' })
     event.shaped('4x mekanismgenerators:fission_reactor_casing', [
         ' L ',
         'LSL',
-        ' D '
+        'ODO'
     ], {
         L: 'mekanism:ingot_lead',
         S: 'mekanism:steel_casing',
-        D: 'ad_astra:desh_plate'
+        D: 'ad_astra:desh_plate',
+        O: 'ad_astra:ostrum_plate'
+    })
+
+    event.remove({ output: 'mekanismgenerators:rotational_complex' })
+    event.shaped('mekanismgenerators:rotational_complex', [
+        'SAS',
+        'CEC',
+        'ODO'
+    ], {
+        S: 'mekanism:ingot_steel',
+        A: 'mekanism:alloy_infused',
+        C: 'mekanism:elite_control_circuit',
+        E: 'ad_astra:desh_plate',
+        O: 'ad_astra:ostrum_plate',
+        D: 'mekanism:alloy_reinforced'
     })
 
     event.remove({ output: 'mekanism:solar_neutron_activator' })

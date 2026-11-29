@@ -94,7 +94,7 @@
   "troll": {
     "spawn": true,
     "spawnWeight": 40,
-    "dropWeapon": true,
+    "dropWeapon": false,
     "maxHealth": 140.0,
     "attackDamage": 12.0
   },
@@ -145,19 +145,19 @@
     "dragonLightningMaxSearchCount": 10
   },
   "armors": {
-    "dragonSteelBaseDamage": 45.0,
+    "dragonSteelBaseDamage": 1.0,
     "dragonSteelBaseDurability": 8000,
-    "dragonsteelArmorToughness": 16.0,
-    "dragonsteelHelmetArmor": 17,
+    "dragonsteelArmorToughness": 0.0,
+    "dragonsteelHelmetArmor": 0,
     "dragonsteelHelmetDurability": 2760,
-    "dragonsteelChestplateArmor": 22,
+    "dragonsteelChestplateArmor": 0,
     "dragonsteelChestplateDurability": 4560,
-    "dragonsteelLeggingsArmor": 19,
+    "dragonsteelLeggingsArmor": 0,
     "dragonsteelLeggingsDurability": 4400,
-    "dragonsteelBootsArmor": 16,
+    "dragonsteelBootsArmor": 0,
     "dragonsteelBootsDurability": 4080,
-    "dragonsteelArmorEnchantability": 130,
-    "dragonsteelArmorKnockbackResistance": 0.25
+    "dragonsteelArmorEnchantability": 0,
+    "dragonsteelArmorKnockbackResistance": 0.0
   },
   "worldgen": {
     "dangerousDistanceLimit": 200.0,

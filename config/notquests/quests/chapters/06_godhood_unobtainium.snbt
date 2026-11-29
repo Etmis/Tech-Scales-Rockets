@@ -24,7 +24,7 @@
 				{ id: "D0A1B2C3D4E5F606", type: "item", item: "cataclysm:void_core", count: 1 }
 			],
 			rewards: [
-				{ id: "D0A1B2C3D4E5F601", type: "random", table_id: "tier_4_cosmic" },
+				{ id: "D0A1B2C3D4E5F601", type: "random", table_id: "tier_5_cataclysm" },
 				{ id: "D0A1B2C3D4E5F602", type: "xp_levels", xp_levels: 5 }
 			]
 		},
@@ -32,14 +32,14 @@
 			id: "30D6B532FF1866E0",
 			title: "&d&lSynthesizing Cataclysmic Flux!",
 			description: [
-				"&7Unite the trophies of the Titans to craft a batch of &d4x Cataclysmic Flux&7 (&fkubejs:cataclysmic_flux&7)!",
+				"&7Unite the trophies of the Titans to craft a batch of &d4x Cataclysmic Flux&7!",
 				"",
-				"&6&lCustom KubeJS Recipe (Yields 4x Cataclysmic Flux):",
+				"&6&lPack Recipe (Yields 4x Cataclysmic Flux):",
 				"&8• &eAncient Metal Ingot &7(Ancient Remnant)",
 				"&8• &6Ignitium Ingot &7(Ignis)",
 				"&8• &bCursium Ingot &7(Maledictus)",
 				"&8• &5Void Core &7(Ender Guardian)",
-				"&8• &4Calorite Ingot &7(Glacio)"
+				"&8• &4Calorite Ingot &7(Venus)"
 			],
 			x: 3.5, y: 0.0,
 			size: 1.65,
@@ -47,6 +47,7 @@
 			dependencies: ["p6_intro"],
 			tasks: [ { id: "29B7A2F870B941CE", type: "item", item: "kubejs:cataclysmic_flux", count: 4 } ],
 			rewards: [
+				{ id: "F6E1000000000001", type: "item", item: "allthemodium:raw_unobtainium", count: 6 },
 				{
 					id: "265FDAC2388E5BC5",
 					type: "toast",
@@ -81,7 +82,9 @@
 				"&a&lHow to Smelt Unobtainium (Mekanism Combiner 1:3):",
 				"&8• &d3x Raw Unobtainium &7+ &d1x Cataclysmic Flux &7= &d3x Unobtainium Ingots&7!",
 				"",
-				"&eWhy 1:3 Ratio? &7Because one craft of Cataclysmic Flux gives 4 Flux, a single set of Cataclysm boss kills yields &a12 Unobtainium Ingots&7—so you never have to grind bosses hundreds of times!"
+				"&eWhy 1:3 Ratio? &7Because one craft of Cataclysmic Flux gives 4 Flux, a single set of Cataclysm boss kills yields &a12 Unobtainium Ingots&7—so you never have to grind bosses hundreds of times!",
+				"",
+				"&6&lWorld Tier Unlock: &7Holding &dUnobtainium&7 and &bCursium&7 unlocks &6Pinnacle World Tier (Ctrl + T)&7 for Perfect Gems and Peak Mythic affixes!"
 			],
 			x: 7.5, y: 0.0,
 			size: 1.75,
@@ -89,7 +92,8 @@
 			dependencies: ["30D6B532FF1866E0"],
 			tasks: [ { id: "BCE0D67CC57F0044", type: "item", item: "allthemodium:unobtainium_ingot", count: 12 } ],
 			rewards: [
-				{ id: "CDF51E0BD24B670E", type: "item", item: "allthemodium:unobtainium_ingot", count: 2 },
+				{ id: "CDF51E0BD24B670E", type: "random", table_id: "tier_5_cataclysm" },
+				{ id: "F6E1000000000002", type: "item", item: "apotheosis:godforged_pearl", count: 2 },
 				{ id: "7C6827EF4000957F", type: "xp_levels", xp_levels: 6 }
 			]
 		},
@@ -99,7 +103,7 @@
 			description: [
 				"&7Compress 9 Unobtainium Ingots into a solid &dUnobtainium Block&7!",
 				"",
-				"&7You will need Unobtainium Blocks in Phase 7 to cook &6The Allthemodium Apple&7 and craft the &dCreative Backpack Infinity Upgrade&7!"
+				"&7You will need Unobtainium Blocks for your &6Fusion Reactor Controller&7 and in Phase 7 to cook &6The Allthemodium Apple&7!"
 			],
 			x: 5.5, y: -2.5,
 			dependencies: ["p6_unobtainium_fusion"],
@@ -119,8 +123,8 @@
 				"&8• &7Locate an &6ATM Dungeon&7 in &6The Other&7 dimension (a massive structure with bookshelves in the walls).",
 				"&8• &7Find the diamond-shaped &eLibrary Room&7 on your map and defeat the waves of Evokers and Vexes from the &cTrial Spawner&7 to claim your first &dUnobtainium Upgrade Smithing Template&7!",
 				"",
-				"&6&lStep 2 – Astral Altar Duplication (1 -> 3 Templates):",
-				"&7Vanilla Crafting Table duplication is disabled! To multiply your template for all your armor and tools, infuse it on your &dAstral Sorcery Altar&7 with:",
+				"&6&lStep 2 – Iridescent Altar Duplication (1 -> 3 Templates):",
+				"&7Vanilla Crafting Table duplication is disabled! To multiply your template for all your armor and tools, infuse it on your &dIridescent Crafting Altar (Tier 4)&7 with:",
 				"&8• &d1x Unobtainium Upgrade Smithing Template &7(from the Trial Spawner)",
 				"&8• &eAncient Metal Ingots &7(Ancient Remnant) & &8Monstrous Horn &7(Netherite Monstrosity)",
 				"&8• &6Piglich Hearts &7(from The Other) & &bCelestial Crystal / Starmetal&7!"
@@ -133,7 +137,8 @@
 				{ id: "59A7839FF0DDA503", type: "item", item: "allthemodium:unobtainium_upgrade_smithing_template", count: 3 }
 			],
 			rewards: [
-				{ id: "2BDD48F07F565CEE", type: "item", item: "allthemodium:unobtainium_upgrade_smithing_template" },
+				{ id: "2BDD48F07F565CEE", type: "random", table_id: "astral_starlight" },
+				{ id: "F6E1000000000003", type: "item", item: "allthemodium:piglich_heart", count: 2 },
 				{ id: "8BEEC10061048F2D", type: "xp_levels", xp_levels: 5 }
 			]
 		},
@@ -143,7 +148,7 @@
 			description: [
 				"&7From Diamond -> Netherite -> Allthemodium -> Vibranium, your lifelong set of armor reaches its ultimate destiny!",
 				"",
-				"&7In a Smithing Table, upgrade your &aVibranium Armor&7 into &dUnobtainium Armor&7!",
+				"&7In a Smithing Table, upgrade your &aVibranium Armor&7 into &dUnobtainium Armor&7—then roll &6Mythic&7 affixes on your &6Full Reforging Table&7 under &6Pinnacle World Tier&7!",
 				"",
 				"&aEvery enchantment, Hermetic Space Enchant, Lumen binding, Artifact enhancement, and Apotheosis Gem you have collected since Phase 0 is preserved on your new divine armor!"
 			],
@@ -193,11 +198,14 @@
 			id: "P6Q0000000000003",
 			title: "&bSeafood & Pizza Gastronomy",
 			description: [
-				"&7Prepare a gourmet pizza from &cFarmer's Pizzeria&7 alongside your &3Ocean's Delight&7 & &bRoll Delight&7 seafood feast to catalyze the final tier of Heart Canisters!"
+				"&7Bake an &cAbyssal Marinara Pizza&7 (&ffarmerspizzeria:abyssal_marinara_pizza&7) from &cFarmer's Pizzeria&7 alongside your &3Ocean's Delight Guardian Soup&7 & &bRoll Delight Sushi Rolls&7 to catalyze the final tier of Heart Canisters!"
 			],
 			x: 3.5, y: 2.5,
 			dependencies: ["30D6B532FF1866E0"],
-			tasks: [ { id: "P6T0000000000003", type: "item", item: "oceansdelight:guardian_soup", count: 1 } ],
+			tasks: [
+				{ id: "P6T0000000000003", type: "item", item: "oceansdelight:guardian_soup", count: 1 },
+				{ id: "P6T0000000000024", type: "item", item: "farmerspizzeria:abyssal_marinara_pizza", count: 1 }
+			],
 			rewards: [
 				{ id: "P6R0000000000005", type: "random", table_id: "delight_feast" },
 				{ id: "P6R0000000000006", type: "xp_levels", xp_levels: 3 }
@@ -209,7 +217,7 @@
 			description: [
 				"&7Complete your vitality ascension and unlock the final 5th row of health (&b50 Hearts Total&7)!",
 				"",
-				"&6&lCustom KubeJS Recipe – Blue Heart Canister:",
+				"&6&lPack Recipe – Blue Heart Canister:",
 				"&8• &bCursium Ingot &7(Maledictus)",
 				"&8• &6Ignitium Ingot &7(Ignis)",
 				"&8• &5Void Core &7(Ender Guardian)",
@@ -238,7 +246,8 @@
 			optional: true,
 			tasks: [ { id: "P6T0000000000004", type: "item", item: "bhc:blue_heart_canister", count: 10 } ],
 			rewards: [
-				{ id: "P6R0000000000007", type: "item", item: "bhc:blue_heart_canister", count: 2 },
+				{ id: "P6R0000000000007", type: "random", table_id: "delight_feast" },
+				{ id: "F6E1000000000004", type: "item", item: "minecraft:enchanted_golden_apple", count: 2 },
 				{ id: "P6R0000000000008", type: "xp_levels", xp_levels: 5 }
 			]
 		},
@@ -248,7 +257,7 @@
 			description: [
 				"&7Forge the ultimate tier of &5Apothic Enchanting&7: the &5Draconic Endshelf&7!",
 				"",
-				"&6&lCustom KubeJS Recipe:",
+				"&6&lPack Recipe:",
 				"&8• &dUnobtainium Ingot",
 				"&8• &6Ignitium Ingot &7(Ignis)",
 				"&8• &bCursium Ingot &7(Maledictus)",
@@ -262,7 +271,8 @@
 			dependencies: ["p6_unobtainium_fusion"],
 			tasks: [ { id: "4E3EC50296FEAF6D", type: "item", item: "apothic_enchanting:draconic_endshelf", count: 2 } ],
 			rewards: [
-				{ id: "BC5C3A1022D371A9", type: "item", item: "apothic_enchanting:draconic_endshelf", count: 2 },
+				{ id: "BC5C3A1022D371A9", type: "random", table_id: "apothic_arcana" },
+				{ id: "F6E1000000000005", type: "item", item: "apothic_enchanting:treasure_shelf", count: 1 },
 				{ id: "4F8DB472299C6807", type: "xp_levels", xp_levels: 6 }
 			]
 		},
@@ -276,7 +286,11 @@
 			dependencies: ["5E192DD43B265B9E"],
 			optional: true,
 			tasks: [ { id: "P6T0000000000005", type: "item", item: "apothic_enchanting:ender_library", count: 1 } ],
-			rewards: [ { id: "P6R0000000000009", type: "xp_levels", xp_levels: 5 } ]
+			rewards: [
+				{ id: "F6E1000000000006", type: "random", table_id: "apothic_arcana" },
+				{ id: "F6E1000000000007", type: "item", item: "minecraft:book", count: 32 },
+				{ id: "P6R0000000000009", type: "xp_levels", xp_levels: 5 }
+			]
 		},
 		{
 			id: "P6Q0000000000006",
@@ -293,7 +307,7 @@
 				{ id: "P6T0000000000007", type: "item", item: "extendedae:concurrent_processor", count: 4 }
 			],
 			rewards: [
-				{ id: "P6R0000000000010", type: "item", item: "extendedae:entro_ingot", count: 4 },
+				{ id: "P6R0000000000010", type: "random", table_id: "ae2_logistics" },
 				{ id: "P6R0000000000011", type: "xp_levels", xp_levels: 4 }
 			]
 		},
@@ -312,7 +326,8 @@
 				{ id: "E6B575CEB377E2C5", type: "item", item: "extendedae:ex_pattern_provider", count: 2 }
 			],
 			rewards: [
-				{ id: "D334B80BE047F045", type: "item", item: "extendedae:ex_molecular_assembler", count: 2 },
+				{ id: "D334B80BE047F045", type: "random", table_id: "ae2_logistics" },
+				{ id: "F6E1000000000008", type: "item", item: "ae2:blank_pattern", count: 16 },
 				{ id: "DF9B5ED5AD381DB3", type: "xp_levels", xp_levels: 5 }
 			]
 		},
@@ -330,7 +345,7 @@
 				{ id: "P6T0000000000009", type: "item", item: "extendedae:ex_interface", count: 1 }
 			],
 			rewards: [
-				{ id: "P6R0000000000012", type: "item", item: "extendedae:ex_inscriber" },
+				{ id: "P6R0000000000012", type: "random", table_id: "ae2_logistics" },
 				{ id: "P6R0000000000013", type: "xp_levels", xp_levels: 4 }
 			]
 		},
@@ -351,7 +366,8 @@
 				{ id: "4C8790D8A4FF9DB3", type: "item", item: "extendedae:assembler_matrix_wall", count: 8 }
 			],
 			rewards: [
-				{ id: "CB649667915F553E", type: "item", item: "extendedae:assembler_matrix_frame", count: 8 },
+				{ id: "CB649667915F553E", type: "item", item: "extendedae:assembler_matrix_glass", count: 8 },
+				{ id: "F6E1000000000009", type: "random", table_id: "ae2_logistics" },
 				{ id: "EFE1585449B086D5", type: "xp_levels", xp_levels: 6 }
 			]
 		},
@@ -369,7 +385,7 @@
 				{ id: "P6T0000000000012", type: "item", item: "extendedae:assembler_matrix_speed", count: 1 }
 			],
 			rewards: [
-				{ id: "P6R0000000000014", type: "item", item: "extendedae:assembler_matrix_speed" },
+				{ id: "P6R0000000000014", type: "random", table_id: "ae2_logistics" },
 				{ id: "P6R0000000000015", type: "xp_levels", xp_levels: 5 }
 			]
 		},
@@ -387,6 +403,7 @@
 			dependencies: ["p6_unobtainium_fusion"],
 			tasks: [ { id: "B654C57D50C6E9E0", type: "item", item: "tempad:tempad", count: 1 } ],
 			rewards: [
+				{ id: "F6E1000000000010", type: "random", table_id: "tier_5_cataclysm" },
 				{ id: "28830D9F74F2BA7C", type: "toast", title: "Timedoors Unlocked!", description: "You crafted the Tempad!" },
 				{ id: "ABF3AED0663532AF", type: "xp_levels", xp_levels: 6 }
 			]
@@ -404,7 +421,7 @@
 				{ id: "P6T0000000000014", type: "item", item: "mekanism_extras:supreme_control_circuit", count: 2 }
 			],
 			rewards: [
-				{ id: "P6R0000000000016", type: "item", item: "mekanism_extras:alloy_thermonuclear", count: 4 },
+				{ id: "P6R0000000000016", type: "random", table_id: "mekanism_engineering" },
 				{ id: "P6R0000000000017", type: "xp_levels", xp_levels: 4 }
 			]
 		},
@@ -417,7 +434,7 @@
 				"&6&lSupreme Tier Installer Recipe:",
 				"&8• &dUnobtainium Ingot",
 				"&8• &6Ignitium Ingot &7(Ignis)",
-				"&8• &3Abyssal Sacrifice / Leviathan Pressure Core &7(The Leviathan)",
+				"&8• &dAbyssal Egg &7(&fcataclysm:abyssal_egg&7 – The Leviathan) & &cSupreme Control Circuit",
 				"",
 				"&7Upgrade your 11-slot Absolute Factories into &c13-Slot Supreme Factories&7!"
 			],
@@ -427,7 +444,8 @@
 			dependencies: ["p6_unobtainium_fusion", "P6Q0000000000009"],
 			tasks: [ { id: "4E55423D8E9A4916", type: "item", item: "mekanism_extras:supreme_tier_installer", count: 2 } ],
 			rewards: [
-				{ id: "596486E7B195AA4B", type: "item", item: "mekanism_extras:supreme_tier_installer", count: 2 },
+				{ id: "596486E7B195AA4B", type: "item", item: "mekanism_extras:supreme_universal_cable", count: 8 },
+				{ id: "F6E1000000000011", type: "random", table_id: "mekanism_engineering" },
 				{ id: "72079EB4FDA21B62", type: "xp_levels", xp_levels: 6 }
 			]
 		},
@@ -444,7 +462,8 @@
 				{ id: "P6T0000000000016", type: "item", item: "mekanism_extras:cosmic_control_circuit", count: 2 }
 			],
 			rewards: [
-				{ id: "P6R0000000000018", type: "item", item: "mekanism_extras:alloy_shining", count: 4 },
+				{ id: "P6R0000000000018", type: "item", item: "astralsorcery:celestial_crystal", count: 2 },
+				{ id: "F6E1000000000012", type: "random", table_id: "mekanism_engineering" },
 				{ id: "P6R0000000000019", type: "xp_levels", xp_levels: 5 }
 			]
 		},
@@ -452,13 +471,13 @@
 			id: "p6_cosmic_tier_installer",
 			title: "&d&lMekanism: Extras – Cosmic Tier (15 Slots!)",
 			description: [
-				"&7Infuse your factories with spectral frost, the heart of the void, and Iridescent starlight!",
+				"&7Infuse your factories with spectral frost, the heart of the void, and celestial starlight!",
 				"",
 				"&6&lCosmic Tier Installer Recipe:",
 				"&8• &dUnobtainium Ingot",
 				"&8• &bCursium Ingot &7(Maledictus)",
 				"&8• &5Void Core &7(Ender Guardian)",
-				"&8• &bIridescent Starlight Essence / Celestial Crystal &7(Astral Sorcery)",
+				"&8• &bCelestial Crystal &7(Astral Sorcery) & &dCosmic Control Circuit",
 				"",
 				"&7Upgrade your 13-slot Supreme Factories into &d15-Slot Cosmic Factories&7! Only the final 17-slot Infinite Tier in Phase 7 stands above this!"
 			],
@@ -468,7 +487,8 @@
 			dependencies: ["DABE59156F8F8EC5", "P6Q0000000000010"],
 			tasks: [ { id: "90AB9F2FED63C4EB", type: "item", item: "mekanism_extras:cosmic_tier_installer", count: 2 } ],
 			rewards: [
-				{ id: "B09B3DECE96BF63B", type: "item", item: "mekanism_extras:cosmic_tier_installer", count: 2 },
+				{ id: "B09B3DECE96BF63B", type: "item", item: "mekanism_extras:cosmic_universal_cable", count: 8 },
+				{ id: "F6E1000000000013", type: "random", table_id: "mekanism_engineering" },
 				{
 					id: "FC5A1A1C0A5C701E",
 					type: "toast",
@@ -501,7 +521,7 @@
 			description: [
 				"&7Prepare the two nuclear isotopes required to fuel your &6Fusion Reactor&7:",
 				"&81. &cDeuterium: &7Equip &9Electric Pumps&7 with &bFilter Upgrades&7 over water to pump &9Heavy Water&7, then split it inside an &bElectrolytic Separator&7 into &cDeuterium&7!",
-				"&82. &aTritium: &7Evaporate Water -> Brine -> &eLiquid Lithium&7 in two Thermal Evaporation Towers, Rotary Condensentrate it into gaseous &eLithium&7, and pass it through &eSolar Neutron Activators&7 on your Orbital Space Station to produce &aTritium&7!"
+				"&82. &aTritium: &7Evaporate Water -> Brine -> &eLiquid Lithium&7 in two Thermal Evaporation Towers, Rotary Condensentrate it into &eLithium Chemical&7, and pass it through &eSolar Neutron Activators&7 on your Orbital Space Station to produce &aTritium&7!"
 			],
 			x: 15.0, y: 3.5,
 			dependencies: ["p6_unobtainium_fusion"],
@@ -510,7 +530,8 @@
 				{ id: "P6T0000000000020", type: "item", item: "mekanism:thermal_evaporation_controller", count: 1 }
 			],
 			rewards: [
-				{ id: "P6R0000000000022", type: "item", item: "mekanism:upgrade_filter", count: 4 },
+				{ id: "P6R0000000000022", type: "item", item: "mekanism:thermal_evaporation_block", count: 16 },
+				{ id: "F6E1000000000014", type: "item", item: "mekanism:ultimate_pressurized_tube", count: 8 },
 				{ id: "P6R0000000000023", type: "xp_levels", xp_levels: 5 }
 			]
 		},
@@ -554,7 +575,8 @@
 				{ id: "P6T0000000000023", type: "item", item: "mekanism:laser", count: 2 }
 			],
 			rewards: [
-				{ id: "P6R0000000000024", type: "item", item: "mekanism:laser", count: 2 },
+				{ id: "P6R0000000000024", type: "item", item: "mekanismgenerators:fusion_reactor_port", count: 2 },
+				{ id: "F6E1000000000015", type: "item", item: "mekanism:ultimate_universal_cable", count: 8 },
 				{ id: "P6R0000000000025", type: "xp_levels", xp_levels: 5 }
 			]
 		},
@@ -562,13 +584,13 @@
 			id: "p6_phase_6_complete",
 			title: "&d&lPhase 6 Complete: The Threshold of Omnipotence",
 			description: [
-				"&7You wear indestructible &dUnobtainium Armor&7, possess &950 Hearts&7, teleport across dimensions with the &6Tempad&7, harness an artificial sun in your &6Fusion Reactor&7, and run &d15-Slot Cosmic Factories&7.",
+				"&7You wear indestructible &dUnobtainium Armor&7 (Mythic-reforged under &6Pinnacle World Tier&7), possess &950 Hearts&7, teleport across dimensions with the &6Tempad&7, harness an artificial sun in your &6Fusion Reactor&7, and run &d15-Slot Cosmic Factories&7.",
 				"",
 				"&4&lFinal Chapter – Phase 7 (Absolute Power):",
 				"&8• &7Construct the &3SPS Reactor&7 and synthesize &dPellets of Antimatter&7.",
 				"&8• &7Awaken &4The Harbinger&7 using Antimatter to claim &4Witherite Ingots&7.",
 				"&8• &7Perform the &6Divine Smithing Fusion&7 to forge the ultimate &6ATM Alloy Sword, Pickaxe, Axe & Shovel&7!",
-				"&8• &7Complete the &6Masterchef Challenge&7 to cook &6The Allthemodium Apple&7 and claim your &d17-Slot Infinite Factories&7, &6Ore Laser Base&7, &eAngel Ring&7, and &dCreative Backpack Infinity Upgrade&7!"
+				"&8• &7Complete the &6Masterchef Challenge&7 to cook &6The Allthemodium Apple&7 and claim your &d17-Slot Infinite Factories&7, &6Ore Laser Base&7, and upgrade your &6Reforging Table&7 into the &dApotheosis Augmenting Table&7 (Mythic Creative Flight)!"
 			],
 			x: 21.0, y: 0.0,
 			size: 1.75,
@@ -576,6 +598,7 @@
 			dependencies: ["p6_cosmic_tier_installer", "p6_fusion_reactor", "p6_unobtainium_armor"],
 			tasks: [ { id: "D4929DE6F1936582", type: "checkmark" } ],
 			rewards: [
+				{ id: "F6E1000000000016", type: "random", table_id: "tier_5_cataclysm" },
 				{
 					id: "659B71E4BD9F4386",
 					type: "toast",

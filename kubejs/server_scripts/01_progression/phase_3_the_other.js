@@ -36,7 +36,7 @@ ServerEvents.recipes(event => {
     }).id('kubejs:vibranium_template_duplication_gated')
 
     // ========================================================================
-    // 1. THE ALLTHEMODIUM CARROT (5minutová Saturation z Fáze 3)
+    // 1. THE ALLTHEMODIUM CARROT (5minutová Saturation z Fáze 3 - 5 Delight módů!)
     // ========================================================================
     event.remove({ output: 'allthemodium:allthemodium_carrot' })
     event.custom({
@@ -45,10 +45,10 @@ ServerEvents.recipes(event => {
         experience: 25.0,
         ingredients: [
             { item: 'allthemodium:allthemodium_ingot' },
-            { item: 'allthemodium:allthemodium_ingot' },
             { item: 'farmersdelight:stuffed_pumpkin_block' },
             { item: 'corn_delight:nachos_block' },
             { item: 'rusticdelight:coffee' },
+            { item: 'sunflowerdelight:sunflower_oil' },
             { item: 'mynethersdelight:roast_stuffed_hoglin' }
         ],
         recipe_book_tab: 'misc',

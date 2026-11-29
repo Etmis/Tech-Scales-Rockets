@@ -12,8 +12,8 @@
 				"&7Your Digital Miner has stripped the Overworld of its common riches, yet legends speak of an abundant &6Mining Dimension&7 pulsing with veins of indestructible &6Allthemodium&7.",
 				"",
 				"&e&lThree Keys to Forge the Teleport Pad:",
-				"&81. &cThe Nether Ritual (Top Branch): &7Cook spicy dishes from &cMy Nether's Delight&7 to transmute Wither Skeleton Skulls and claim a &fNether Star&7.",
-				"&82. &bStarlight Crafting Altar & Starmetal (Middle Branch): &7Upgrade to Tier 2 of Astral Sorcery and transmute Iron into &9Starmetal Ingots&7.",
+				"&81. &cThe Nether Fortress Hunt (Top Branch): &7Conquer a Nether Fortress for Wither Skeleton Skulls, harvest &cMy Nether's Delight&7 ingredients, and slay &8The Wither&7 for a &fNether Star&7.",
+				"&82. &bResonating Crafting Table & Starmetal (Middle Branch): &7Upgrade to Tier 2 of Astral Sorcery and transmute Iron Ore at a Focal Point into &9Starmetal Ingots&7.",
 				"&83. &3The Deep Dark (Bottom Branch): &7Mine your first &6Allthemodium&7 on the walls of an Ancient City, brush &8Suspicious Clay&7 for the Smithing Template, and slay &3The Warden&7 for its &3Echo Shard&7."
 			],
 			x: 0.0, y: 0.0,
@@ -33,29 +33,27 @@
 			id: "P2Q0000000000001",
 			title: "&7Preparing the Three Branches",
 			description: [
-				"&7Before diving into the three branches of Phase 2, make sure your base has plenty of &8Bone Blocks&7 and &8Coal Blocks&7 ready for the Nether Skull Ritual, and &fRaw Marble&7 for your Astral Altar expansion."
+				"&7Before diving into the three branches of Phase 2, make sure your Sword is enchanted with &eLooting&7 (via Apothic Hellshelves/Seashelves!) for hunting Wither Skeletons, and gather &fRaw Marble&7 for your Tier 2 Astral Altar expansion."
 			],
 			x: 0.0, y: -2.25,
 			dependencies: ["p2_intro"],
 			tasks: [ { id: "P2T0000000000001", type: "item", item: "astralsorcery:marble_raw", count: 32 } ],
 			rewards: [
-				{ id: "P2R0000000000001", type: "item", item: "astralsorcery:marble_raw", count: 32 },
+				{ id: "P2R0000000000001", type: "random", table_id: "astral_starlight" },
 				{ id: "P2R0000000000002", type: "xp", xp: 100 }
 			]
 		},
 		{
 			id: "C1FA8CE463035992",
-			title: "&cMy Nether's Delight: Ritual Foundations",
+			title: "&cNether Expedition & Fortress Supplies",
 			description: [
-				"&7Forget grinding thousands of Wither Skeletons in a fortress! In &eTech, Scales & Rockets&7, you can synthesize Wither Skeleton Skulls through a &cCulinary Alchemy Ritual&7!",
-				"",
-				"&7Head into the Nether and harvest &cBullet Peppers&7 and &6Hoglin Loins&7 from &cMy Nether's Delight&7."
+				"&7Venture into &cThe Nether&7 to locate a &4Nether Fortress&7 for Wither Skeletons and Blaze Rods, while gathering wild Nether ingredients from &cMy Nether's Delight&7!"
 			],
 			x: 3.0, y: -3.0,
 			dependencies: ["p2_intro"],
 			tasks: [
-				{ id: "C0F7FBEB255967FC", type: "item", item: "minecraft:bone_block", count: 4 },
-				{ id: "074CF74C1F287A5B", type: "item", item: "minecraft:coal_block", count: 4 }
+				{ id: "C0F7FBEB255967FC", type: "item", item: "minecraft:blaze_rod", count: 4 },
+				{ id: "074CF74C1F287A5B", type: "item", item: "minecraft:magma_cream", count: 4 }
 			],
 			rewards: [
 				{ id: "17C11526B1F7FDE1", type: "random", table_id: "delight_feast" },
@@ -68,7 +66,7 @@
 			description: [
 				"&7Explore the Crimson Forests and Nether Wastes to harvest &cBullet Peppers&7 (from Powder Canes) and butcher Hoglins with a Knife for &6Hoglin Loins&7 and &6Hoglin Hides&7!",
 				"",
-				"&eTip: &7You can plant Powder Canes on &cResurgent Soil&7 in your base or farm them automatically!"
+				"&eTip: &7You will need Hoglin cuts in Phase 3 to cook &6Roast Stuffed Hoglin&7 for &6The Allthemodium Carrot&7!"
 			],
 			x: 3.0, y: -5.0,
 			dependencies: ["C1FA8CE463035992"],
@@ -77,7 +75,7 @@
 				{ id: "P2T0000000000003", type: "item", item: "mynethersdelight:hoglin_loin", count: 4 }
 			],
 			rewards: [
-				{ id: "P2R0000000000003", type: "item", item: "mynethersdelight:bullet_pepper", count: 8 },
+				{ id: "P2R0000000000003", type: "random", table_id: "delight_feast" },
 				{ id: "P2R0000000000004", type: "xp", xp: 125 }
 			]
 		},
@@ -87,7 +85,7 @@
 			description: [
 				"&7While hunting in the Nether, butcher Striders with a Knife to obtain &cMinced Strider&7 and &cStrider Slices&7!",
 				"",
-				"&7Cook a &cStriderloaf&7 (&fmynethersdelight:striderloaf&7) in your Cooking Pot—you will need it for the Phase 3 &6Allthemodium Carrot&7 and the Phase 7 &6Allthemodium Apple&7!"
+				"&7Cook a &cStriderloaf&7 (&fmynethersdelight:striderloaf&7) in your Cooking Pot—save it for the Phase 7 &6Allthemodium Apple&7 Masterchef challenge!"
 			],
 			x: 3.0, y: -6.75,
 			dependencies: ["P2Q0000000000002"],
@@ -100,25 +98,23 @@
 		},
 		{
 			id: "P2Q0000000000004",
-			title: "&6Cooking Spicy Hoglin Stew",
+			title: "&6Fortress Rations: Spicy Hoglin Stew",
 			description: [
-				"&7Fire up your Farmer's Delight Cooking Pot and cook &6Spicy Hoglin Stew&7 (&fmynethersdelight:spicy_hoglin_stew&7) or &6Spicy Skewers&7!",
-				"",
-				"&7This blistering Nether delicacy is the biological catalyst required for the Wither Skeleton Skull ritual."
+				"&7Fire up your Farmer's Delight Cooking Pot and cook &6Spicy Hoglin Stew&7 (&fmynethersdelight:spicy_hoglin_stew&7)—a hearty Nether meal granting Nourishment before storming the Nether Fortress!"
 			],
 			x: 4.5, y: -5.0,
 			dependencies: ["P2Q0000000000002"],
 			tasks: [ { id: "P2T0000000000005", type: "item", item: "mynethersdelight:spicy_hoglin_stew", count: 1 } ],
 			rewards: [
-				{ id: "P2R0000000000007", type: "item", item: "mynethersdelight:spicy_hoglin_stew", count: 2 },
+				{ id: "P2R0000000000007", type: "item", item: "minecraft:golden_carrot", count: 8 },
 				{ id: "P2R0000000000008", type: "xp", xp: 150 }
 			]
 		},
 		{
 			id: "1FA781F8A01C007B",
-			title: "&8The Culinary Wither Skull Ritual",
+			title: "&8Fortress Hunt: 3x Wither Skeleton Skulls",
 			description: [
-				"&7Combine your spicy meal from &cMy Nether's Delight&7 with a &fBone Block&7, &8Coal Block&7, &cFiery Blood&7 (Hydra), and &cCarminite&7 (Ur-Ghast) to transmute &8Wither Skeleton Skulls&7 on demand!"
+				"&7Storm a &4Nether Fortress&7 using your Jetpack and Looting-enchanted Sword to slay Wither Skeletons and claim &83x Wither Skeleton Skulls&7!"
 			],
 			x: 6.0, y: -3.0,
 			size: 1.35,
@@ -126,7 +122,7 @@
 			dependencies: ["C1FA8CE463035992", "P2Q0000000000004"],
 			tasks: [ { id: "94EB6F2EAB358BB5", type: "item", item: "minecraft:wither_skeleton_skull", count: 3 } ],
 			rewards: [
-				{ id: "E908B41EAD510F68", type: "item", item: "minecraft:wither_skeleton_skull" },
+				{ id: "E908B41EAD510F68", type: "item", item: "minecraft:golden_apple", count: 4 },
 				{ id: "D7F299F65AE4CC4B", type: "xp_levels", xp_levels: 3 }
 			]
 		},
@@ -158,7 +154,7 @@
 			dependencies: ["1FA781F8A01C007B"],
 			tasks: [ { id: "DFE3CE4BE11BE8C0", type: "item", item: "minecraft:nether_star", count: 1 } ],
 			rewards: [
-				{ id: "5FE91A4C2BE1E362", type: "item", item: "minecraft:nether_star" },
+				{ id: "5FE91A4C2BE1E362", type: "item", item: "bhc:yellow_heart", count: 2 },
 				{ id: "DD0A853FB37CF2A5", type: "random", table_id: "tier_2_allthemodium" },
 				{ id: "730FFA892BD387B1", type: "xp_levels", xp_levels: 4 }
 			]
@@ -176,7 +172,7 @@
 			optional: true,
 			tasks: [ { id: "P2T0000000000007", type: "item", item: "bhc:yellow_heart", count: 1 } ],
 			rewards: [
-				{ id: "P2R0000000000011", type: "item", item: "bhc:yellow_heart" },
+				{ id: "P2R0000000000011", type: "item", item: "bhc:canister", count: 4 },
 				{ id: "P2R0000000000012", type: "xp", xp: 150 }
 			]
 		},
@@ -221,9 +217,9 @@
 		},
 		{
 			id: "9937B3BC5DCA9F25",
-			title: "&9Altar Tier 2: Starlight Crafting Altar",
+			title: "&9Altar Tier 2: Resonating Crafting Table",
 			description: [
-				"&7Upgrade your Illuminated Crafting Table in place into the &9Starlight / Resonating Crafting Altar (Tier 2)&7 (using 4 Marble Pillars, a Rock Crystal, 2 Runed Marble, and a Bucket of Liquid Starlight).",
+				"&7Upgrade your Illuminated Crafting Table in place into the &9Resonating Crafting Table (Tier 2)&7 (using 4 Marble Pillars, a Rock Crystal, 2 Runed Marble, and a Bucket of Liquid Starlight).",
 				"",
 				"&b&lBuilding the Altar Structure:",
 				"&8• &7Surround it with a &8Sooty Marble&7 floor, &fRuned Marble&7, and a ring of &bFocus Relays&7 (small pedestals that hold extra ingredients automatically—no linking tool needed!).",
@@ -238,23 +234,6 @@
 			rewards: [
 				{ id: "82CBF31589E243DC", type: "item", item: "astralsorcery:marble_raw", count: 64 },
 				{ id: "7FBA14A58E93B3F8", type: "xp_levels", xp_levels: 3 }
-			]
-		},
-		{
-			id: "P2Q0000000000008",
-			title: "&eContainment Chalice & Focus Relays",
-			description: [
-				"&7Craft &bFocus Relays&7 and a &eContainment Chalice&7 for your Starlight Crafting Altar!",
-				"",
-				"&7In Astral Sorcery 1.21.1, Focus Relays placed on the altar ring hold additional crafting reagents, while the Containment Chalice automatically draws Liquid Starlight from nearby Lightwells!"
-			],
-			x: 6.0, y: -1.5,
-			dependencies: ["9937B3BC5DCA9F25"],
-			optional: true,
-			tasks: [ { id: "P2T0000000000010", type: "item", item: "astralsorcery:chalice", count: 1 } ],
-			rewards: [
-				{ id: "P2R0000000000015", type: "item", item: "astralsorcery:aquamarine", count: 16 },
-				{ id: "P2R0000000000016", type: "xp", xp: 150 }
 			]
 		},
 		{
@@ -275,7 +254,7 @@
 			dependencies: ["9937B3BC5DCA9F25"],
 			tasks: [ { id: "38753824431539D6", type: "item", item: "astralsorcery:starmetal_ingot", count: 4 } ],
 			rewards: [
-				{ id: "4ADEC5A61DEB1269", type: "item", item: "astralsorcery:starmetal_ingot", count: 4 },
+				{ id: "4ADEC5A61DEB1269", type: "random", table_id: "astral_starlight" },
 				{ id: "2AFA86255BA7C071", type: "xp_levels", xp_levels: 3 }
 			]
 		},
@@ -294,7 +273,7 @@
 				{ id: "P2T0000000000012", type: "item", item: "astralsorcery:resonating_gem", count: 2 }
 			],
 			rewards: [
-				{ id: "P2R0000000000017", type: "item", item: "astralsorcery:stardust", count: 4 },
+				{ id: "P2R0000000000017", type: "item", item: "astralsorcery:aquamarine", count: 16 },
 				{ id: "P2R0000000000018", type: "xp", xp: 150 }
 			]
 		},
@@ -342,7 +321,7 @@
 			dependencies: ["53523CBB93F3881C"],
 			tasks: [ { id: "109B3C7B6A0C9E7A", type: "item", item: "allthemodium:allthemodium_nugget", count: 2 } ],
 			rewards: [
-				{ id: "8A27088E9699273C", type: "item", item: "allthemodium:allthemodium_nugget", count: 4 },
+				{ id: "8A27088E9699273C", type: "item", item: "minecraft:ender_pearl", count: 4 },
 				{ id: "A7A0EB192EA38C6D", type: "xp_levels", xp_levels: 3 }
 			]
 		},
@@ -364,7 +343,7 @@
 				{ id: "P2T0000000000015", type: "item", item: "allthemodium:allthemodium_upgrade_smithing_template", count: 1 }
 			],
 			rewards: [
-				{ id: "P2R0000000000021", type: "item", item: "allthemodium:allthemodium_upgrade_smithing_template" },
+				{ id: "P2R0000000000021", type: "item", item: "minecraft:netherite_ingot", count: 2 },
 				{ id: "P2R0000000000022", type: "xp_levels", xp_levels: 3 }
 			]
 		},
@@ -382,7 +361,7 @@
 			dependencies: ["A5A349E61097552E"],
 			tasks: [ { id: "0F314A54710C8EE9", type: "item", item: "minecraft:echo_shard", count: 2 } ],
 			rewards: [
-				{ id: "0607D0AE9D3481AD", type: "item", item: "minecraft:echo_shard", count: 3 },
+				{ id: "0607D0AE9D3481AD", type: "item", item: "minecraft:diamond", count: 8 },
 				{ id: "B350849340F7C252", type: "random", table_id: "tier_2_allthemodium" },
 				{ id: "2823CD62B27F3B51", type: "xp_levels", xp_levels: 5 }
 			]
@@ -391,7 +370,7 @@
 			id: "2A1CCE4C4A3DD93E",
 			title: "&6&lGateway to Riches: The Teleport Pad!",
 			description: [
-				"&7On your &9Starlight Crafting Altar&7, unite the trophies of Twilight, Nether, Deep Dark, and Starlight to forge the &6Allthemodium Teleport Pad&7!",
+				"&7On your &9Resonating Crafting Table&7, unite the trophies of Twilight, Nether, Deep Dark, and Starlight to forge the &6Allthemodium Teleport Pad&7!",
 				"",
 				"&6&lRecipe Components:",
 				"&8• &6Allthemodium Nuggets &7& &3Echo Shard &7(Ancient City / Warden)",
@@ -408,7 +387,7 @@
 			dependencies: ["6CB413E894934DD9", "BD02867A0B1AE7FE", "731ED6939FBA42FA"],
 			tasks: [ { id: "6C923E4524566707", type: "item", item: "allthemodium:teleport_pad", count: 1 } ],
 			rewards: [
-				{ id: "DD973CE765D85434", type: "item", item: "allthemodium:teleport_pad" },
+				{ id: "DD973CE765D85434", type: "random", table_id: "tier_2_allthemodium" },
 				{
 					id: "F8A6B16C91720006",
 					type: "toast",
@@ -426,7 +405,7 @@
 				"",
 				"&7Deploy your &eDigital Miner&7 here to strip-mine thousands of Iron, Osmium, Gold, Redstone, Diamond, Emerald, and Quartz ores without ever scarring the Overworld!"
 			],
-			x: 12.5, y: -2.5,
+			x: 12.5, y: -2.0,
 			dependencies: ["2A1CCE4C4A3DD93E"],
 			tasks: [
 				{ id: "P2T0000000000016", type: "dimension", icon: "minecraft:diamond_pickaxe", dimension: "allthemodium:mining" }
@@ -468,7 +447,7 @@
 			dependencies: ["2A1CCE4C4A3DD93E"],
 			tasks: [ { id: "F94E2DD132F55D70", type: "item", item: "allthemodium:allthemodium_ingot", count: 8 } ],
 			rewards: [
-				{ id: "E06606115EC422DD", type: "item", item: "allthemodium:allthemodium_ingot", count: 2 },
+				{ id: "E06606115EC422DD", type: "item", item: "mekanism:alloy_reinforced", count: 8 },
 				{ id: "123EA42465D37AB1", type: "random", table_id: "tier_2_allthemodium" },
 				{ id: "8DF874C5C402CEEE", type: "xp_levels", xp_levels: 5 }
 			]
@@ -543,17 +522,17 @@
 			dependencies: ["p2_mine_allthemodium", "731ED6939FBA42FA"],
 			tasks: [ { id: "3E464F596213D138", type: "item", item: "apothic_enchanting:dormant_deepshelf", count: 2 } ],
 			rewards: [
-				{ id: "BBC5629C6E67BFFD", type: "item", item: "apothic_enchanting:dormant_deepshelf" },
+				{ id: "BBC5629C6E67BFFD", type: "random", table_id: "apothic_arcana" },
 				{ id: "B1487835238B5184", type: "xp_levels", xp_levels: 3 }
 			]
 		},
 		{
 			id: "P2Q0000000000015",
-			title: "&3Echoing & Soul-Touched Sculkshelves",
+			title: "&3Echoing & Soul-Touched Deepshelves",
 			description: [
-				"&7Infuse your Dormant Deepshelves into &3Deepshelves&7 and upgrade them into &3Echoing Sculkshelves&7 or &bSoul-Touched Sculkshelves&7!",
+				"&7Infuse your Dormant Deepshelves into &3Deepshelves&7 and upgrade them into &3Echoing Deepshelves&7 or &bSoul-Touched Deepshelves&7!",
 				"",
-				"&7Echoing Sculkshelves provide massive Eterna and Quanta Stability!"
+				"&7Echoing Deepshelves provide massive Eterna and Quanta Stability!"
 			],
 			x: 12.5, y: 7.0,
 			dependencies: ["C16FCB1104B1889C"],
@@ -565,6 +544,27 @@
 			rewards: [
 				{ id: "P2R0000000000029", type: "item", item: "minecraft:echo_shard", count: 2 },
 				{ id: "P2R0000000000030", type: "xp_levels", xp_levels: 3 }
+			]
+		},
+		{
+			id: "ADBD974C0D620C62",
+			title: "&eGem-Fused Slate & Simple Reforging",
+			description: [
+				"&7Combine &6Allthemodium Ingots&7, &bGem Dust&7, and Deepslate to forge &7Gem-Fused Slate&7—the core reagent for all advanced Apotheosis crafting!",
+				"",
+				"&7Pair it with &9Starmetal Ingots&7 and an Enchanting Table to build the &eSimple Reforging Table&7, and craft &dSigils of Rebirth&7 to roll up to &9Rare&7 affixes onto your Sacred Gear!"
+			],
+			x: 16.0, y: 7.0,
+			shape: "pentagon",
+			dependencies: ["p2_mine_allthemodium", "BD02867A0B1AE7FE"],
+			tasks: [
+				{ id: "29D6B3799987DBF5", type: "item", item: "apotheosis:gem_fused_slate", count: 4 },
+				{ id: "615611D6D5582C10", type: "item", item: "apotheosis:simple_reforging_table", count: 1 },
+				{ id: "E7C0BDA5CC9EEA9E", type: "item", item: "apotheosis:sigil_of_rebirth", count: 4 }
+			],
+			rewards: [
+				{ id: "53B13740A512FB15", type: "random", table_id: "apothic_arcana" },
+				{ id: "C39A5C3B148146C4", type: "xp_levels", xp_levels: 3 }
 			]
 		},
 		{
@@ -581,7 +581,7 @@
 			dependencies: ["p2_mine_allthemodium"],
 			tasks: [ { id: "C55F4AFC0D19C039", type: "item", item: "mekanism:advanced_tier_installer", count: 2 } ],
 			rewards: [
-				{ id: "93388FA349C0FAE5", type: "item", item: "mekanism:advanced_tier_installer", count: 2 },
+				{ id: "93388FA349C0FAE5", type: "random", table_id: "mekanism_engineering" },
 				{ id: "4B6F9FD7ECD387B6", type: "item", item: "mekanism:alloy_infused", count: 16 },
 				{ id: "B0468C5098D55AC9", type: "xp_levels", xp_levels: 4 }
 			]
@@ -622,7 +622,7 @@
 				{ id: "38D561643A8AD17C", type: "item", item: "fluxnetworks:flux_point", count: 2 }
 			],
 			rewards: [
-				{ id: "03377E63E306C25C", type: "item", item: "fluxnetworks:flux_point", count: 2 },
+				{ id: "03377E63E306C25C", type: "item", item: "fluxnetworks:flux_dust", count: 16 },
 				{ id: "19D0974CAFA4651F", type: "item", item: "fluxnetworks:flux_core", count: 4 },
 				{ id: "6F8EF8AF09CC33B5", type: "xp_levels", xp_levels: 4 }
 			]
@@ -664,7 +664,7 @@
 				{ id: "90A1B2C3D4E5F616", type: "item", item: "mekanism:basic_induction_provider", count: 1 }
 			],
 			rewards: [
-				{ id: "90A1B2C3D4E5F610", type: "item", item: "mekanismgenerators:gas_burning_generator" },
+				{ id: "90A1B2C3D4E5F610", type: "item", item: "mekanism:bio_fuel", count: 32 },
 				{ id: "90A1B2C3D4E5F611", type: "item", item: "mekanism:induction_casing", count: 8 },
 				{ id: "90A1B2C3D4E5F612", type: "xp_levels", xp_levels: 4 }
 			]
@@ -700,7 +700,7 @@
 				{ id: "P2T0000000000032", type: "item", item: "mekanism:induction_port", count: 2 }
 			],
 			rewards: [
-				{ id: "P2R0000000000037", type: "item", item: "mekanism:induction_casing", count: 8 },
+				{ id: "P2R0000000000037", type: "item", item: "mekanism:energy_tablet", count: 4 },
 				{ id: "P2R0000000000038", type: "xp_levels", xp_levels: 3 }
 			]
 		},
@@ -723,8 +723,8 @@
 				{ id: "D00F48F985D2136D", type: "item", item: "mekanism:quantum_entangloporter", count: 1 }
 			],
 			rewards: [
-				{ id: "B0107BCA2C89BD90", type: "item", item: "ae2:quantum_ring", count: 8 },
-				{ id: "1A34834030BE2F9D", type: "item", item: "ae2:quantum_link" },
+				{ id: "B0107BCA2C89BD90", type: "random", table_id: "ae2_logistics" },
+				{ id: "1A34834030BE2F9D", type: "item", item: "ae2:fluix_smart_dense_cable", count: 16 },
 				{ id: "7BA747ADE99A9686", type: "xp_levels", xp_levels: 5 }
 			]
 		},
@@ -743,7 +743,7 @@
 				{ id: "P2T0000000000034", type: "item", item: "ae2:singularity", count: 1 }
 			],
 			rewards: [
-				{ id: "P2R0000000000039", type: "item", item: "ae2:singularity", count: 2 },
+				{ id: "P2R0000000000039", type: "item", item: "minecraft:tnt", count: 4 },
 				{ id: "P2R0000000000040", type: "xp_levels", xp_levels: 3 }
 			]
 		},
@@ -754,11 +754,14 @@
 				"&7Supercharge your AE2 network with two essential Phase 2 integrations:",
 				"",
 				"&8• &bApplied Mekanistics: &7Craft &bChemical Storage Cells&7 to store Oxygen, Hydrogen, Ethylene, Sulfuric Acid, and later Polonium directly inside your AE2 ME Drives!",
-				"&8• &6Applied Delight: &7Connect &bME Pattern Providers&7 directly to your &6Farmer's Delight Cooking Pot&7 and &fCutting Board&7 so your factory cooks gourmet feasts on demand!"
+				"&8• &6Applied Delight: &7Craft the &6ME Cooking Pot&7 (&fapplieddelight:me_cooking_pot&7) or connect &bME Pattern Providers&7 directly to your &6Farmer's Delight Cooking Pot&7 and &fCutting Board&7 so your factory cooks gourmet feasts directly from AE2 storage!"
 			],
 			x: 23.0, y: 3.0,
 			dependencies: ["D58C21C281473619"],
-			tasks: [ { id: "3CB038AE9AFDBC85", type: "item", item: "appmek:chemical_storage_cell_1k", count: 1 } ],
+			tasks: [
+				{ id: "3CB038AE9AFDBC85", type: "item", item: "appmek:chemical_storage_cell_1k", count: 1 },
+				{ id: "3CB038AE9AFDBC86", type: "item", item: "applieddelight:me_cooking_pot", count: 1 }
+			],
 			rewards: [
 				{ id: "2B6489AD0D12EFE8", type: "item", item: "appmek:chemical_storage_cell_4k" },
 				{ id: "2B6489AD0D12EFE9", type: "random", table_id: "delight_feast" },

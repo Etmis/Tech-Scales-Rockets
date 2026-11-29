@@ -7,7 +7,9 @@
 		{ item: "iceandfire:fire_dragon_blood", count: 4, weight: 8 },
 		{ item: "iceandfire:lightning_dragon_blood", count: 4, weight: 8 },
 		{ item: "allthemodium:vibranium_nugget", count: 6, weight: 7 },
-		{ item: "mekanism:ultimate_control_circuit", count: 3, weight: 5 },
-		{ item: "allthemodium:allthemodium_ingot", count: 2, weight: 4 }
+		{ item: "allthemodium:allthemodium_ingot", count: 2, weight: 5 },
+		{ item: "mekanism:alloy_reinforced", count: 6, weight: 6 },
+		{ item: "minecraft:blaze_rod", count: 12, weight: 8 },
+		{ item: "minecraft:ender_pearl", count: 8, weight: 8 }
 	]
 }

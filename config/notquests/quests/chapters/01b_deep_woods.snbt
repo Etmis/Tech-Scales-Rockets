@@ -13,7 +13,7 @@
 				"",
 				"&6&lEvery Boss Holds an Exclusive Technological Key:",
 				"&81. &6Minoshroom: &7Unlocks the &bTeleportation Core&7 & &cRed Heart Canisters&7.",
-				"&82. &cHydra: &7Drops &cFiery Blood&7 for the &dME Controller&7, Phase 2 &3Gas-Burning Generator&7 & Wither Skull Rituals.",
+				"&82. &cHydra: &7Drops &cFiery Blood&7 for the &dME Controller&7, Phase 2 &3Gas-Burning Generator&7 & &6Teleport Pad&7.",
 				"&83. &7Knight Phantoms & Ur-Ghast: &7Drop &7Knightmetal&7, &cCarminite&7 & &6Fiery Tears&7 for the &bSimple Machine Frame&7, &eDigital Miner&7, &aApplied Experienced&7 & &cFlux Cores&7.",
 				"&84. &bAlpha Yeti & Snow Queen: &7Drop &fAlpha Yeti Fur&7 & &bIce Bombs&7—the thermal insulation and cooling core required to build your &dAE2 ME Controller&7!"
 			],
@@ -81,7 +81,7 @@
 				{ id: "053268913F5DFDC4", type: "item", item: "twilightforest:meef_stroganoff", count: 2 }
 			],
 			rewards: [
-				{ id: "B0843F629C5CCCF4", type: "item", item: "twilightforest:meef_stroganoff", count: 4 },
+				{ id: "B0843F629C5CCCF4", type: "item", item: "minecraft:diamond", count: 4 },
 				{ id: "A4FA617EE34DAFA2", type: "random", table_id: "tier_1_twilight" },
 				{ id: "A5ABDAEA17AC3D7D", type: "xp_levels", xp_levels: 3 }
 			]
@@ -118,7 +118,7 @@
 				{ id: "P1BT000000000003", type: "item", item: "mekanism:elite_control_circuit", count: 2 }
 			],
 			rewards: [
-				{ id: "P1BR000000000003", type: "item", item: "mekanism:alloy_atomic", count: 4 },
+				{ id: "P1BR000000000003", type: "random", table_id: "mekanism_engineering" },
 				{ id: "P1BR000000000004", type: "xp", xp: 150 }
 			]
 		},
@@ -130,9 +130,9 @@
 			],
 			x: 5.5, y: 2.5,
 			dependencies: ["8C952F870018A11E"],
-			tasks: [ { id: "P1BT000000000004", type: "item", item: "twilightforest:meef_stroganoff", count: 1 } ],
+			tasks: [ { id: "P1BT000000000004", type: "checkmark" } ],
 			rewards: [
-				{ id: "P1BR000000000005", type: "item", item: "minecraft:fire_resistance" },
+				{ id: "P1BR000000000005", type: "item", item: "minecraft:magma_cream", count: 4 },
 				{ id: "P1BR000000000006", type: "xp", xp: 100 }
 			]
 		},
@@ -144,7 +144,7 @@
 				"",
 				"&eCombat Tip: &7Attack its open mouths when it prepares to breathe fire or launch mortar bombs, and deflect its mortars back into its chest!",
 				"",
-				"&cCollect plenty of Fiery Blood! &7You need it for the &dME Controller&7, Phase 2 &3Gas-Burning Generator&7, Wither Skeleton Skull rituals, Teleport Pads, and Cataclysmic Ignis."
+				"&cCollect plenty of Fiery Blood! &7You need it for the &dME Controller&7, Phase 2 &3Gas-Burning Generator&7, &6Teleport Pads&7, and Cataclysmic Ignis."
 			],
 			x: 9.0, y: 0.0,
 			size: 1.5,
@@ -155,7 +155,7 @@
 				{ id: "0BFB34B0A9186280", type: "item", item: "twilightforest:fiery_blood", count: 8 }
 			],
 			rewards: [
-				{ id: "D8E21D416E7390E9", type: "item", item: "twilightforest:fiery_blood", count: 8 },
+				{ id: "D8E21D416E7390E9", type: "random", table_id: "tier_1_twilight" },
 				{ id: "0550EA102395040E", type: "item", item: "twilightforest:hydra_chop", count: 4 },
 				{ id: "6378F2B10CCA1BFB", type: "xp_levels", xp_levels: 4 }
 			]
@@ -173,7 +173,7 @@
 				{ id: "P1BT000000000006", type: "item", item: "twilightforest:hydra_chop", count: 2 }
 			],
 			rewards: [
-				{ id: "P1BR000000000007", type: "item", item: "twilightforest:fiery_ingot", count: 4 },
+				{ id: "P1BR000000000007", type: "item", item: "minecraft:smithing_table", count: 1 },
 				{ id: "P1BR000000000008", type: "xp", xp: 125 }
 			]
 		},
@@ -210,7 +210,7 @@
 				{ id: "98D29783C99B4A30", type: "item", item: "twilightforest:knightmetal_ingot", count: 8 }
 			],
 			rewards: [
-				{ id: "AF28FB52A1BEA985", type: "item", item: "twilightforest:knightmetal_ingot", count: 8 },
+				{ id: "AF28FB52A1BEA985", type: "item", item: "industrialforegoing:plastic", count: 8 },
 				{ id: "1AA1F258C9D6DAF5", type: "random", table_id: "tier_1_twilight" },
 				{ id: "22E092B0206C6686", type: "xp_levels", xp_levels: 3 }
 			]
@@ -241,8 +241,8 @@
 				"&8• &bSimple Machine Frame &7(Industrial Foregoing Tier 2)",
 				"&8• &eMekanism Digital Miner",
 				"&8• &aApplied Experienced &7(Digital XP Storage)",
-				"&8• &cFlux Cores &7(Wireless Power)",
-				"&8• &cHeart Canisters &7& Phase 2 Wither Skull Rituals!"
+				"&8• &cFlux Cores &7(Foundation for Phase 2 Flux Networks)",
+				"&8• &cHeart Canisters &7& Phase 2 &2Explorer's Compass&7!"
 			],
 			x: 18.0, y: 0.0,
 			size: 1.35,
@@ -250,8 +250,25 @@
 			dependencies: ["0E72B6514751BF63"],
 			tasks: [ { id: "BCE039FF067F9A55", type: "item", item: "twilightforest:carminite", count: 8 } ],
 			rewards: [
-				{ id: "585444B0C212B7B8", type: "item", item: "twilightforest:carminite", count: 8 },
+				{ id: "585444B0C212B7B8", type: "random", table_id: "tier_1_twilight" },
 				{ id: "00888D646065E5A0", type: "xp", xp: 150 }
+			]
+		},
+		{
+			id: "98F127CA2FAA9512",
+			title: "&9World Tier: Frontier & Salvaging Table",
+			description: [
+				"&7Obtaining &cCarminite&7 and a &6Fiery Ingot&7 unlocks the &9Frontier World Tier&7 (press &eCtrl + T&7 to activate it for Uncommon/Rare loot, Flawed Gems, and Max Eterna 45)!",
+				"",
+				"&7Combine &cCarminite&7, &6Fiery Ingots&7, &bOsmium&7, and a Smithing Table to craft the &7Apotheosis Salvaging Table&7 and break down unwanted affix gear into Rarity Materials!"
+			],
+			x: 12.0, y: 2.5,
+			shape: "rsquare",
+			dependencies: ["p1b_carminite", "P1BQ000000000004"],
+			tasks: [ { id: "C584E0BE3E6F6191", type: "item", item: "apotheosis:salvaging_table", count: 1 } ],
+			rewards: [
+				{ id: "5EA6F8F5599679DE", type: "random", table_id: "apothic_arcana" },
+				{ id: "30AFB5291CBC30AE", type: "xp_levels", xp_levels: 3 }
 			]
 		},
 		{
@@ -266,7 +283,7 @@
 			dependencies: ["p1b_carminite"],
 			tasks: [ { id: "258778EF631CB642", type: "item", item: "bhc:canister", count: 4 } ],
 			rewards: [
-				{ id: "49A4BE854CB0143F", type: "item", item: "bhc:canister", count: 2 },
+				{ id: "49A4BE854CB0143F", type: "item", item: "bhc:red_heart", count: 4 },
 				{ id: "7CCBF7B38463B3F5", type: "xp", xp: 100 }
 			]
 		},
@@ -304,7 +321,7 @@
 			optional: true,
 			tasks: [ { id: "P1BT000000000007", type: "item", item: "bhc:red_heart_canister", count: 10 } ],
 			rewards: [
-				{ id: "P1BR000000000009", type: "item", item: "bhc:red_heart_canister", count: 2 },
+				{ id: "P1BR000000000009", type: "item", item: "bhc:heart_amulet" },
 				{ id: "P1BR000000000010", type: "xp_levels", xp_levels: 3 }
 			]
 		},
@@ -446,7 +463,7 @@
 				{ id: "A31C0C845878B134", type: "item", item: "twilightforest:fiery_tears", count: 4 }
 			],
 			rewards: [
-				{ id: "3F5BF873E075F616", type: "item", item: "twilightforest:fiery_tears", count: 6 },
+				{ id: "3F5BF873E075F616", type: "item", item: "minecraft:ghast_tear", count: 4 },
 				{ id: "F1114E48EB362E7B", type: "random", table_id: "tier_1_twilight" },
 				{ id: "D63BC2D14017DB0E", type: "xp_levels", xp_levels: 4 }
 			]
@@ -515,7 +532,7 @@
 				{ id: "BFC054F3E5D328EB", type: "item", item: "fluxnetworks:flux_core", count: 4 }
 			],
 			rewards: [
-				{ id: "59A1324319B9EDD6", type: "item", item: "fluxnetworks:flux_core", count: 4 },
+				{ id: "59A1324319B9EDD6", type: "item", item: "minecraft:obsidian", count: 16 },
 				{ id: "2FB109359B457711", type: "xp", xp: 150 }
 			]
 		},
@@ -536,7 +553,7 @@
 				{ id: "5721699A442949DA", type: "item", item: "twilightforest:alpha_yeti_fur", count: 6 }
 			],
 			rewards: [
-				{ id: "BFB89971066C18D0", type: "item", item: "twilightforest:alpha_yeti_fur", count: 6 },
+				{ id: "BFB89971066C18D0", type: "random", table_id: "tier_1_twilight" },
 				{ id: "2CE9BD3821C9EDC9", type: "xp_levels", xp_levels: 3 }
 			]
 		},
@@ -552,7 +569,10 @@
 			shape: "rsquare",
 			dependencies: ["p1b_carminite"],
 			tasks: [ { id: "80A1B2C3D4E5F611", type: "item", item: "appex:experience_cell_housing", count: 1 } ],
-			rewards: [ { id: "80A1B2C3D4E5F610", type: "xp_levels", xp_levels: 5 } ]
+			rewards: [
+				{ id: "F6BD79BDAC0050C2", type: "random", table_id: "ae2_logistics" },
+				{ id: "80A1B2C3D4E5F610", type: "xp_levels", xp_levels: 5 }
+			]
 		},
 		{
 			id: "P1BQ000000000009",
@@ -564,7 +584,10 @@
 			dependencies: ["p1b_applied_experienced"],
 			optional: true,
 			tasks: [ { id: "P1BT000000000012", type: "item", item: "appex:experience_storage_cell_1k", count: 1 } ],
-			rewards: [ { id: "P1BR000000000017", type: "xp_levels", xp_levels: 3 } ]
+			rewards: [
+				{ id: "CCE139B328FE1346", type: "item", item: "minecraft:experience_bottle", count: 16 },
+				{ id: "P1BR000000000017", type: "xp_levels", xp_levels: 3 }
+			]
 		},
 		{
 			id: "P1BQ000000000010",
@@ -574,7 +597,7 @@
 			dependencies: ["839F46544BE474CF"],
 			tasks: [ { id: "P1BT000000000013", type: "item", item: "twilightforest:aurora_block", count: 4 } ],
 			rewards: [
-				{ id: "P1BR000000000018", type: "item", item: "twilightforest:aurora_block", count: 16 },
+				{ id: "P1BR000000000018", type: "item", item: "minecraft:golden_apple", count: 2 },
 				{ id: "P1BR000000000019", type: "xp", xp: 125 }
 			]
 		},
@@ -597,7 +620,7 @@
 				{ id: "13843CC7048DF5E6", type: "item", item: "twilightforest:ice_bomb", count: 4 }
 			],
 			rewards: [
-				{ id: "63C7934C15CCE1CB", type: "item", item: "twilightforest:ice_bomb", count: 6 },
+				{ id: "63C7934C15CCE1CB", type: "item", item: "ae2:smooth_sky_stone_block", count: 16 },
 				{ id: "D85E7BA174168623", type: "random", table_id: "tier_1_twilight" },
 				{ id: "7772CB32C3E04CBF", type: "xp_levels", xp_levels: 5 }
 			]
@@ -613,7 +636,7 @@
 			x: 27.0, y: 2.5,
 			dependencies: ["p1b_slay_snow_queen"],
 			optional: true,
-			tasks: [ { id: "P1BT000000000014", type: "item", item: "twilightforest:ice_bomb", count: 2 } ],
+			tasks: [ { id: "P1BT000000000014", type: "checkmark" } ],
 			rewards: [
 				{ id: "P1BR000000000020", type: "item", item: "minecraft:arrow", count: 32 },
 				{ id: "P1BR000000000021", type: "xp", xp: 150 }
@@ -634,7 +657,7 @@
 			dependencies: ["p1b_slay_snow_queen"],
 			tasks: [ { id: "975C4C6918C046CB", type: "item", item: "ae2:controller", count: 1 } ],
 			rewards: [
-				{ id: "945128C6FB3CE9FE", type: "item", item: "ae2:controller" },
+				{ id: "945128C6FB3CE9FE", type: "random", table_id: "ae2_logistics" },
 				{ id: "304E4A8B77F003CA", type: "item", item: "ae2:fluix_smart_dense_cable", count: 16 },
 				{
 					id: "BCDC173CA3002A8A",
@@ -658,7 +681,7 @@
 				{ id: "P1BT000000000016", type: "item", item: "ae2:fluix_smart_cable", count: 8 }
 			],
 			rewards: [
-				{ id: "P1BR000000000022", type: "item", item: "ae2:fluix_smart_cable", count: 16 },
+				{ id: "P1BR000000000022", type: "item", item: "ae2:capacity_card", count: 4 },
 				{ id: "P1BR000000000023", type: "xp", xp: 150 }
 			]
 		},
@@ -694,8 +717,8 @@
 				{ id: "4D42C597470CF490", type: "item", item: "ae2:blank_pattern", count: 8 }
 			],
 			rewards: [
-				{ id: "F2FA88C31F455B1F", type: "item", item: "ae2:blank_pattern", count: 16 },
-				{ id: "F38427903769A320", type: "item", item: "ae2:molecular_assembler", count: 2 },
+				{ id: "F2FA88C31F455B1F", type: "item", item: "ae2:engineering_processor", count: 8 },
+				{ id: "F38427903769A320", type: "random", table_id: "ae2_logistics" },
 				{ id: "A3FFD5F062580839", type: "xp_levels", xp_levels: 3 }
 			]
 		},
@@ -712,7 +735,7 @@
 				{ id: "P1BT000000000019", type: "item", item: "ae2:crafting_accelerator", count: 1 }
 			],
 			rewards: [
-				{ id: "P1BR000000000026", type: "item", item: "ae2:crafting_accelerator" },
+				{ id: "P1BR000000000026", type: "item", item: "ae2:fluix_smart_cable", count: 16 },
 				{ id: "P1BR000000000027", type: "xp_levels", xp_levels: 2 }
 			]
 		},
@@ -743,9 +766,9 @@
 				"&7Every guardian of the Twilight Forest has fallen before you. Your &eDigital Miner&7 is stripping the Overworld bare, and your &dME Controller&7 is orchestrating your entire factory.",
 				"",
 				"&5&lNext Up in Phase 2 (Darkness, Stars & Allthemodium):",
-				"&8• &7Perform the &cCulinary Wither Skull Ritual&7 using My Nether's Delight & slay the Wither.",
-				"&8• &7Brave the &8Ancient City&7 & defeat the Warden for &3Echo Shards&7 & &6Allthemodium Nuggets&7.",
-				"&8• &7Upgrade to the &bStarlight Crafting Altar&7 to forge &9Starmetal&7 & the &6Allthemodium Teleport Pad&7!"
+				"&8• &7Hunt Wither Skeletons in the Nether Fortress & slay &8The Wither&7 for a &fNether Star&7.",
+				"&8• &7Brave the &8Ancient City&7, mine &6Allthemodium Ore&7 on the Deep Dark walls, & defeat the Warden for &3Echo Shards&7.",
+				"&8• &7Upgrade to the &bResonating Crafting Table&7 to forge &9Starmetal&7 & the &6Allthemodium Teleport Pad&7!"
 			],
 			x: 34.0, y: 0.0,
 			size: 1.75,

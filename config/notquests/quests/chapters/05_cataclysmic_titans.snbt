@@ -84,7 +84,7 @@
 			id: "P5Q0000000000004",
 			title: "&eClearing the Pyramid: Koboletons",
 			description: [
-				"&7Guard the corridors of the Cursed Pyramid against &eKoboletons&7 and the hulking &eKobolediator&7 miniboss!",
+				"&7Fight through the corridors of the Cursed Pyramid against &eKoboletons&7 and the hulking &eKobolediator&7 miniboss!",
 				"",
 				"&7Slaying them yields &eKoboleton Bones&7 and &eAncient Metal Nuggets&7."
 			],
@@ -93,7 +93,7 @@
 			optional: true,
 			tasks: [ { id: "P5T0000000000004", type: "item", item: "cataclysm:koboleton_bone", count: 2 } ],
 			rewards: [
-				{ id: "P5R0000000000007", type: "item", item: "cataclysm:koboleton_bone", count: 4 },
+				{ id: "P5R0000000000007", type: "random", table_id: "apothic_arcana" },
 				{ id: "P5R0000000000008", type: "xp_levels", xp_levels: 3 }
 			]
 		},
@@ -101,7 +101,7 @@
 			id: "E740DBF00C3516FF",
 			title: "&eWave 5A-1: Crafting the Necklace of the Desert",
 			description: [
-				"&6&lCustom KubeJS Recipe – Necklace of the Desert (Wave 5A):",
+				"&6&lPack Recipe – Necklace of the Desert (Wave 5A):",
 				"&8• &6Desh Plates &7(Moon)",
 				"&8• &9Starmetal Ingots &7(Astral Focal Point)",
 				"&8• &fNether Star &7(The Wither)",
@@ -136,7 +136,7 @@
 				{ id: "32CFA1C2AF074B43", type: "item", item: "cataclysm:ancient_metal_ingot", count: 4 }
 			],
 			rewards: [
-				{ id: "C3B625A21D23F5A4", type: "item", item: "cataclysm:ancient_metal_ingot", count: 4 },
+				{ id: "C3B625A21D23F5A4", type: "random", table_id: "tier_5_cataclysm" },
 				{ id: "64E9C0F0E78D1737", type: "xp_levels", xp_levels: 5 }
 			]
 		},
@@ -175,8 +175,8 @@
 			id: "96739121572C5099",
 			title: "&8Wave 5A-2: The Ostrum Awakening Plate",
 			description: [
-				"&c&lCustom KubeJS Awakening Mechanic (Wave 5A):",
-				"&7Inside the forge sits the &8Netherite Monstrosity&7, completely dormant and invulnerable (NoAI). It will NOT wake up on its own! Bring Martian &5Ostrum Plates&7 and a fiery core!"
+				"&c&lAwakening Mechanic (Wave 5A):",
+				"&7Inside the forge sits the &8Netherite Monstrosity&7, completely dormant and invulnerable. It will NOT wake up on its own! Bring Martian &5Ostrum Plates&7 to ignite its core!"
 			],
 			x: 5.0, y: 3.0,
 			shape: "rsquare",
@@ -209,7 +209,7 @@
 				{ id: "24C260D021C287AA", type: "item", item: "cataclysm:monstrous_horn", count: 1 }
 			],
 			rewards: [
-				{ id: "A22D9886FE3DD85C", type: "item", item: "cataclysm:monstrous_horn" },
+				{ id: "A22D9886FE3DD85C", type: "random", table_id: "tier_5_cataclysm" },
 				{ id: "43915F23755EA43C", type: "xp_levels", xp_levels: 5 }
 			]
 		},
@@ -243,7 +243,7 @@
 				{ id: "P5T0000000000009", type: "item", item: "mekanism_extras:absolute_control_circuit", count: 2 }
 			],
 			rewards: [
-				{ id: "P5R0000000000015", type: "item", item: "mekanism_extras:alloy_radiance", count: 4 },
+				{ id: "P5R0000000000015", type: "random", table_id: "mekanism_engineering" },
 				{ id: "P5R0000000000016", type: "xp_levels", xp_levels: 4 }
 			]
 		},
@@ -253,10 +253,10 @@
 			description: [
 				"&7With the first two Titans defeated in Wave 5A, you don't have to wait until Phase 6 to break past 9-slot factories!",
 				"",
-				"&6&lCustom KubeJS Recipe – Absolute Tier Installer:",
+				"&6&lPack Recipe – Absolute Tier Installer:",
 				"&8• &eAncient Metal Ingot &7(Ancient Remnant)",
 				"&8• &8Monstrous Horn &7(Netherite Monstrosity)",
-				"&8• &4Calorite Ingot &7(Glacio)",
+				"&8• &4Calorite Ingot &7(Venus)",
 				"",
 				"&7Upgrade your 9-slot Ultimate Factories into &a11-Slot Absolute Factories&7 and upgrade your Induction Matrix with &aAbsolute Induction Cells&7 before taking on Wave 5B!"
 			],
@@ -266,7 +266,8 @@
 			dependencies: ["B68AD269B99A1833", "89ED36773D1D9F73", "P5Q0000000000008"],
 			tasks: [ { id: "C0A1B2C3D4E5F613", type: "item", item: "mekanism_extras:absolute_tier_installer", count: 2 } ],
 			rewards: [
-				{ id: "C0A1B2C3D4E5F610", type: "item", item: "mekanism_extras:absolute_tier_installer", count: 2 },
+				{ id: "C0A1B2C3D4E5F610", type: "item", item: "mekanism_extras:alloy_radiance", count: 8 },
+				{ id: "F5E1000000000001", type: "item", item: "mekanism_extras:absolute_control_circuit", count: 2 },
 				{
 					id: "C0A1B2C3D4E5F611",
 					type: "toast",
@@ -280,7 +281,7 @@
 			id: "P5Q0000000000009",
 			title: "&aAbsolute Induction Matrix Upgrade",
 			description: [
-				"&7Upgrade your Induction Matrix with &aAbsolute Induction Cells&7 and &aAbsolute Induction Providers&7 from &eMekanism: Extras&7!",
+				"&7Upgrade your Induction Matrix with &aAbsolute Induction Cells&7 (crafted with &eAncient Metal&7, &8Monstrous Horn&7, and &aRadiance Alloy&7) and &aAbsolute Induction Providers&7 from &eMekanism: Extras&7!",
 				"",
 				"&7A single Absolute Induction Cell holds &e3.27 TeraFE&7—preparing your power bank for the Phase 6 Fusion Reactor and Phase 7 SPS Antimatter Reactor!"
 			],
@@ -299,7 +300,7 @@
 			id: "P5Q0000000000010",
 			title: "&aAbsolute Logistics & Piping",
 			description: [
-				"&7Upgrade your cables, pipes, and tubes to &aAbsolute Universal Cables&7, &aAbsolute Mechanical Pipes&7, and &aAbsolute Pressurized Tubes&7 for staggering transfer rates!"
+				"&7Upgrade your cables and chemical tubes to &aAbsolute Universal Cables&7 and &aAbsolute Pressurized Tubes&7 for staggering power and chemical transfer rates!"
 			],
 			x: 12.0, y: 2.5,
 			dependencies: ["p5_absolute_tier_installer"],
@@ -309,7 +310,7 @@
 				{ id: "P5T0000000000013", type: "item", item: "mekanism_extras:absolute_pressurized_tube", count: 8 }
 			],
 			rewards: [
-				{ id: "P5R0000000000019", type: "item", item: "mekanism_extras:absolute_universal_cable", count: 8 },
+				{ id: "P5R0000000000019", type: "random", table_id: "mekanism_engineering" },
 				{ id: "P5R0000000000020", type: "xp_levels", xp_levels: 3 }
 			]
 		},
@@ -317,13 +318,13 @@
 			id: "P5Q0000000000011",
 			title: "&6Locating the Burning Arena",
 			description: [
-				"&7Use your &2Explorer's Compass&7 in the Nether to locate the towering &6Burning Arena&7 (&fcataclysm:burning_arena&7)."
+				"&7Use your &2Explorer's Compass&7 in the Nether to locate the towering &6Burning Arena&7 (&fcataclysm:burning_arena&7) and gather &cFiery Blood&7 from your Twilight Hydra reserves."
 			],
 			x: 15.0, y: -4.5,
 			dependencies: ["p5_absolute_tier_installer"],
 			tasks: [ { id: "P5T0000000000014", type: "item", item: "twilightforest:fiery_blood", count: 4 } ],
 			rewards: [
-				{ id: "P5R0000000000021", type: "item", item: "twilightforest:fiery_blood", count: 4 },
+				{ id: "P5R0000000000021", type: "item", item: "iceandfire:fire_dragon_blood", count: 4 },
 				{ id: "P5R0000000000022", type: "xp_levels", xp_levels: 3 }
 			]
 		},
@@ -331,9 +332,9 @@
 			id: "B00224B76F7364A0",
 			title: "&6Wave 5B-3: Forging Burning Ashes",
 			description: [
-				"&c&lImportant KubeJS Change (Wave 5B):",
+				"&c&lProgression Rule (Wave 5B):",
 				"&7Ignited Revenants in the arena do &c&lNOT&7 drop Burning Ashes directly! Instead, you must craft &6Burning Ashes&7 yourself using:",
-				"&8• &cFire Dragonsteel Ingot &7/ &cFire Dragon Blood",
+				"&8• &cFire Dragonsteel Ingot &7& &cFire Dragon Blood",
 				"&8• &5Ostrum Plates &7(Mars)",
 				"&8• &cFiery Blood &7(Twilight Hydra)"
 			],
@@ -372,6 +373,7 @@
 				"&6&lExclusive Role of Ignitium Ingots:",
 				"&8• &7Core thermal catalyst for &dCataclysmic Flux &7(to melt Unobtainium)",
 				"&8• &7Igniting the &6Mekanism Fusion Reactor &7in Phase 6",
+				"&8• &7Forging the &6Full Mythic Reforging Table &7& unlocking &dSummit World Tier&7",
 				"&8• &7Unlocking &cMekanism: Extras Supreme Tier (13 Slots)&7, &9Blue Heart Canisters&7 & &dDraconic Endshelves&7!"
 			],
 			x: 20.5, y: -4.5,
@@ -383,7 +385,8 @@
 				{ id: "623908A2867A8093", type: "item", item: "cataclysm:ignitium_ingot", count: 3 }
 			],
 			rewards: [
-				{ id: "F091FE1680C14F5B", type: "item", item: "cataclysm:ignitium_ingot", count: 3 },
+				{ id: "F091FE1680C14F5B", type: "random", table_id: "tier_5_cataclysm" },
+				{ id: "F5E1000000000002", type: "item", item: "apotheosis:arcane_sands", count: 4 },
 				{ id: "47C4ADDBACE4FE25", type: "xp_levels", xp_levels: 5 }
 			]
 		},
@@ -417,7 +420,7 @@
 				{ id: "P5T0000000000018", type: "item", item: "minecraft:heart_of_the_sea", count: 1 }
 			],
 			rewards: [
-				{ id: "P5R0000000000027", type: "item", item: "oceansdelight:guardian_tail", count: 4 },
+				{ id: "P5R0000000000027", type: "random", table_id: "delight_feast" },
 				{ id: "P5R0000000000028", type: "xp_levels", xp_levels: 3 }
 			]
 		},
@@ -427,9 +430,9 @@
 			description: [
 				"&7Locate the underwater &3Sunken City&7 in a Deep Ocean biome using your &2Explorer's Compass&7.",
 				"",
-				"&6&lCustom KubeJS Recipe – Abyssal Sacrifice (Wave 5B):",
+				"&6&lPack Recipe – Abyssal Sacrifice (Wave 5B):",
 				"&7Prepare an ultimate seafood & sushi feast from &3Ocean's Delight&7 (&bGuardian Soup&7) and &bRoll Delight&7, then combine:",
-				"&8• &4Calorite Ingots &7(Glacio) & &bIce Shards",
+				"&8• &4Calorite Ingots &7(Venus) & &bIce Shards",
 				"&8• &bGuardian Soup &7(&foceansdelight:guardian_soup&7) & &bRoll Delight &7delicacies",
 				"&8• &bHeart of the Sea &7& &bIce Dragon Blood"
 			],
@@ -441,7 +444,7 @@
 				{ id: "652892B19715DD51", type: "item", item: "cataclysm:abyssal_sacrifice", count: 1 }
 			],
 			rewards: [
-				{ id: "7AB02A96385F89CE", type: "item", item: "oceansdelight:guardian_soup", count: 2 },
+				{ id: "7AB02A96385F89CE", type: "item", item: "ad_astra:calorite_ingot", count: 4 },
 				{ id: "A0EDC5EB8FFF1BC6", type: "xp_levels", xp_levels: 3 }
 			]
 		},
@@ -449,14 +452,14 @@
 			id: "P5Q0000000000015",
 			title: "&3Sanctum of the Sunken City",
 			description: [
-				"&7Explore the flooded halls of the &3Sunken City&7 and defeat the Deepling Priests, Deepling Warlocks, and Coralssus minibosses guarding the central Altar of Abyss!"
+				"&7Explore the flooded halls of the &3Sunken City&7 and defeat the Deepling Priests, Deepling Warlocks, and Coralssus minibosses guarding the central Altar of Abyss to harvest &bCoral Chunks&7 (used in Phase 6 for &dExtendedAE&7)!"
 			],
 			x: 17.5, y: -3.0,
 			dependencies: ["37D40676B620D92E"],
 			optional: true,
-			tasks: [ { id: "P5T0000000000019", type: "item", item: "cataclysm:athame", count: 1 } ],
+			tasks: [ { id: "P5T0000000000019", type: "item", item: "cataclysm:coral_chunk", count: 4 } ],
 			rewards: [
-				{ id: "P5R0000000000029", type: "item", item: "cataclysm:coral_chunk", count: 4 },
+				{ id: "P5R0000000000029", type: "random", table_id: "tier_5_cataclysm" },
 				{ id: "P5R0000000000030", type: "xp_levels", xp_levels: 3 }
 			]
 		},
@@ -467,8 +470,8 @@
 				"&7Dive into the Sunken City abyssal chamber and right-click the Altar of Abyss with your &3Abyssal Sacrifice&7 to summon &3The Leviathan&7!",
 				"",
 				"&6&lExclusive Role of Leviathan / Abyssal Components:",
-				"&8• &7High-pressure core for &dExtendedAE Mega Machines (ME Assembler Matrix)&7",
-				"&8• &7Unlocking &cMekanism: Extras Supreme Tier (13 Slots)&7",
+				"&8• &7Drops the &dAbyssal Egg&7 needed to craft &cMekanism: Extras Supreme Tier (13 Slots)&7 in Phase 6!",
+				"&8• &7High-pressure Coral Chunks for &dExtendedAE Mega Machines (ME Assembler Matrix)&7",
 				"&8• &7Reinforcing the &3SPS Antimatter Reactor&7!"
 			],
 			x: 20.5, y: -1.5,
@@ -506,7 +509,7 @@
 			dependencies: ["p5_absolute_tier_installer"],
 			tasks: [ { id: "P5T0000000000021", type: "item", item: "ad_astra:ice_shard", count: 4 } ],
 			rewards: [
-				{ id: "P5R0000000000033", type: "item", item: "ad_astra:ice_shard", count: 8 },
+				{ id: "P5R0000000000033", type: "item", item: "iceandfire:ice_dragon_blood", count: 4 },
 				{ id: "P5R0000000000034", type: "xp_levels", xp_levels: 3 }
 			]
 		},
@@ -514,15 +517,15 @@
 			id: "2DAFC0999C2EF84D",
 			title: "&bWave 5B-5: The Ice Dragonsteel Tombstone Key",
 			description: [
-				"&c&lCustom KubeJS Awakening Mechanic (Wave 5B):",
-				"&7At the center of the Frosted Prison stands the &bCursed Tombstone&7 (&fcataclysm:cursed_tombstone&7). To shatter its seal, bring &4Calorite&7, &bIce Shards&7, and an &bIce Dragonsteel Ingot&7 (&ficeandfire:dragonsteel_ice_ingot&7) forged on Glacio!"
+				"&c&lAwakening Mechanic (Wave 5B):",
+				"&7At the center of the Frosted Prison stands the &bCursed Tombstone&7 (&fcataclysm:cursed_tombstone&7). To shatter its glacial seal, bring an &bIce Dragonsteel Ingot&7 (&ficeandfire:dragonsteel_ice_ingot&7) forged on Glacio!"
 			],
 			x: 17.5, y: 1.5,
 			shape: "rsquare",
 			dependencies: ["p5_absolute_tier_installer", "P5Q0000000000017"],
 			tasks: [ { id: "6FAD098B5D34C781", type: "item", item: "iceandfire:dragonsteel_ice_ingot", count: 1 } ],
 			rewards: [
-				{ id: "D1268071A3D0E88E", type: "item", item: "iceandfire:dragonsteel_ice_ingot", count: 2 },
+				{ id: "D1268071A3D0E88E", type: "random", table_id: "tier_5_cataclysm" },
 				{ id: "56E1F3B92400DB2C", type: "xp_levels", xp_levels: 3 }
 			]
 		},
@@ -537,7 +540,7 @@
 			optional: true,
 			tasks: [ { id: "P5T0000000000022", type: "item", item: "cataclysm:black_steel_ingot", count: 4 } ],
 			rewards: [
-				{ id: "P5R0000000000035", type: "item", item: "cataclysm:black_steel_ingot", count: 8 },
+				{ id: "P5R0000000000035", type: "random", table_id: "apothic_arcana" },
 				{ id: "P5R0000000000036", type: "xp_levels", xp_levels: 3 }
 			]
 		},
@@ -552,6 +555,7 @@
 				"",
 				"&6&lExclusive Role of Cursium Ingots:",
 				"&8• &7Synthesizing &dCataclysmic Flux &7(to melt Unobtainium)",
+				"&8• &7Forging the &6Full Mythic Reforging Table &7& unlocking &6Pinnacle World Tier &7(with Unobtainium)",
 				"&8• &7Unlocking &dMekanism: Extras Cosmic Tier (15 Slots)",
 				"&8• &7Forging &9Blue Heart Canisters (5th Row of Health!) &7& &dDraconic Endshelves&7!"
 			],
@@ -564,7 +568,8 @@
 				{ id: "EFB38B280F045046", type: "item", item: "cataclysm:cursium_ingot", count: 3 }
 			],
 			rewards: [
-				{ id: "F39D451A5450AD82", type: "item", item: "cataclysm:cursium_ingot", count: 3 },
+				{ id: "F39D451A5450AD82", type: "random", table_id: "tier_5_cataclysm" },
+				{ id: "F5E1000000000003", type: "item", item: "apotheosis:godforged_pearl", count: 2 },
 				{ id: "7023CE4F2263AF92", type: "xp_levels", xp_levels: 5 }
 			]
 		},
@@ -601,8 +606,8 @@
 			id: "5E519EE72A78E8B3",
 			title: "&5Wave 5B-6: Crafting the Celestial Void Eye",
 			description: [
-				"&6&lCustom KubeJS Recipe – Void Eye (Wave 5B):",
-				"&8• &4Calorite Plate &7(Glacio) & &5Ostrum Plate &7(Mars)",
+				"&6&lPack Recipe – Void Eye (Wave 5B):",
+				"&8• &4Calorite Plate &7(Venus) & &5Ostrum Plate &7(Mars)",
 				"&8• &bCelestial Crystal &7(Astral Sorcery)",
 				"&8• &bIce Dragon Blood &7(Glacio)"
 			],
@@ -634,14 +639,15 @@
 			id: "22F3EA5B698AA0FF",
 			title: "&5&lTitan 6 (Wave 5B): Ender Guardian",
 			description: [
-				"&c&lCustom KubeJS Awakening Mechanic:",
-				"&7At the bottom of the Ruined Citadel, the &5Ender Guardian&7 slumbers inside its shell (NoAI/Invulnerable)—automatic proximity awakening is &cdisabled&7!",
+				"&c&lAwakening Mechanic:",
+				"&7At the bottom of the Ruined Citadel, the &5Ender Guardian&7 slumbers inside its shell—automatic proximity awakening is &cdisabled&7!",
 				"",
 				"&e&lHow to Awaken:",
 				"&7Walk up to the sleeping Ender Guardian and &6Right-Click it with your crafted Void Eye&7 (&fcataclysm:void_eye&7)!",
 				"",
 				"&6&lExclusive Role of the Void Core:",
 				"&8• &7Synthesizing &dCataclysmic Flux &7(to melt Unobtainium)",
+				"&8• &7Forging the &6Full Mythic Reforging Table &7(Epic & Mythic affixes)",
 				"&8• &7Unlocking &dMekanism: Extras Cosmic Tier (15 Slots)",
 				"&8• &7Crafting the &dTempad&7, &9Blue Heart Canisters&7 & &dDraconic Endshelves&7!"
 			],
@@ -654,8 +660,31 @@
 				{ id: "6E2713F156AE1821", type: "item", item: "cataclysm:void_core", count: 1 }
 			],
 			rewards: [
-				{ id: "BD598816C05A0049", type: "item", item: "cataclysm:void_core" },
+				{ id: "BD598816C05A0049", type: "random", table_id: "tier_5_cataclysm" },
+				{ id: "F5E1000000000004", type: "item", item: "apotheosis:arcane_sands", count: 4 },
 				{ id: "3087C89C784A9960", type: "xp_levels", xp_levels: 5 }
+			]
+		},
+		{
+			id: "p5_full_reforging_table",
+			title: "&6Ascension Forge: Full Mythic Reforging Table!",
+			description: [
+				"&7With the Wave 5B Titans defeated, you have broken past the &eSimple Reforging Table&7 limit!",
+				"",
+				"&6&lPack Recipe – Full Reforging Table:",
+				"&7Combine your &eSimple Reforging Table&7 with &6Ignitium Ingot&7, &5Void Core&7, &bCursium Ingot&7, &5Arcane Sands&7, and &7Gem-Fused Slate&7 to forge the &6Reforging Table&7 (&fapotheosis:reforging_table&7)!",
+				"",
+				"&7Press &6Ctrl + T&7 to activate &dSummit World Tier&7 (unlocked by Ancient Metal + Ignitium) and start rolling &5Epic&7 & &6Mythic&7 affixes—you will also upgrade this table into the &dAugmenting Table&7 in Phase 7!"
+			],
+			x: 22.5, y: -2.5,
+			size: 1.35,
+			shape: "pentagon",
+			dependencies: ["010D00D471244C85", "98FFD0879A82B5CB", "E3956EB4D4A29D24", "22F3EA5B698AA0FF"],
+			tasks: [ { id: "F5T1000000000001", type: "item", item: "apotheosis:reforging_table", count: 1 } ],
+			rewards: [
+				{ id: "F5E1000000000005", type: "item", item: "apotheosis:sigil_of_rebirth", count: 8 },
+				{ id: "F5E1000000000006", type: "random", table_id: "apothic_arcana" },
+				{ id: "F5E1000000000007", type: "xp_levels", xp_levels: 5 }
 			]
 		},
 		{
@@ -670,7 +699,7 @@
 			dependencies: ["010D00D471244C85", "98FFD0879A82B5CB", "E3956EB4D4A29D24", "22F3EA5B698AA0FF"],
 			tasks: [ { id: "P5T0000000000026", type: "item", item: "allthemodium:raw_unobtainium", count: 3 } ],
 			rewards: [
-				{ id: "P5R0000000000043", type: "item", item: "allthemodium:raw_unobtainium" },
+				{ id: "P5R0000000000043", type: "item", item: "ad_astra:calorite_ingot", count: 4 },
 				{ id: "P5R0000000000044", type: "xp_levels", xp_levels: 5 }
 			]
 		},
@@ -681,9 +710,8 @@
 				"&7Ancient Metal, Monstrous Horn, Ignitium, Abyssal essence, Cursium, and the Void Core are all in your hands!",
 				"",
 				"&d&lNext Up in Phase 6 (Birth of a God):",
-				"&8• &7Fuse the spoils of the Titans into &dCataclysmic Flux&7 (&fkubejs:cataclysmic_flux&7)!",
-				"&8• &7Smelt &dRaw Unobtainium&7 in a &a1:3 ratio&7 inside the &eMekanism Combiner&7!",
-				"&8• &7Ignite the &6Mekanism Fusion Reactor&7 and ascend to &dUnobtainium Armor&7, &9Blue Heart Canisters (50 Hearts)&7, &dExtendedAE&7, and &c13-to-15 Slot Mekanism: Extras Factories&7!"
+				"&8• &7Fuse the spoils of the Titans into &dCataclysmic Flux&7 and smelt &dRaw Unobtainium&7 in a &a1:3 ratio&7 inside the &eMekanism Combiner&7!",
+				"&8• &7Ascend to &dUnobtainium Armor&7, &6Pinnacle World Tier&7, &6Full Mythic Reforging&7, &9Blue Heart Canisters (50 Hearts)&7, &dExtendedAE&7, &6Fusion Power&7, and &c13-to-15 Slot Mekanism: Extras Factories&7!"
 			],
 			x: 25.0, y: 0.0,
 			size: 1.85,
@@ -697,7 +725,7 @@
 					title: "All 6 Titans Defeated!",
 					description: "Proceed to Phase 6: Birth of a God (Unobtainium)!"
 				},
-				{ id: "64D45B95B77AB8BC", type: "random", table_id: "tier_4_cosmic" },
+				{ id: "64D45B95B77AB8BC", type: "random", table_id: "tier_5_cataclysm" },
 				{ id: "4B82D73835A02803", type: "xp_levels", xp_levels: 10 }
 			]
 		}

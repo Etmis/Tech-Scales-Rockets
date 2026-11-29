@@ -126,14 +126,15 @@ ServerEvents.recipes(event => {
     event.shaped('industrialforegoing:machine_frame_simple', [
         'PNP',
         'CMC',
-        'ISI'
+        'TSI'
     ], {
         P: 'industrialforegoing:plastic',
         N: 'twilightforest:naga_scale',
         C: 'twilightforest:carminite',
         M: 'industrialforegoing:machine_frame_pity',
-        I: 'mekanism:ingot_steel',
-        S: 'mekanism:basic_control_circuit'
+        T: 'twilightforest:fiery_tears',
+        S: 'mekanism:basic_control_circuit',
+        I: 'mekanism:ingot_steel'
     })
 
     event.remove({ output: 'industrialforegoing:dissolution_chamber' })

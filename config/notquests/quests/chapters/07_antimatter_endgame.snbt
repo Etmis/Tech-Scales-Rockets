@@ -17,7 +17,7 @@
 				"&81. &7Build the &3Supercritical Phase Shifter (SPS)&7 and crystallize &dPellets of Antimatter&7.",
 				"&82. &7Awaken &4The Harbinger&7 with a Pellet of Antimatter to claim &4Witherite Ingots&7.",
 				"&83. &7Forge the &6Cosmic Alloy Smithing Template&7 & &dTri-Realm Alloy Singularity&7 to upgrade your Unobtainium tools into &6ATM Alloy Weapons & Tools&7!",
-				"&84. &7Cook &6The Allthemodium Apple&7 (5-minute God-Mode) and claim the &d17-Slot Infinite Tier Installer&7, &6Ore Laser Base&7 and &eAngel Ring&7!"
+				"&84. &7Cook &6The Allthemodium Apple&7 (5-minute God-Mode) and claim the &d17-Slot Infinite Tier Installer&7, &6Ore Laser Base&7, and the &dApotheosis Augmenting Table&7 (100% Mythic Affixes & Creative Flight)!"
 			],
 			x: 0.0, y: 0.0,
 			size: 1.5,
@@ -33,7 +33,7 @@
 			id: "P7Q0000000000001",
 			title: "&bHDPE Sheets & Polonium Supply",
 			description: [
-				"&7To feed the SPS Reactor, you need a massive stream of &bPolonium Gas&7 from your Orbital Station and &fHDPE Sheets&7 (&fmekanism:hdpe_sheet&7)!",
+				"&7To feed the SPS Reactor, you need a massive stream of &bPolonium Chemical&7 from your Orbital Station and &fHDPE Sheets&7 (&fmekanism:hdpe_sheet&7)!",
 				"",
 				"&7Infuse Substrate with Liquid Ethylene and Oxygen inside a PRC to produce &fHDPE Pellets&7, then enrich them into &fHDPE Sheets&7."
 			],
@@ -44,7 +44,7 @@
 				{ id: "P7T0000000000002", type: "item", item: "mekanism:pellet_polonium", count: 8 }
 			],
 			rewards: [
-				{ id: "P7R0000000000001", type: "item", item: "mekanism:hdpe_sheet", count: 16 },
+				{ id: "P7R0000000000001", type: "item", item: "mekanism:sps_casing", count: 4 },
 				{ id: "P7R0000000000002", type: "xp_levels", xp_levels: 4 }
 			]
 		},
@@ -52,11 +52,11 @@
 			id: "B88CB20A2435CAA9",
 			title: "&3Constructing the SPS Reactor",
 			description: [
-				"&7Finish fabricating all &360x SPS Casings&7 (cooled with Glacio's Calorite, Ice Shards, and Ice Dragonsteel), &33x SPS Ports&7, and &bSupercharged Coils&7!",
+				"&7Finish fabricating all &360x SPS Casings&7 (cooled with Calorite, Ice Shards, and Ice Dragonsteel), &33x SPS Ports&7, and &bSupercharged Coils&7!",
 				"",
 				"&eMultiblock Setup:",
 				"&8• &7Build the hollow 7x7x7 rounded cube frame (you can replace inner face casings with Structural Glass).",
-				"&8• &7Place 1 SPS Port for &bPolonium Gas&7 input, 1 SPS Port with a &bSupercharged Coil&7 inside pointing inward for massive FE input from your Fusion Reactor, and 1 SPS Port for &dAntimatter Gas&7 output!"
+				"&8• &7Place 1 SPS Port for &bPolonium&7 input, 1 SPS Port with a &bSupercharged Coil&7 inside pointing inward for massive FE input from your Fusion Reactor, and 1 SPS Port for &dAntimatter&7 output!"
 			],
 			x: 3.5, y: 0.0,
 			size: 1.45,
@@ -68,7 +68,8 @@
 				{ id: "3D0457A7DE775162", type: "item", item: "mekanism:supercharged_coil", count: 1 }
 			],
 			rewards: [
-				{ id: "FC36902679D5D1F1", type: "item", item: "mekanism:supercharged_coil" },
+				{ id: "FC36902679D5D1F1", type: "item", item: "mekanism_extras:cosmic_universal_cable", count: 8 },
+				{ id: "F7E1000000000001", type: "random", table_id: "mekanism_engineering" },
 				{ id: "1E24D7DACEEC396E", type: "xp_levels", xp_levels: 6 }
 			]
 		},
@@ -76,7 +77,7 @@
 			id: "P7Q0000000000002",
 			title: "&dThe Antimatter Crystallizer",
 			description: [
-				"&7Place a dedicated &eChemical Crystallizer&7 directly connected to your SPS Reactor's output port so every millibucket of &dAntimatter Gas&7 is solidified into &dPellets of Antimatter&7!"
+				"&7Place a dedicated &eChemical Crystallizer&7 directly connected to your SPS Reactor's output port so every millibucket of &dAntimatter Chemical&7 is solidified into &dPellets of Antimatter&7!"
 			],
 			x: 3.5, y: 2.5,
 			dependencies: ["B88CB20A2435CAA9"],
@@ -90,7 +91,7 @@
 			id: "2A953CFC07777816",
 			title: "&d&lSynthesizing Pellets of Antimatter!",
 			description: [
-				"&7Pump &bPolonium Gas&7 and hundreds of millions of FE from your Fusion Reactor into your SPS Reactor to produce &dAntimatter Gas&7, then pipe it into a &eChemical Crystallizer&7 to solidify it into &dPellets of Antimatter&7 (&fmekanism:pellet_antimatter&7)!",
+				"&7Pump &bPolonium&7 and hundreds of millions of FE from your Fusion Reactor into your SPS Reactor to produce &dAntimatter&7, then pipe it into a &eChemical Crystallizer&7 to solidify it into &dPellets of Antimatter&7 (&fmekanism:pellet_antimatter&7)!",
 				"",
 				"&eNote: &7Your very first Pellet of Antimatter won't go into a machine—it is the ignition key for the final boss of the modpack!"
 			],
@@ -100,7 +101,8 @@
 			dependencies: ["B88CB20A2435CAA9"],
 			tasks: [ { id: "F8E87DBB313391BE", type: "item", item: "mekanism:pellet_antimatter", count: 2 } ],
 			rewards: [
-				{ id: "1A3324DD36F0A41D", type: "item", item: "mekanism:pellet_antimatter" },
+				{ id: "1A3324DD36F0A41D", type: "random", table_id: "tier_7_endgame" },
+				{ id: "F7E1000000000002", type: "item", item: "minecraft:enchanted_golden_apple", count: 2 },
 				{
 					id: "6EA24D10BD5E1A1A",
 					type: "toast",
@@ -131,7 +133,7 @@
 			description: [
 				"&7Use your &2Explorer's Compass&7 in the Overworld to locate the subterranean &8Ancient Factory&7 where the mechanical war machine slumbers.",
 				"",
-				"&c&lImportant KubeJS Lock:",
+				"&c&lProgression Rule:",
 				"&7Standard activation using a Nether Star is &c&lCOMPLETELY BLOCKED&7! Only the annihilation energy of a &dPellet of Antimatter&7 can jump-start its core!"
 			],
 			x: 11.0, y: 0.0,
@@ -160,7 +162,8 @@
 				{ id: "BF957D16F0719EC7", type: "item", item: "cataclysm:witherite_ingot", count: 2 }
 			],
 			rewards: [
-				{ id: "1017599E2731CF56", type: "item", item: "cataclysm:witherite_ingot", count: 2 },
+				{ id: "1017599E2731CF56", type: "random", table_id: "tier_7_endgame" },
+				{ id: "F7E1000000000003", type: "item", item: "apotheosis:godforged_pearl", count: 3 },
 				{ id: "1A77DEB8BA6F6303", type: "toast", title: "The Harbinger Destroyed!", description: "The final boss has fallen!" },
 				{ id: "172C63C5AFB38DF8", type: "xp_levels", xp_levels: 10 }
 			]
@@ -190,12 +193,14 @@
 			description: [
 				"&7Your Unobtainium weapons and tools await one final, supra-divine evolution in the Smithing Table with 100% preservation of all enchantments, gems, and affixes! (&cNote: The Alloy Paxel is removed due to enchantment technical limits&7).",
 				"",
-				"&6&lStep 1 – Cosmic Alloy Smithing Template (On the Iridescent Altar):",
+				"&6&lStep 1 – Cosmic Alloy Smithing Template (On the Iridescent Crafting Altar):",
 				"&8• &dUnobtainium Upgrade Smithing Template",
 				"&8• &9Starmetal Ingot &7(Astral Sorcery)",
 				"&8• &cAll 3 Dragonsteels: &cFire&7, &9Lightning &7& &bIce Dragonsteel Ingots",
 				"&8• &6All 3 Planetary Metals: &6Desh&7, &5Ostrum &7& &4Calorite Ingots",
-				"&8• &4Witherite Ingot &7(The Harbinger)"
+				"&8• &4Witherite Ingot &7(The Harbinger) & &d4x Cataclysmic Flux &7(on Focus Relays)",
+				"",
+				"&eNote: &7Each Smithing Table upgrade consumes 1 template, so craft 4 templates total for your Sword, Pickaxe, Axe, and Shovel!"
 			],
 			x: 18.5, y: 2.5,
 			size: 1.45,
@@ -203,7 +208,9 @@
 			dependencies: ["B858B85E371FDBC4", "P7Q0000000000005"],
 			tasks: [ { id: "E0A1B2C3D4E5F612", type: "item", item: "kubejs:cosmic_alloy_smithing_template", count: 1 } ],
 			rewards: [
-				{ id: "E0A1B2C3D4E5F610", type: "item", item: "kubejs:cosmic_alloy_smithing_template", count: 3 },
+				{ id: "E0A1B2C3D4E5F610", type: "item", item: "allthemodium:allthemodium_ingot", count: 4 },
+				{ id: "F7E1000000000004", type: "item", item: "allthemodium:vibranium_ingot", count: 4 },
+				{ id: "F7E1000000000005", type: "item", item: "extendedae:entro_ingot", count: 2 },
 				{ id: "E0A1B2C3D4E5F611", type: "xp_levels", xp_levels: 8 }
 			]
 		},
@@ -230,7 +237,8 @@
 				{ id: "E0A1B2C3D4E5F618", type: "item", item: "kubejs:tri_realm_alloy_singularity", count: 1 }
 			],
 			rewards: [
-				{ id: "E0A1B2C3D4E5F613", type: "item", item: "kubejs:tri_realm_alloy_singularity" },
+				{ id: "E0A1B2C3D4E5F613", type: "random", table_id: "tier_7_endgame" },
+				{ id: "F7E1000000000006", type: "item", item: "allthemodium:unobtainium_ingot", count: 4 },
 				{ id: "E0A1B2C3D4E5F614", type: "xp_levels", xp_levels: 8 }
 			]
 		},
@@ -254,6 +262,8 @@
 				{ id: "E0A1B2C3D4E5F624", type: "item", item: "allthemodium:alloy_shovel", count: 1 }
 			],
 			rewards: [
+				{ id: "F7E1000000000007", type: "random", table_id: "tier_7_endgame" },
+				{ id: "F7E1000000000008", type: "item", item: "apotheosis:sigil_of_enhancement", count: 4 },
 				{
 					id: "E0A1B2C3D4E5F619",
 					type: "toast",
@@ -287,7 +297,8 @@
 				{ id: "7A33AC235CD9740B", type: "item", item: "ends_delight:dragon_leg_with_sauce", count: 1 }
 			],
 			rewards: [
-				{ id: "F30DE663625C5451", type: "item", item: "allthemodium:allthemodium_carrot" },
+				{ id: "F30DE663625C5451", type: "random", table_id: "delight_feast" },
+				{ id: "F7E1000000000009", type: "item", item: "minecraft:golden_carrot", count: 8 },
 				{ id: "624CA59E048CE08F", type: "xp_levels", xp_levels: 5 }
 			]
 		},
@@ -295,9 +306,9 @@
 			id: "P7Q0000000000009",
 			title: "&6Applied Delight: Automating God-Food",
 			description: [
-				"&7Encode the recipe for &6The Allthemodium Apple&7 into an AE2 Pattern and place it inside the Pattern Provider attached to your &6Farmer's Delight Cooking Pot (Applied Delight)&7!",
+				"&7Use your &6ME Cooking Pot&7 (&fapplieddelight:me_cooking_pot&7) or encode the recipe for &6The Allthemodium Apple&7 into an AE2 Pattern Provider attached to your &6Farmer's Delight Cooking Pot&7!",
 				"",
-				"&7Because you will need multiple Allthemodium Apples for the 17-Slot Infinite Installer, Angel Ring, and Backpack Infinity Upgrade, automating your Cooking Pot is the ultimate Masterchef flex!"
+				"&7Because you will need multiple Allthemodium Apples for the 17-Slot Infinite Tier Installer and boss battles, automating your Cooking Pot is the ultimate Masterchef flex!"
 			],
 			x: 14.5, y: -2.5,
 			dependencies: ["9E270D863A97E432", "B858B85E371FDBC4"],
@@ -306,7 +317,8 @@
 				{ id: "P7T0000000000016", type: "item", item: "allthemodium:unobtainium_block", count: 1 }
 			],
 			rewards: [
-				{ id: "P7R0000000000015", type: "item", item: "allthemodium:unobtainium_block" },
+				{ id: "P7R0000000000015", type: "item", item: "applieddelight:me_cooking_pot" },
+				{ id: "F7E1000000000010", type: "random", table_id: "ae2_logistics" },
 				{ id: "P7R0000000000016", type: "xp_levels", xp_levels: 5 }
 			]
 		},
@@ -316,7 +328,7 @@
 			description: [
 				"&7Place a &dFarmer's Delight Cooking Pot&7 over heat (or automate it via &eApplied Delight&7!).",
 				"",
-				"&6&lCustom KubeJS Cooking Pot Recipe:",
+				"&6&lPack Cooking Pot Recipe:",
 				"&8• &bBottom Container Slot: &61x The Allthemodium Carrot &7(&fallthemodium:allthemodium_carrot&7)",
 				"&8• &eSlot 1: &dUnobtainium Block &7(&fallthemodium:unobtainium_block&7)",
 				"&8• &eSlot 2: &4Witherite Ingot &7(&fcataclysm:witherite_ingot&7)",
@@ -326,7 +338,7 @@
 				"&8• &eSlot 6: &5Dragon Leg with Sauce &7(&fends_delight:dragon_leg_with_sauce&7)",
 				"",
 				"&a&l5-Minute God-Mode Buffs Upon Eating:",
-				"&7Grants &bResistance IV, Strength V, Absorption X (20 Golden Hearts), Speed III, Haste IV, Regeneration IV & Fire/Cryo Immunity&7 for 5 full minutes!"
+				"&7Grants &bResistance IV, Strength V, Absorption X (20 Golden Hearts), Speed III, Haste IV, Regeneration IV & Fire Resistance&7 for 5 full minutes!"
 			],
 			x: 18.5, y: 0.0,
 			size: 1.75,
@@ -334,7 +346,8 @@
 			dependencies: ["B858B85E371FDBC4", "9E270D863A97E432"],
 			tasks: [ { id: "29A69C2CD279C1B9", type: "item", item: "allthemodium:allthemodium_apple", count: 1 } ],
 			rewards: [
-				{ id: "B7E45661957ADE45", type: "item", item: "allthemodium:allthemodium_apple" },
+				{ id: "B7E45661957ADE45", type: "random", table_id: "delight_feast" },
+				{ id: "F7E1000000000011", type: "random", table_id: "tier_7_endgame" },
 				{
 					id: "62BCD62745BB9F1A",
 					type: "toast",
@@ -357,7 +370,8 @@
 				{ id: "P7T0000000000018", type: "item", item: "mekanism_extras:infinite_control_circuit", count: 1 }
 			],
 			rewards: [
-				{ id: "P7R0000000000017", type: "item", item: "mekanism_extras:alloy_spectrum", count: 2 },
+				{ id: "P7R0000000000017", type: "item", item: "cataclysm:witherite_ingot", count: 2 },
+				{ id: "F7E1000000000012", type: "random", table_id: "mekanism_engineering" },
 				{ id: "P7R0000000000018", type: "xp_levels", xp_levels: 6 }
 			]
 		},
@@ -365,8 +379,8 @@
 			id: "F3CDBC23E6CBB121",
 			title: "&d&l1. Mekanism: Extras – Infinite Tier (17 Slots!)",
 			description: [
-				"&7The absolute pinnacle of industrial engineering! Combine:",
-				"&8• &dCosmic Tier Installer",
+				"&7The absolute pinnacle of industrial engineering! Combine (with an empty center slot):",
+				"&8• &dInfinite Control Circuit",
 				"&8• &dPellet of Antimatter &7(&fmekanism:pellet_antimatter&7)",
 				"&8• &4Witherite Ingot &7(&fcataclysm:witherite_ingot&7)",
 				"&8• &6The Allthemodium Apple &7(&fallthemodium:allthemodium_apple&7)",
@@ -379,7 +393,8 @@
 			dependencies: ["p7_allthemodium_apple", "P7Q0000000000010"],
 			tasks: [ { id: "CEAC7E130789BD1E", type: "item", item: "mekanism_extras:infinite_tier_installer", count: 1 } ],
 			rewards: [
-				{ id: "5D568827EC3B6033", type: "item", item: "mekanism_extras:infinite_tier_installer", count: 3 },
+				{ id: "5D568827EC3B6033", type: "item", item: "mekanism_extras:infinite_universal_cable", count: 8 },
+				{ id: "F7E1000000000013", type: "item", item: "mekanism_extras:alloy_spectrum", count: 4 },
 				{ id: "131F201CA639AB0B", type: "xp_levels", xp_levels: 10 }
 			]
 		},
@@ -407,7 +422,9 @@
 			description: [
 				"&7Retire your old Digital Miner by fusing it with a &6Supreme Machine Frame&7, &fAstral Sorcery Glass Lenses&7 (&fastralsorcery:glass_lens&7), &dUnobtainium&7, &4Witherite Ingot&7, and &dAntimatter&7 to construct the &6Industrial Foregoing Ore Laser Base&7!",
 				"",
-				"&7Surround it with Laser Drills to generate every Overworld, Nether, Space (&6Desh, Ostrum, Calorite&7), and Divine (&6Allthemodium, Vibranium, Unobtainium&7) ore directly out of thin air!"
+				"&6&lLens Catalysts for Divine & Space Ores:",
+				"&8• &eYellow Lens: &6Allthemodium &8| &aLime Lens: &aVibranium &8| &dMagenta Lens: &dUnobtainium",
+				"&8• &6Orange Lens: &6Desh &8| &5Purple Lens: &5Ostrum &8| &cRed Lens: &4Calorite"
 			],
 			x: 23.0, y: -1.5,
 			size: 1.6,
@@ -421,23 +438,29 @@
 		},
 		{
 			id: "AC94E0223094726B",
-			title: "&e&l3. Creative Flight: The Angel Ring!",
+			title: "&d&l3. Apothic Godhood & Creative Flight: Augmenting Table!",
 			description: [
-				"&7Unite &dPellet of Antimatter&7, &6The Allthemodium Apple&7, &dUnobtainium&7, your faithful &bMekanism Jetpack&7, &4Witherite Ingot&7, and a &bCelestial Crystal&7 (Astral Sorcery) to forge the &eAngel Ring&7 (&fangelring:angel_ring&7)!",
+				"&7Unite &dPellets of Antimatter&7, &4Witherite Ingots&7, &dUnobtainium&7, &6Godforged Pearls&7, a &bCelestial Crystal&7 (Astral Sorcery), and your &6Full Reforging Table&7 to craft the &dAugmenting Table&7 (&fapotheosis:augmenting_table&7) and &dSigils of Enhancement&7!",
 				"",
-				"&7Equip it in your Curios Ring slot—gravity no longer applies to you!"
+				"&e&lPermanent Creative Flight (Apotheosis):",
+				"&7With &6Pinnacle&7 World Tier (`Ctrl + T`) active, use the Augmenting Table + Sigils of Enhancement to upgrade every Mythic affix on your &dUnobtainium Armor&7 and &6ATM Alloy Weapons&7 to &a100%&7—and deterministically reroll your chestplate for the Mythic &eCreative Flight&7 affix!"
 			],
 			x: 23.0, y: 1.5,
 			size: 1.6,
 			shape: "gear",
 			dependencies: ["p7_allthemodium_apple"],
-			tasks: [ { id: "9C20E3EC01CBC256", type: "item", item: "angelring:angel_ring", count: 1 } ],
+			tasks: [
+				{ id: "9C20E3EC01CBC256", type: "item", item: "apotheosis:augmenting_table", count: 1 },
+				{ id: "9C20E3EC01CBC257", type: "item", item: "apotheosis:sigil_of_enhancement", count: 4 }
+			],
 			rewards: [
+				{ id: "F7E1000000000014", type: "random", table_id: "apothic_arcana" },
+				{ id: "F7E1000000000015", type: "item", item: "apotheosis:godforged_pearl", count: 4 },
 				{
 					id: "6B6AAC9BFA185670",
 					type: "toast",
-					title: "Gravity Conquered!",
-					description: "You unlocked Creative Flight with the Angel Ring!"
+					title: "Apothic Godhood Achieved!",
+					description: "You unlocked the Augmenting Table & endgame Creative Flight!"
 				},
 				{ id: "4450925D9EFC17BC", type: "xp_levels", xp_levels: 10 }
 			]
@@ -449,7 +472,7 @@
 				"&6&lCongratulations!",
 				"&7You have conquered &6Tech, Scales & Rockets&7 from beginning to end!",
 				"",
-				"&7From extracting your first drops of Latex in Phase 0, to slaying the guardians of the Twilight Forest, performing Nether culinary rituals, braving the Deep Dark, forging Dragonsteel in the breath of Fire, Lightning, and Ice Dragons, colonizing the solar system and Glacio, defeating all 6 Cataclysmic Titans + The Harbinger, forging the divine ATM Alloy Arsenal, and cooking The Allthemodium Apple—&ayou have rewritten reality itself&7!",
+				"&7From extracting your first drops of Latex in Phase 0, to slaying the guardians of the Twilight Forest, conquering Nether Fortresses and the Deep Dark, forging Dragonsteel in the breath of Fire, Lightning, and Ice Dragons, colonizing the solar system and Glacio, defeating all 6 Cataclysmic Titans + The Harbinger, forging the divine ATM Alloy Arsenal, and cooking The Allthemodium Apple—&ayou have rewritten reality itself&7!",
 				"",
 				"&eThank you for playing!"
 			],
@@ -460,11 +483,12 @@
 				"F3CDBC23E6CBB121",
 				"9C0EAA7EE54A1404",
 				"AC94E0223094726B",
-				"B1BA73B8B5EE3289",
 				"p7_atm_alloy_weapons_tools"
 			],
 			tasks: [ { id: "623162B093006496", type: "checkmark" } ],
 			rewards: [
+				{ id: "F7E1000000000016", type: "random", table_id: "tier_7_endgame" },
+				{ id: "F7E1000000000017", type: "random", table_id: "apothic_arcana" },
 				{
 					id: "8562B5E0A03A8E09",
 					type: "toast",

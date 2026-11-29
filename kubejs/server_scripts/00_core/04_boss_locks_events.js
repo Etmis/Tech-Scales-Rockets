@@ -78,3 +78,58 @@ ItemEvents.foodEaten(event => {
         player.potionEffects.add('minecraft:fire_resistance', 6000, 0, false, true)  // Fire Immunity
     }
 })
+
+// ============================================================================
+// 4. ODSTRANĚNÍ ZAKÁZANÝCH ZBRANÍ Z MOB A BOSS DROPŮ (IAF & Cataclysm)
+// ============================================================================
+const bannedWeaponDropRegex = /^(cataclysm:(the_incinerator|tidal_claws|soul_render|the_annihilator|the_immolator|meat_shredder|laser_gatling|wither_assault_shoulder_weapon|void_assault_shoulder_weapon|void_forge|infernal_forge|ancient_spear|astrape|ceraunus|brontes|athame|khopesh|coral_spear|coral_bardiche|gauntlet_of_guard|gauntlet_of_bulwark|gauntlet_of_maelstrom|bulwark_of_the_flame|azure_sea_shield|cursed_bow|wrath_of_the_desert|black_steel_(sword|pickaxe|axe|shovel|hoe|targe))|iceandfire:(troll_weapon_.*|dread_.*_sword|lich_staff|phantasmal_blade|ghost_sword|tide_trident|stymphalian_bird_dagger|amphithere_macuahuitl))$/
+
+EntityEvents.drops(event => {
+    event.drops.removeIf(drop => bannedWeaponDropRegex.test(String(drop.item.id)))
+})
+
+// ============================================================================
+// 5. CHECKLIST #11: POJISTKA PROTI PŘEDČASNÝM VESMÍRNÝM KOVŮM V TRUHLÁCH STRUKTUR
+//    (Aplikuje se výhradně při prvním otevření čerstvé worldgen truhly s LootTable!)
+// ============================================================================
+BlockEvents.rightClicked(event => {
+    const { block, level, server } = event
+    if (!server || level.clientSide) return
+    const data = block.entityData
+    if (!data || !data.contains('LootTable')) return
+
+    const dim = String(level.dimension)
+    const pos = block.pos
+
+    server.scheduleInTicks(1, () => {
+        const openedBlock = level.getBlock(pos)
+        const inv = openedBlock ? openedBlock.inventory : null
+        if (!inv) return
+
+        const slotCount = typeof inv.getSlots === 'function' ? inv.getSlots() : inv.slots
+        for (let i = 0; i < slotCount; i++) {
+            let stack = inv.getStackInSlot(i)
+            if (!stack || stack.empty) continue
+            let id = String(stack.id)
+
+            // Před vesmírem: žádné vesmírné kovy v truhlách
+            if (dim === 'minecraft:overworld' || dim === 'minecraft:the_nether' || dim === 'twilightforest:twilight_forest' || dim === 'allthemodium:mining' || dim === 'allthemodium:the_other') {
+                if (/^ad_astra:.*(desh|ostrum|calorite).*/.test(id)) {
+                    inv.setStackInSlot(i, Item.of('mekanism:ingot_osmium', stack.count))
+                }
+            }
+            // Měsíc & Oběžná dráha Země/Měsíce (Tier 1): žádný Ostrum ani Calorite z dungeonů
+            else if (dim === 'ad_astra:moon' || dim === 'ad_astra:earth_orbit' || dim === 'ad_astra:moon_orbit') {
+                if (/^ad_astra:.*(ostrum|calorite).*/.test(id)) {
+                    inv.setStackInSlot(i, Item.of('ad_astra:desh_ingot', stack.count))
+                }
+            }
+            // Mars (Tier 2): žádný Calorite z dungeonů
+            else if (dim === 'ad_astra:mars' || dim === 'ad_astra:mars_orbit') {
+                if (/^ad_astra:.*calorite.*/.test(id)) {
+                    inv.setStackInSlot(i, Item.of('ad_astra:ostrum_ingot', stack.count))
+                }
+            }
+        }
+    })
+})

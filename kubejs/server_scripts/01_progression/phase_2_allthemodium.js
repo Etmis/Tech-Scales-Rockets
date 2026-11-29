@@ -2,29 +2,7 @@
 
 ServerEvents.recipes(event => {
     // ========================================================================
-    // 1. KULINÁŘSKÝ RITUÁL NA WITHER SKELETON LEBKY (My Nether's Delight)
-    // ========================================================================
-    const spicyNetherDishes = [
-        'mynethersdelight:spicy_hoglin_stew',
-        'mynethersdelight:spicy_skewer',
-        'mynethersdelight:spicy_noodle_soup',
-        'mynethersdelight:chilidog'
-    ]
-
-    event.shaped('minecraft:wither_skeleton_skull', [
-        ' B ',
-        'BCB',
-        'FMN'
-    ], {
-        B: 'minecraft:bone_block',
-        C: 'minecraft:coal_block',
-        F: 'twilightforest:fiery_blood',
-        M: Ingredient.of(spicyNetherDishes),
-        N: 'twilightforest:carminite'
-    }).id('kubejs:wither_skull_culinary_ritual')
-
-    // ========================================================================
-    // 2. ZÁMEK MINING DIMENZE (Teleport Pad na Astral Sorcery Luminance Altaru!)
+    // 1. ZÁMEK MINING DIMENZE (Teleport Pad na Astral Sorcery Resonating Crafting Table!)
     // ========================================================================
     event.remove({ output: 'allthemodium:teleport_pad' })
     event.custom({
@@ -82,7 +60,7 @@ ServerEvents.recipes(event => {
     }).id('kubejs:altar/teleport_pad_gated')
 
     // ========================================================================
-    // 3. ENERGETICKÝ SKOK (Gas-Burning Generator & Induction Matrix)
+    // 2. ENERGETICKÝ SKOK (Gas-Burning Generator & Induction Matrix)
     // ========================================================================
     event.remove({ output: 'mekanismgenerators:gas_burning_generator' })
     event.shaped('mekanismgenerators:gas_burning_generator', [
@@ -109,7 +87,7 @@ ServerEvents.recipes(event => {
     })
 
     // ========================================================================
-    // 4. AE2 QUANTUM RING, QUANTUM ENTANGLOPORTER, APPLIED MEKANISTICS & DELIGHT
+    // 3. AE2 QUANTUM RING, QUANTUM ENTANGLOPORTER, APPLIED MEKANISTICS & APPLIED DELIGHT
     // ========================================================================
     event.remove({ output: 'ae2:quantum_ring' })
     event.shaped('ae2:quantum_ring', [
@@ -160,8 +138,23 @@ ServerEvents.recipes(event => {
         A: 'allthemodium:allthemodium_nugget'
     })
 
+    // Applied Delight: ME Cooking Pot uzamčen do Fáze 2 za Starmetal & Allthemodium
+    event.remove({ output: 'applieddelight:me_cooking_pot' })
+    event.shaped('applieddelight:me_cooking_pot', [
+        'SAS',
+        'RCR',
+        'PEP'
+    ], {
+        S: 'astralsorcery:starmetal_ingot',
+        A: 'allthemodium:allthemodium_nugget',
+        R: 'ae2:wireless_receiver',
+        C: 'farmersdelight:cooking_pot',
+        P: 'industrialforegoing:plastic',
+        E: 'ae2:engineering_processor'
+    })
+
     // ========================================================================
-    // 5. FLUX NETWORKS (Bezdrátová distribuce energie - BEZ BATERIÍ!)
+    // 4. FLUX NETWORKS (Bezdrátová distribuce energie - BEZ BATERIÍ!)
     // ========================================================================
     event.remove({ output: 'fluxnetworks:flux_plug' })
     event.shaped('fluxnetworks:flux_plug', [

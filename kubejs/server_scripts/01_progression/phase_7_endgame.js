@@ -183,21 +183,4 @@ ServerEvents.recipes(event => {
         W: 'cataclysm:witherite_ingot',
         I: 'industrialforegoing:machine_frame_supreme'
     })
-
-    // ========================================================================
-    // 4. ANGEL RING 3
-    // ========================================================================
-    event.remove({ output: 'angelring:angel_ring' })
-    event.shaped('angelring:angel_ring', [
-        'UAU',
-        'PJP',
-        'CWC'
-    ], {
-        U: 'allthemodium:unobtainium_ingot',
-        A: 'allthemodium:allthemodium_apple',
-        P: 'mekanism:pellet_antimatter',
-        J: 'mekanism:jetpack',
-        C: 'astralsorcery:celestial_crystal',
-        W: 'cataclysm:witherite_ingot'
-    })
 })

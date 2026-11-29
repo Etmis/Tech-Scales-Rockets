@@ -5,9 +5,16 @@
 	rewards: [
 		{ item: "farmersdelight:hamburger", count: 4, weight: 10 },
 		{ item: "farmersdelight:steak_and_potatoes", count: 4, weight: 10 },
-		{ item: "farmersdelight:sweet_berry_cheesecake", count: 2, weight: 8 },
+		{ item: "farmersdelight:beef_stew", count: 4, weight: 9 },
+		{ item: "farmersdelight:sweet_berry_cheesecake", count: 2, weight: 7 },
 		{ item: "farmersdelight:glow_berry_custard", count: 4, weight: 8 },
-		{ item: "minecraft:golden_carrot", count: 8, weight: 8 },
-		{ item: "brewinandchewin:mead", count: 2, weight: 5 }
+		{ item: "brewinandchewin:mead", count: 2, weight: 6 },
+		{ item: "brewinandchewin:beer", count: 2, weight: 6 },
+		{ item: "corn_delight:grilled_corn", count: 6, weight: 9 },
+		{ item: "corn_delight:popcorn", count: 8, weight: 8 },
+		{ item: "mynethersdelight:spicy_hoglin_stew", count: 2, weight: 5 },
+		{ item: "oceansdelight:guardian_soup", count: 2, weight: 5 },
+		{ item: "farmerspizzeria:abyssal_marinara_pizza", count: 1, weight: 4 },
+		{ item: "minecraft:golden_carrot", count: 8, weight: 8 }
 	]
 }
