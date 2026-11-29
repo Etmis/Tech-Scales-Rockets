@@ -483,12 +483,13 @@
 		},
 		{
 			id: "apo_spawners_intro",
-			title: "&4Apothic Spawners: Silk Touch & Blacklist Rules",
+			title: "&4Apothic Spawners: Silk Touch, Chains & Blacklist",
 			description: [
 				"&7In this pack, Industrial Foregoing's &cMob Duplicator is removed&7—automated mob farming is the domain of &4Apothic Spawners&7!",
 				"",
-				"&6&lHow to Collect Spawners:",
-				"&7Mine any vanilla or dungeon Monster Spawner using a Pickaxe enchanted with &bSilk Touch&7!",
+				"&6&lHow to Collect Spawners & Chains:",
+				"&8• &bSilk Touch: &7Mine any Monster Spawner with Silk Touch to pick it up intact.",
+				"&8• &eTNT (Spawner Chains): &7Detonate unwanted dungeon spawners with TNT to obtain &eSpawner Chains&7, the core ingredient for crafting &6Apotheosis Spawner Runes&7!",
 				"",
 				"&c&lStrict Boss Blacklist Rule:",
 				"&7All bosses and minibosses from &2Twilight Forest&7, &6Ice and Fire&7, and &cL_Ender's Cataclysm&7 are blacklisted from &eCapturing&7 spawn eggs and &eMob Imprisonment Tools&7. Spawners are for regular mobs, Blaze Rods, Ender Pearls, Guardians (for Ocean's Delight), and Pink Slime fodder!"
@@ -521,102 +522,103 @@
 		},
 		{
 			id: "apo_spawner_modifiers",
-			title: "&eSpawner Speed & Count: Sugar, Clocks & Eyes",
+			title: "&eSpawner Chains, Base Runes & Tier Upgrades",
 			description: [
-				"&7Hold a modifier item in your main hand and right-click a placed Spawner! Hold &fNether Quartz&7 in your &eoff-hand&7 to &einvert&7 any modifier (for example, to slow spawns down or reduce caps). Press &eJEI Uses (U)&7 on a Spawner to inspect every stat!",
+				"&7In &6Apotheosis 8.9 (1.21.1)&7, spawners are upgraded with craftable &eSpawner Runes&7 instead of raw vanilla items! Hold a rune in your main hand and right-click a placed Spawner (or hold &fNether Quartz&7 in your &eoff-hand&7 to invert/remove any rune's effect).",
 				"",
-				"&6&l1.21.1 Speed & Capacity Modifiers:",
-				"&8• &fSugar: &7Decreases &aMin Spawn Delay&7 (faster minimum ticks).",
-				"&8• &eClock: &7Decreases &aMax Spawn Delay&7 (faster maximum ticks).",
-				"&8• &dFermented Spider Eye: &7Increases &aSpawn Count&7 per cycle.",
-				"&8• &6Ghast Tear: &7Increases &aMax Nearby Entities&7 cap."
+				"&6&lThe 4 Tiered Upgrade Runes:",
+				"&7Craft &eSpawner Runes&7 from &eSpawner Chains&7 + &bGem Dust&7 + &7Gem-Fused Slate&7, then climb the 4 upgrade tiers:",
+				"&81. &aFrontiersman's Spawner Upgrade Rune: &7Slightly improves delay, count, max entities, and range.",
+				"&82. &9Wayfarer's Spawner Upgrade Rune: &7Moderate speed, count, and capacity boost.",
+				"&83. &5Mountaineer's Spawner Upgrade Rune: &7Greatly improves all core spawner stats.",
+				"&84. &6Thundering Spawner Upgrade Rune: &7Brings a spawner to maximum speed, spawn count (16), entity cap (32), and range (48)!"
 			],
 			x: 8.0, y: 4.5,
 			dependencies: ["apo_spawners_intro", "apo_spawner_capturing"],
 			tasks: [
-				{ id: "APOT000000000042", type: "item", item: "minecraft:sugar", count: 16 },
-				{ id: "APOT000000000043", type: "item", item: "minecraft:clock", count: 4 },
-				{ id: "APOT000000000044", type: "item", item: "minecraft:fermented_spider_eye", count: 4 },
-				{ id: "APOT000000000045", type: "item", item: "minecraft:ghast_tear", count: 4 }
+				{ id: "APOT000000000042", type: "item", item: "apotheosis:spawner_chain", count: 4 },
+				{ id: "APOT000000000043", type: "item", item: "apotheosis:spawner_rune", count: 2 },
+				{ id: "APOT000000000044", type: "item", item: "apotheosis:frontier_spawner_upgrade_rune", count: 1 }
 			],
 			rewards: [
-				{ id: "APOR000000000051", type: "item", item: "minecraft:soul_lantern", count: 4 },
+				{ id: "APOR000000000051", type: "random", table_id: "apothic_arcana" },
 				{ id: "APOR000000000052", type: "xp_levels", xp_levels: 4 }
 			]
 		},
 		{
 			id: "apo_spawner_redstone_range",
-			title: "&cRedstone Control & Range Modifiers",
+			title: "&cUtility Runes: Control, Light & Range",
 			description: [
-				"&7Control when and where your Spawner operates:",
-				"&8• &cRedstone Comparator: &7Enables &cRedstone Control&7—toggle your Spawner on/off cleanly with a Lever or wireless Redstone!",
-				"&8• &bPrismarine Crystals: &7Increases &bPlayer Activation Range&7 (how close a player must be).",
-				"&8• &6Blaze Rod: &7Increases &6Spawn Range&7 (how far from the Spawner mobs can appear).",
+				"&7Craft these utility runes around a base &eSpawner Rune&7 to control when, where, and how safely your Spawner runs:",
 				"",
-				"&eTip: &7Hold &fNether Quartz&7 in your off-hand to shrink Spawn Range or invert any stat!"
+				"&6&lUtility Spawner Runes:",
+				"&8• &cRune of Control: &7Enables Redstone Control—toggle your Spawner on/off with a Lever or wireless Redstone.",
+				"&8• &bRune of Perpetual Twilight: &7Enables Ignore Light—mobs spawn regardless of light levels.",
+				"&8• &6Rune of Spawning Range: &7Increases the radius around the Spawner where mobs can materialize (hold off-hand &fQuartz&7 to shrink it back down)!"
 			],
 			x: 11.5, y: 4.5,
 			dependencies: ["apo_spawner_modifiers"],
 			tasks: [
-				{ id: "APOT000000000046", type: "item", item: "minecraft:comparator", count: 1 },
-				{ id: "APOT000000000047", type: "item", item: "minecraft:prismarine_crystals", count: 4 },
-				{ id: "APOT000000000048", type: "item", item: "minecraft:blaze_rod", count: 4 }
+				{ id: "APOT000000000046", type: "item", item: "apotheosis:redstone_control_spawner_rune", count: 1 },
+				{ id: "APOT000000000047", type: "item", item: "apotheosis:ignore_light_spawner_rune", count: 1 },
+				{ id: "APOT000000000048", type: "item", item: "apotheosis:spawn_range_spawner_rune", count: 1 }
 			],
 			rewards: [
 				{ id: "APOR000000000053", type: "item", item: "minecraft:redstone_block", count: 4 },
-				{ id: "APOR000000000054", type: "xp_levels", xp_levels: 3 }
+				{ id: "APOR000000000054", type: "item", item: "minecraft:quartz", count: 16 },
+				{ id: "APOR000000000055", type: "xp_levels", xp_levels: 3 }
 			]
 		},
 		{
 			id: "apo_spawner_traits",
-			title: "&dMob Trait Modifiers: Weakened, Silent & Youthful",
+			title: "&dMob Trait Runes: Debilitation, Silence & Youth",
 			description: [
-				"&7Customize the mobs themselves with 1.21.1 Apothic Spawners trait modifiers (and hold &fNether Quartz&7 in your off-hand to invert):",
+				"&7Customize the mobs spawned by your farm using Trait Runes (and hold &fNether Quartz&7 in your off-hand to invert any rune):",
 				"",
-				"&6&l1.21.1 Mob Trait Modifiers:",
-				"&8• &ePointed Dripstone: &7Sets &cInitial Health&7 (spawns mobs weakened to a fraction of max HP—ideal for 1-hit mob grinders!).",
-				"&8• &fAny Wool: &7Enables &fSilent&7 (spawned mobs make zero noise around your base!).",
-				"&8• &aTurtle Egg: &7Enables &aYouthful&7 (forces eligible mobs to spawn as babies!)."
+				"&6&lMob Trait Runes:",
+				"&8• &eRune of Debilitation: &7Reduces spawned mobs' initial health—ideal for effortless 1-hit mob grinders!",
+				"&8• &fRune of Silence: &7Mutes both the Spawner and all mobs it creates.",
+				"&8• &aRune of Youth: &7Forces eligible mobs to spawn as babies.",
+				"&8• &cRune of Immolation: &7Spawns mobs already set on fire."
 			],
 			x: 11.5, y: 6.75,
 			dependencies: ["apo_spawner_modifiers"],
 			optional: true,
 			tasks: [
-				{ id: "F21A4E7F46A43834", type: "item", item: "minecraft:pointed_dripstone", count: 1 },
-				{ id: "C2D7FB4BE3EAA1FD", type: "item", item_tag: "minecraft:wool", count: 1 },
-				{ id: "16C029F6693514D8", type: "item", item: "minecraft:turtle_egg", count: 1 }
+				{ id: "F21A4E7F46A43834", type: "item", item: "apotheosis:initial_health_spawner_rune", count: 1 },
+				{ id: "C2D7FB4BE3EAA1FD", type: "item", item: "apotheosis:silent_spawner_rune", count: 1 }
 			],
 			rewards: [
-				{ id: "59E4FC0BC72E4446", type: "item", item: "minecraft:quartz", count: 16 },
+				{ id: "59E4FC0BC72E4446", type: "random", table_id: "apothic_arcana" },
 				{ id: "740D48C63F59FFDF", type: "xp_levels", xp_levels: 3 }
 			]
 		},
 		{
 			id: "apo_spawner_endgame_modifiers",
-			title: "&5Max Spawner Upgrades: NoAI, Echoing & Conditions",
+			title: "&5Infused Spawner Runes: Stupor, Solitude, Echoes & Defiance",
 			description: [
-				"&7Make your Spawner completely autonomous, lag-free, and extra lucrative in 1.21.1:",
+				"&7Unlock &6Summit World Tier&7 (Phase 5) to infuse a &eSpawner Rune&7 into an &dInfused Spawner Rune&7 at &aEterna 70, Quanta 30, Arcana 50&7—the gateway to endgame automation:",
 				"",
-				"&6&l1.21.1 Endgame Spawner Modifiers:",
-				"&8• &bSoul Lantern: &7Enables &eIgnore Light&7 (spawns regardless of light level).",
-				"&8• &5Chorus Fruit: &7Enables &aNoAI&7 (mobs stand completely still with zero pathfinding lag).",
-				"&8• &fNether Star: &7Enables &bIgnore Players&7 (runs 24/7 with no nearby player—just keep the chunk loaded!).",
-				"&8• &dDragon Egg (Pack Override -> Vibranium): &7Normally grants &dIgnore Conditions&7; in this pack, &dIgnore Conditions&7 is upgraded to require a &aBlock of Vibranium&7 (main hand) + &cFire Dragon Summoning Crystal&7 (off-hand, not consumed) in Phase 3!",
-				"&8• &3Echo Shard: &7Enables &3Echoing&7 (spawned mobs roll extra loot drops!)."
+				"&6&lEndgame Infused Runes:",
+				"&8• &5Rune of Stupor: &7Grants &aNo AI&7 (mobs stand completely still with zero pathfinding lag).",
+				"&8• &bRune of Solitude: &7Grants &bIgnore Players&7 (runs 24/7 with no nearby player—just keep the chunk loaded!).",
+				"&8• &3Rune of Echoes: &7Grants &3Echoing&7 (spawned mobs roll additional copies of their loot table!).",
+				"&8• &dRune of Defiance (Pack Recipe): &7Grants &dIgnore Conditions&7! Forged in Phase 3+ using &aVibranium Ingots&7, a &bConduit&7, &cFire Dragon Summoning Crystals&7, &2Ender Pearls&7, and an &dInfused Spawner Rune&7."
 			],
 			x: 15.5, y: 4.5,
 			size: 1.35,
 			shape: "rsquare",
 			dependencies: ["apo_spawner_redstone_range"],
 			tasks: [
-				{ id: "APOT000000000049", type: "item", item: "minecraft:chorus_fruit", count: 1 },
-				{ id: "APOT000000000050", type: "item", item: "minecraft:soul_lantern", count: 1 },
-				{ id: "DA8154F886E030C7", type: "item", item: "minecraft:nether_star", count: 1 },
-				{ id: "APOT000000000051", type: "item", item: "minecraft:echo_shard", count: 1 }
+				{ id: "APOT000000000049", type: "item", item: "apotheosis:infused_spawner_rune", count: 1 },
+				{ id: "APOT000000000050", type: "item", item: "apotheosis:no_ai_spawner_rune", count: 1 },
+				{ id: "DA8154F886E030C7", type: "item", item: "apotheosis:ignore_players_spawner_rune", count: 1 },
+				{ id: "B47C8E2193F0A152", type: "item", item: "apotheosis:ignore_conditions_spawner_rune", count: 1 },
+				{ id: "APOT000000000051", type: "item", item: "apotheosis:echoing_spawner_rune", count: 1 }
 			],
 			rewards: [
-				{ id: "APOR000000000055", type: "random", table_id: "tier_3_draconic" },
-				{ id: "APOR000000000056", type: "xp_levels", xp_levels: 5 }
+				{ id: "APOR000000000056", type: "random", table_id: "tier_5_cataclysm" },
+				{ id: "9E6B12D48A7C3105", type: "xp_levels", xp_levels: 5 }
 			]
 		},
 		{

@@ -172,23 +172,18 @@ ServerEvents.recipes(event => {
     })
 
     // ========================================================================
-    // 6. APOTHIC SPAWNERS (Max Upgrade - Ignorování podmínek přes Vibranium)
+    // 6. APOTHEOSIS SPAWNER RUNES (Rune of Defiance - Ignorování podmínek)
     // ========================================================================
-    event.remove({ id: 'apothic_spawners:spawner_modifiers/ignore_conditions' })
-    event.custom({
-        type: 'apothic_spawners:spawner_modifier',
-        mainhand: {
-            item: 'allthemodium:vibranium_block'
-        },
-        offhand: {
-            item: 'iceandfire:summoning_crystal_fire'
-        },
-        consumes_offhand: false,
-        stat_changes: [
-            {
-                type: 'apothic_spawners:ignore_conditions',
-                value: true
-            }
-        ]
+    event.remove({ output: 'apotheosis:ignore_conditions_spawner_rune' })
+    event.shaped('apotheosis:ignore_conditions_spawner_rune', [
+        'VCV',
+        'SIS',
+        'EVE'
+    ], {
+        V: 'allthemodium:vibranium_ingot',
+        C: 'minecraft:conduit',
+        S: 'iceandfire:summoning_crystal_fire',
+        I: 'apotheosis:infused_spawner_rune',
+        E: 'minecraft:ender_pearl'
     })
 })

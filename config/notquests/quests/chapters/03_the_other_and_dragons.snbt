@@ -187,14 +187,14 @@
 			description: [
 				"&7Note that Industrial Foregoing's Mob Duplicator is &cremoved&7 in this modpack to protect &4Apothic Spawners&7!",
 				"",
-				"&7Mine a monster spawner using a &bSilk Touch&7 Pickaxe, swab a normal mob for its Spawn Egg, and upgrade the Spawner with sugar, clocks, fermented spider eyes, and Vibranium/draconic modifiers! (&cReminder: All bosses, minibosses, and Pigliches are blacklisted from Spawners!&7)"
+				"&7Mine a monster spawner using a &bSilk Touch&7 Pickaxe (or detonate unwanted spawners with TNT for &eSpawner Chains&7), capture a normal mob's Spawn Egg with &dCapturing&7, and upgrade the Spawner using &6Apotheosis Spawner Runes&7—including Vibranium + Fire Dragon Summoning Crystal for the &dRune of Defiance&7! (&cReminder: All bosses, minibosses, and Pigliches are blacklisted from Spawners!&7)"
 			],
 			x: 3.5, y: -7.25,
 			dependencies: ["C46719815C2DEF77"],
 			optional: true,
 			tasks: [ { id: "P3T0000000000009", type: "item", item: "minecraft:spawner", count: 1 } ],
 			rewards: [
-				{ id: "P3R0000000000009", type: "item", item: "minecraft:fermented_spider_eye", count: 4 },
+				{ id: "P3R0000000000009", type: "item", item: "apotheosis:spawner_chain", count: 4 },
 				{ id: "P3R0000000000010", type: "xp_levels", xp_levels: 3 }
 			]
 		},
