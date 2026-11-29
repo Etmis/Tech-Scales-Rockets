@@ -1045,6 +1045,46 @@
 				{ id: "F3E11820AE488266", type: "random", table_id: "tier_0_starter" },
 				{ id: "F9629EE798E00B15", type: "xp_levels", xp_levels: 5 }
 			]
+		},
+		{
+			id: "p0_building_gadget",
+			title: "&bRapid Construction: Building Gadget",
+			description: [
+				"&7Once you have &fIF Plastic&7 and &7Mekanism Steel&7, craft the &bBuilding Gadget&7 (&fbuildinggadgets2:gadget_building&7)!",
+				"",
+				"&7Use it to rapidly lay down factory floors, walls, and platforms without placing blocks one by one!"
+			],
+			x: 30.0, y: 2.5,
+			optional: true,
+			dependencies: ["p0_plastic"],
+			tasks: [ { id: "MP01T00000000001", type: "item", item: "buildinggadgets2:gadget_building", count: 1 } ],
+			rewards: [
+				{ id: "MP01R00000000001", type: "item", item: "industrialforegoing:plastic", count: 8 },
+				{ id: "MP01R00000000002", type: "xp_levels", xp_levels: 2 }
+			]
+		},
+		{
+			id: "p0_overworld_gateway",
+			title: "&aCombat Arena: Overworldian Nights Gateway",
+			description: [
+				"&7Need quick mob loot or XP before tackling the Twilight Forest? Craft a &aGate Pearl (Overworldian Nights)&7 from &bGateways To Eternity&7 and open a wave arena on flat ground!"
+			],
+			x: 10.0, y: 2.5,
+			optional: true,
+			dependencies: ["p0_iron_age"],
+			tasks: [
+				{
+					id: "MP02T00000000001",
+					type: "item",
+					item: { id: "gateways:gate_pearl", count: 1, components: { "gateways:gateway": "gateways:overworldian_nights" } },
+					count: 1
+				}
+			],
+			rewards: [
+				{ id: "MP02R00000000001", type: "item", item: "minecraft:ender_pearl", count: 4 },
+				{ id: "MP02R00000000002", type: "random", table_id: "tier_0_starter" },
+				{ id: "MP02R00000000003", type: "xp_levels", xp_levels: 2 }
+			]
 		}
 	]
 }

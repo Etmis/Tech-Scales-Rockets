@@ -785,6 +785,78 @@
 				{ id: "1918B71A12FF0904", type: "random", table_id: "tier_1_twilight" },
 				{ id: "BDF90D8E3485CF0A", type: "xp_levels", xp_levels: 5 }
 			]
+		},
+		{
+			id: "p1b_compact_machines",
+			title: "&3Pocket Dimensions: Compact Machines (Tiny & Small)",
+			description: [
+				"&7Combine your &bTeleportation Core&7 and &cCarminite&7 to craft the &3Personal Shrinking Device&7 and your first &3Compact Machines&7!",
+				"",
+				"&7Hide laggy generators, Ethylene loops, or Mob Slaughter Factories inside neat 3x3x3 (&6Tiny&7) or 5x5x5 (&7Small&7) pocket cubes!"
+			],
+			x: 9.0, y: -4.5,
+			optional: true,
+			dependencies: ["p1b_teleportation_core", "p1b_carminite"],
+			tasks: [
+				{ id: "MP04T00000000001", type: "item", item: "compactmachines:personal_shrinking_device", count: 1 },
+				{
+					id: "MP04T00000000002",
+					type: "item",
+					item: { id: "compactmachines:new_machine", count: 1, components: { "compactmachines:machine_color": "#C95B13", "compactmachines:room_template": "compactmachines:tiny" } },
+					count: 1
+				},
+				{
+					id: "MP04T00000000003",
+					type: "item",
+					item: { id: "compactmachines:new_machine", count: 1, components: { "compactmachines:machine_color": "#D4D2D2", "compactmachines:room_template": "compactmachines:small" } },
+					count: 1
+				}
+			],
+			rewards: [
+				{ id: "MP04R00000000001", type: "item", item: "compactmachines:wall", count: 32 },
+				{ id: "MP04R00000000002", type: "random", table_id: "tier_1_twilight" },
+				{ id: "MP04R00000000003", type: "xp_levels", xp_levels: 4 }
+			]
+		},
+		{
+			id: "p1b_copy_paste_gadget",
+			title: "&2Blueprints at Scale: Copy-Paste Gadget",
+			description: [
+				"&7Upgrade your construction toolkit with &cCarminite&7 to craft the &2Copy-Paste Gadget&7—copy entire machine rooms or decorative halls and paste them in one click!"
+			],
+			x: 18.0, y: -2.5,
+			optional: true,
+			dependencies: ["p1b_carminite"],
+			tasks: [ { id: "MP05T00000000001", type: "item", item: "buildinggadgets2:gadget_copy_paste", count: 1 } ],
+			rewards: [
+				{ id: "MP05R00000000001", type: "random", table_id: "tier_1_twilight" },
+				{ id: "MP05R00000000002", type: "xp_levels", xp_levels: 3 }
+			]
+		},
+		{
+			id: "p1b_twilight_gateway",
+			title: "&2Custom Arena: Twilight Labyrinth Trial",
+			description: [
+				"&7Craft the pack-exclusive &2Twilight Labyrinth Trial&7 Gate Pearl (&aNaga Scales + Carminite + Steel + Eye of Ender&7)!",
+				"",
+				"&7Defeat 4 waves of Twilight mobs for &cRaw Tomahawk Smeaks&7, &cCarminite&7, and &cRed Hearts&7!"
+			],
+			x: 12.0, y: -2.5,
+			optional: true,
+			dependencies: ["p1b_carminite"],
+			tasks: [
+				{
+					id: "MP06T00000000001",
+					type: "item",
+					item: { id: "gateways:gate_pearl", count: 1, components: { "gateways:gateway": "gateways:twilight_gauntlet" } },
+					count: 1
+				}
+			],
+			rewards: [
+				{ id: "MP06R00000000001", type: "item", item: "twilightdelight:raw_tomahawk_smeak", count: 2 },
+				{ id: "MP06R00000000002", type: "random", table_id: "tier_1_twilight" },
+				{ id: "MP06R00000000003", type: "xp_levels", xp_levels: 4 }
+			]
 		}
 	]
 }

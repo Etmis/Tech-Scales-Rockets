@@ -790,6 +790,26 @@
 				{ id: "4ABA53037A95ED72", type: "random", table_id: "tier_1_twilight" },
 				{ id: "5EB0A5C13F9D1949", type: "xp_levels", xp_levels: 3 }
 			]
+		},
+		{
+			id: "p1a_exchanging_gadget",
+			title: "&aExchanging Gadget & Template Manager",
+			description: [
+				"&7Use &aNaga Scales&7, &7Steel&7, and &fIF Plastic&7 to craft the &aExchanging Gadget&7 and &eTemplate Manager&7!",
+				"",
+				"&7Swap floor and wall materials effortlessly in-world (protected ores & boss altars are safely blacklisted)."
+			],
+			x: 6.0, y: -2.0,
+			optional: true,
+			dependencies: ["p1a_slay_naga"],
+			tasks: [
+				{ id: "MP03T00000000001", type: "item", item: "buildinggadgets2:gadget_exchanging", count: 1 },
+				{ id: "MP03T00000000002", type: "item", item: "buildinggadgets2:template_manager", count: 1 }
+			],
+			rewards: [
+				{ id: "MP03R00000000001", type: "item", item: "minecraft:paper", count: 16 },
+				{ id: "MP03R00000000002", type: "xp_levels", xp_levels: 3 }
+			]
 		}
 	]
 }

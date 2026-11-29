@@ -607,6 +607,69 @@
 				},
 				{ id: "44BD4386FCFD84F5", type: "xp_levels", xp_levels: 10 }
 			]
+		},
+		{
+			id: "p6_quantum_computer",
+			title: "&5&lAdvanced AE: Quantum Computer & Crafter!",
+			description: [
+				"&7Pair your ExtendedAE Assembler Matrix with the ultimate crafting brain: the &5Advanced AE Quantum Computer&7 (powered by &bAE2 Crafting Optimizer&7 for massive parallel throughput)!",
+				"",
+				"&7Construct a hollow cube (up to 7x7x7) out of &5Quantum Computer Structural Glass&7 enclosing a &5Quantum Computer Core&7 (Unobtainium + Ignitium + Void Core), Quantum Accelerators & 128M/256M Storage—plus a &5Quantum Crafter&7 (&bCursium&7) for passive stock crafting!"
+			],
+			x: 12.5, y: -7.2,
+			size: 1.4,
+			shape: "gear",
+			dependencies: ["18BB8A8FE320C499", "p6_unobtainium_fusion"],
+			tasks: [
+				{ id: "MP18T00000000001", type: "item", item: "advanced_ae:quantum_structure", count: 12 },
+				{ id: "MP18T00000000002", type: "item", item: "advanced_ae:quantum_core", count: 1 },
+				{ id: "MP18T00000000003", type: "item", item: "advanced_ae:quantum_crafter", count: 1 }
+			],
+			rewards: [
+				{ id: "MP18R00000000001", type: "item", item: "advanced_ae:quantum_structure", count: 16 },
+				{ id: "MP18R00000000002", type: "random", table_id: "tier_5_cataclysm" },
+				{ id: "MP18R00000000003", type: "xp_levels", xp_levels: 8 }
+			]
+		},
+		{
+			id: "p6_mega_64m",
+			title: "&dMEGA Cells: 64M Endgame Storage",
+			description: [
+				"&7Fuse &dUnobtainium Ingots&7 and &4Calorite Plates&7 with 16M Components to craft &d64M (and 256M) MEGA Storage Cells&7!"
+			],
+			x: 15.0, y: -7.2,
+			optional: true,
+			dependencies: ["p6_unobtainium_fusion"],
+			tasks: [
+				{ id: "MP19T00000000001", type: "item", item: "megacells:cell_component_64m", count: 1 },
+				{ id: "MP19T00000000002", type: "item", item: "megacells:item_storage_cell_64m", count: 1 }
+			],
+			rewards: [
+				{ id: "MP19R00000000001", type: "random", table_id: "ae2_logistics" },
+				{ id: "MP19R00000000002", type: "xp_levels", xp_levels: 6 }
+			]
+		},
+		{
+			id: "p6_compact_soaryn",
+			title: "&5Compact Machines: Soaryn Megabase (45x45x45)",
+			description: [
+				"&7Infuse your pocket technology with &dUnobtainium&7 to forge the legendary &5Soaryn Compact Machine (45x45x45)&7—an entire pocket megabase in one block!"
+			],
+			x: 12.5, y: -2.5,
+			optional: true,
+			dependencies: ["p6_unobtainium_fusion"],
+			tasks: [
+				{
+					id: "MP20T00000000001",
+					type: "item",
+					item: { id: "compactmachines:new_machine", count: 1, components: { "compactmachines:machine_color": "#7B2FBE", "compactmachines:room_template": "compactmachines:soaryn" } },
+					count: 1
+				}
+			],
+			rewards: [
+				{ id: "MP20R00000000001", type: "random", table_id: "tier_5_cataclysm" },
+				{ id: "MP20R00000000002", type: "xp_levels", xp_levels: 8 }
+			]
 		}
 	]
 }

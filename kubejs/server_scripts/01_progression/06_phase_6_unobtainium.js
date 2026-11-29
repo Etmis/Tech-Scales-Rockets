@@ -1,45 +1,6 @@
-// kubejs/server_scripts/01_progression/phase_6_unobtainium.js
+// kubejs/server_scripts/01_progression/06_phase_6_unobtainium.js
 
 ServerEvents.recipes(event => {
-    // ========================================================================
-    // 0. ZÁKAZ IF ORE WASHING A MEKANISM 2x-5x LINEK PRO RAW UNOBTAINIUM & BLOCK
-    // ========================================================================
-    const protectedUnobtainiumInputs = [
-        'allthemodium:raw_unobtainium',
-        'allthemodium:raw_unobtainium_block',
-        'allthemodium:unobtainium_ore',
-        'allthemodium:unobtainium_slate_ore'
-    ]
-
-    // 1. Smazání podle vstupu a typu stroje (Mekanism + Industrial Foregoing)
-    protectedUnobtainiumInputs.forEach(item => {
-        event.remove({ type: 'mekanism:purifying', input: item })
-        event.remove({ type: 'mekanism:injecting', input: item })
-        event.remove({ type: 'mekanism:dissolution', input: item })
-        event.remove({ type: 'mekanism:enriching', input: item })
-        event.remove({ type: 'mekanism:crushing', input: item })
-        event.remove({ type: 'minecraft:smelting', input: item })
-        event.remove({ type: 'minecraft:blasting', input: item })
-        event.remove({ type: 'industrialforegoing:washing_factory', input: item })
-    })
-
-    // 2. Smazání všech receptů, které produkují Unobtainium Clump, Shard, Dirty Dust, Crystal nebo Raw Ore Meat
-    const bannedUnobtainiumIntermediates = [
-        'allthemodium:unobtainium_clump',
-        'allthemodium:unobtainium_shard',
-        'allthemodium:dirty_unobtainium_dust',
-        'allthemodium:unobtainium_crystal',
-        'allthemodium:unobtainium_dust'
-    ]
-    bannedUnobtainiumIntermediates.forEach(intermediate => {
-        event.remove({ output: intermediate })
-    })
-
-    // 3. Pojistka přes ID receptů (Allthemodium + Mekanism + IF)
-    event.remove({ id: /allthemodium:.*unobtainium.*(purif|inject|dissol|enrich|crush|smelt|blast|clump|shard|crystal|slurry|washing)/ })
-    event.remove({ id: /mekanism:processing\/unobtainium\/.*/ })
-    event.remove({ id: /industrialforegoing:.*unobtainium.*/ })
-
     // ========================================================================
     // 1. VÝROBA CATACLYSMIC FLUX A FÚZE UNOBTAINIA V COMBINERU (Poměr 1:3)
     // ========================================================================

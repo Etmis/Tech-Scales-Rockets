@@ -1,0 +1,188 @@
+{
+  "type": "gateways:normal",
+  "size": "medium",
+  "color": "#2E8B57",
+  "waves": [
+    {
+      "max_wave_time": 1000,
+      "setup_time": 100,
+      "entities": [
+        {
+          "type": "gateways:standard",
+          "count": 4,
+          "entity": "twilightforest:redcap"
+        },
+        {
+          "type": "gateways:standard",
+          "count": 3,
+          "entity": "twilightforest:skeleton_druid"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:entity_loot",
+          "entity": "twilightforest:redcap",
+          "rolls": 6
+        },
+        {
+          "type": "gateways:entity_loot",
+          "entity": "twilightforest:skeleton_druid",
+          "rolls": 6
+        }
+      ]
+    },
+    {
+      "max_wave_time": 1000,
+      "setup_time": 120,
+      "entities": [
+        {
+          "type": "gateways:standard",
+          "count": 4,
+          "entity": "twilightforest:minotaur"
+        },
+        {
+          "type": "gateways:standard",
+          "count": 3,
+          "entity": "twilightforest:death_tome"
+        }
+      ],
+      "modifiers": [
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.max_health",
+          "operation": "add_multiplied_total",
+          "value": 0.15
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.attack_damage",
+          "operation": "add_multiplied_total",
+          "value": 0.10
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:entity_loot",
+          "entity": "twilightforest:minotaur",
+          "rolls": 8
+        },
+        {
+          "type": "gateways:entity_loot",
+          "entity": "twilightforest:death_tome",
+          "rolls": 6
+        }
+      ]
+    },
+    {
+      "max_wave_time": 1200,
+      "setup_time": 140,
+      "entities": [
+        {
+          "type": "gateways:standard",
+          "count": 4,
+          "entity": "twilightforest:minotaur"
+        },
+        {
+          "type": "gateways:standard",
+          "count": 3,
+          "entity": "twilightforest:carminite_golem"
+        },
+        {
+          "type": "gateways:standard",
+          "count": 3,
+          "entity": "twilightforest:redcap_sapper"
+        }
+      ],
+      "modifiers": [
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.max_health",
+          "operation": "add_multiplied_total",
+          "value": 0.25
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.attack_damage",
+          "operation": "add_multiplied_total",
+          "value": 0.15
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:entity_loot",
+          "entity": "twilightforest:minotaur",
+          "rolls": 10
+        }
+      ]
+    },
+    {
+      "max_wave_time": 1400,
+      "setup_time": 160,
+      "entities": [
+        {
+          "type": "gateways:standard",
+          "count": 5,
+          "entity": "twilightforest:minotaur"
+        },
+        {
+          "type": "gateways:standard",
+          "count": 4,
+          "entity": "twilightforest:carminite_golem"
+        },
+        {
+          "type": "gateways:standard",
+          "count": 4,
+          "entity": "twilightforest:skeleton_druid"
+        }
+      ],
+      "modifiers": [
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.max_health",
+          "operation": "add_multiplied_total",
+          "value": 0.35
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.attack_damage",
+          "operation": "add_multiplied_total",
+          "value": 0.20
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:entity_loot",
+          "entity": "twilightforest:minotaur",
+          "rolls": 12
+        }
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "type": "gateways:stack",
+      "stack": {
+        "id": "twilightdelight:raw_tomahawk_smeak",
+        "count": 4
+      }
+    },
+    {
+      "type": "gateways:stack",
+      "stack": {
+        "id": "twilightforest:carminite",
+        "count": 8
+      }
+    },
+    {
+      "type": "gateways:stack",
+      "stack": {
+        "id": "bhc:red_heart",
+        "count": 4
+      }
+    },
+    {
+      "type": "gateways:experience",
+      "experience": 500
+    }
+  ]
+}

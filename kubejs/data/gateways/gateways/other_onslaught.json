@@ -1,0 +1,204 @@
+{
+  "type": "gateways:normal",
+  "size": "large",
+  "color": "#FF8C00",
+  "waves": [
+    {
+      "max_wave_time": 1200,
+      "setup_time": 100,
+      "entities": [
+        {
+          "type": "gateways:standard",
+          "count": 5,
+          "entity": "minecraft:wither_skeleton"
+        },
+        {
+          "type": "gateways:standard",
+          "count": 4,
+          "entity": "minecraft:blaze"
+        }
+      ],
+      "modifiers": [
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.max_health",
+          "operation": "add_multiplied_total",
+          "value": 0.30
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.attack_damage",
+          "operation": "add_multiplied_total",
+          "value": 0.20
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:entity_loot",
+          "entity": "minecraft:wither_skeleton",
+          "rolls": 10
+        }
+      ]
+    },
+    {
+      "max_wave_time": 1200,
+      "setup_time": 120,
+      "entities": [
+        {
+          "type": "gateways:standard",
+          "count": 5,
+          "entity": "minecraft:piglin_brute"
+        },
+        {
+          "type": "gateways:standard",
+          "count": 4,
+          "entity": "minecraft:evoker"
+        }
+      ],
+      "modifiers": [
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.max_health",
+          "operation": "add_multiplied_total",
+          "value": 0.50
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.attack_damage",
+          "operation": "add_multiplied_total",
+          "value": 0.30
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:entity_loot",
+          "entity": "minecraft:evoker",
+          "rolls": 8
+        }
+      ]
+    },
+    {
+      "max_wave_time": 1400,
+      "setup_time": 140,
+      "entities": [
+        {
+          "type": "gateways:standard",
+          "count": 6,
+          "entity": "minecraft:wither_skeleton"
+        },
+        {
+          "type": "gateways:standard",
+          "count": 5,
+          "entity": "minecraft:blaze"
+        },
+        {
+          "type": "gateways:standard",
+          "count": 4,
+          "entity": "minecraft:piglin_brute"
+        }
+      ],
+      "modifiers": [
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.max_health",
+          "operation": "add_multiplied_total",
+          "value": 0.75
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.attack_damage",
+          "operation": "add_multiplied_total",
+          "value": 0.40
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:entity_loot",
+          "entity": "minecraft:wither_skeleton",
+          "rolls": 15
+        },
+        {
+          "type": "gateways:entity_loot",
+          "entity": "minecraft:blaze",
+          "rolls": 15
+        }
+      ]
+    },
+    {
+      "max_wave_time": 1600,
+      "setup_time": 160,
+      "entities": [
+        {
+          "type": "gateways:standard",
+          "count": 6,
+          "entity": "minecraft:wither_skeleton"
+        },
+        {
+          "type": "gateways:standard",
+          "count": 5,
+          "entity": "minecraft:piglin_brute"
+        },
+        {
+          "type": "gateways:standard",
+          "count": 5,
+          "entity": "minecraft:evoker"
+        }
+      ],
+      "modifiers": [
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.max_health",
+          "operation": "add_multiplied_total",
+          "value": 1.00
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.attack_damage",
+          "operation": "add_multiplied_total",
+          "value": 0.50
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:entity_loot",
+          "entity": "minecraft:wither_skeleton",
+          "rolls": 20
+        }
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "type": "gateways:stack",
+      "stack": {
+        "id": "iceandfire:dragonbone",
+        "count": 12
+      }
+    },
+    {
+      "type": "gateways:stack",
+      "stack": {
+        "id": "minecraft:wither_skeleton_skull",
+        "count": 3
+      }
+    },
+    {
+      "type": "gateways:stack",
+      "stack": {
+        "id": "bhc:yellow_heart",
+        "count": 4
+      }
+    },
+    {
+      "type": "gateways:stack",
+      "stack": {
+        "id": "apotheosis:gem_dust",
+        "count": 16
+      }
+    },
+    {
+      "type": "gateways:experience",
+      "experience": 1500
+    }
+  ]
+}

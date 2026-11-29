@@ -1,22 +1,6 @@
-// kubejs/server_scripts/01_progression/phase_4_ad_astra.js
+// kubejs/server_scripts/01_progression/04_phase_4_ad_astra.js
 
 ServerEvents.recipes(event => {
-    // ========================================================================
-    // 0. OPRAVA VAROVÁNÍ Z LOGU (Rozbité recepty z módů s prázdnými ingrediencemi)
-    // ========================================================================
-    const brokenModRecipes = [
-        'allthemodium:unobtainium_dust_from_ore_crushing',
-        'allthemodium:vibranium_dust_from_ore_crushing',
-        'allthemodium:allthemodium_dust_from_ore_crushing',
-        'allthemodium:ancient_chiseled_stone_bricks_from_crushing',
-        'allthemodium:ancient_cracked_stone_bricks_from_crushing',
-        'storagedrawers:personal_key_cofh',
-        'apotheosis:book'
-    ]
-    brokenModRecipes.forEach(recipeId => {
-        event.remove({ id: recipeId })
-    })
-
     // ========================================================================
     // 1. INDUSTRIAL FOREGOING - 4. STUPEŇ (Wither Milking & Supreme Frame)
     // ========================================================================

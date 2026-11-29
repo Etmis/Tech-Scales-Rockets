@@ -654,6 +654,79 @@
 				{ id: "919E61D6023F61F0", type: "random", table_id: "tier_3_draconic" },
 				{ id: "C94018C527785347", type: "xp_levels", xp_levels: 5 }
 			]
+		},
+		{
+			id: "p3_mega_cells",
+			title: "&eMEGA Cells: Accumulation Press & 1M Storage",
+			description: [
+				"&7With &aVibranium&7, &9Starmetal&7, and an &dAE2 Singularity&7, forge the &eInscriber Accumulation Press&7!",
+				"",
+				"&7Transform Iron, Copper, and Osmium with Sky Stone in Lava to make &7Sky Steel / Bronze / Osmium&7, and craft &e1M–16M MEGA Storage Cells&7 & &eMEGA Crafting Units&7!"
+			],
+			x: 9.5, y: -6.5,
+			dependencies: ["463145D09E4580BA", "p3_mine_vibranium"],
+			tasks: [
+				{ id: "MP11T00000000001", type: "item", item: "megacells:accumulation_processor_press", count: 1 },
+				{ id: "MP11T00000000002", type: "item", item: "megacells:item_storage_cell_1m", count: 1 }
+			],
+			rewards: [
+				{ id: "MP11R00000000001", type: "item", item: "megacells:sky_steel_ingot", count: 8 },
+				{ id: "MP11R00000000002", type: "random", table_id: "ae2_logistics" },
+				{ id: "MP11R00000000003", type: "xp_levels", xp_levels: 5 }
+			]
+		},
+		{
+			id: "p3_compact_farming_giant",
+			title: "&aCompact Machines: Farming (21x11) & Giant (11x11)",
+			description: [
+				"&7Catalyze a grass-floored &aFarming Compact Machine&7 with a &aHydroponic Bed&7, or upgrade to a &bGiant (11x11x11)&7 room with &aVibranium&7!"
+			],
+			x: 11.5, y: 8.0,
+			optional: true,
+			dependencies: ["3EA26FBD1D7F0CAD", "p3_mine_vibranium"],
+			tasks: [
+				{
+					id: "MP12T00000000001",
+					type: "item",
+					item: { id: "compactmachines:new_machine", count: 1, components: { "compactmachines:machine_color": "#00FF00", "compactmachines:room_template": "compactmachines:farming" } },
+					count: 1
+				},
+				{
+					id: "MP12T00000000002",
+					type: "item",
+					item: { id: "compactmachines:new_machine", count: 1, components: { "compactmachines:machine_color": "#43D6CD", "compactmachines:room_template": "compactmachines:giant" } },
+					count: 1
+				}
+			],
+			rewards: [
+				{ id: "MP12R00000000001", type: "random", table_id: "tier_3_draconic" },
+				{ id: "MP12R00000000002", type: "xp_levels", xp_levels: 5 }
+			]
+		},
+		{
+			id: "p3_other_gateway",
+			title: "&6Custom Arena: The Other Onslaught",
+			description: [
+				"&7Craft the pack-exclusive &6The Other Onslaught&7 Gate Pearl (&6Allthemodium + Dragon Bones + Ancient Stone + Eye of Ender&7)!",
+				"",
+				"&7Clear 4 fierce waves for &fDragon Bones&7, &8Wither Skeleton Skulls&7, &eYellow Hearts&7, and &dApotheosis Gem Dust&7!"
+			],
+			x: 14.5, y: -2.2,
+			optional: true,
+			dependencies: ["p3_mine_vibranium"],
+			tasks: [
+				{
+					id: "MP13T00000000001",
+					type: "item",
+					item: { id: "gateways:gate_pearl", count: 1, components: { "gateways:gateway": "gateways:other_onslaught" } },
+					count: 1
+				}
+			],
+			rewards: [
+				{ id: "MP13R00000000001", type: "item", item: "apotheosis:gem_dust", count: 8 },
+				{ id: "MP13R00000000002", type: "random", table_id: "tier_3_draconic" },
+				{ id: "MP13R00000000003", type: "xp_levels", xp_levels: 6 }
+			]
 		}
 	]
 }

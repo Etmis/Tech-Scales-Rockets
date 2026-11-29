@@ -1,4 +1,4 @@
-// kubejs/server_scripts/00_core/04_boss_locks_events.js
+// kubejs/server_scripts/00_core/05_boss_locks_and_events.js
 
 // ============================================================================
 // 1. THE HARBINGER LOCK (Requires Pellet of Antimatter instead of Nether Star)
@@ -132,4 +132,57 @@ BlockEvents.rightClicked(event => {
             }
         }
     })
+})
+
+// ============================================================================
+// 6. CATACLYSM BOSS LOCKS (Vlna 5A/5B: Ignited Revenant, Maledictus, Monstrosity)
+// ============================================================================
+EntityEvents.drops('cataclysm:ignited_revenant', event => {
+    event.drops.removeIf(drop => drop.item.id === 'cataclysm:burning_ashes')
+})
+
+BlockEvents.rightClicked('cataclysm:cursed_tombstone', event => {
+    const { player, item } = event
+    if (item.id !== 'iceandfire:dragonsteel_ice_ingot') {
+        player.tell('§bThe frozen tomb of Maledictus remains sealed! Right-click the tombstone with an Ice Dragonsteel Ingot (from Glacio) to break the seal.')
+        event.cancel()
+    } else {
+        item.count--
+        player.tell('§bThe glacial seal shatters under the power of Ice Dragonsteel! Maledictus rises!')
+    }
+})
+
+EntityEvents.spawned('cataclysm:netherite_monstrosity', event => {
+    const { entity } = event
+    if (!entity.persistentData.getBoolean('UnlockedByOstrum')) {
+        entity.mergeNbt('{NoAI: 1b, Invulnerable: 1b}')
+    }
+})
+
+ItemEvents.entityInteracted(event => {
+    const { player, target, item, level } = event
+    if (target.type === 'cataclysm:netherite_monstrosity' && !target.persistentData.getBoolean('UnlockedByOstrum')) {
+        if (item.id === 'ad_astra:ostrum_plate') {
+            item.count--
+            target.persistentData.putBoolean('UnlockedByOstrum', true)
+            target.mergeNbt('{NoAI: 0b, Invulnerable: 0b}')
+            level.playSound(null, target.x, target.y, target.z, 'minecraft:entity.iron_golem.repair', 'hostile', 1.5, 0.5)
+            player.tell('§6The forge awakens! The Netherite Monstrosity absorbed the Ostrum Plate and roars to life!')
+            event.cancel()
+        } else {
+            player.tell('§cThe Netherite Monstrosity is dormant. Right-click it with an Ostrum Plate (from Mars) to ignite its core!')
+            event.cancel()
+        }
+    }
+})
+
+// ============================================================================
+// 7. TWILIGHT FOREST: OPRAVA DROPŮ PRO MEEF STROGANOFF (Minotaur -> Tomahawk Smeak)
+// ============================================================================
+EntityEvents.death('twilightforest:minotaur', event => {
+    let killer = event.source.player
+    let hasKnife = killer && killer.mainHandItem.hasTag('c:tools/knives')
+    if (hasKnife || Math.random() < 0.4) {
+        event.entity.block.popItem('twilightdelight:raw_tomahawk_smeak')
+    }
 })

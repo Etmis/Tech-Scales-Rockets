@@ -1,4 +1,4 @@
-// kubejs/server_scripts/02_systems/mekanism_tiers_cycle.js
+// kubejs/server_scripts/02_systems/01_mekanism_factory_tiers.js
 
 ServerEvents.recipes(event => {
     // 1. Všech 9 typů továren a jejich výchozí 1-slotové stroje z Fáze 0

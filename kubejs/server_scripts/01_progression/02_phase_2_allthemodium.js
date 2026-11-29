@@ -1,4 +1,4 @@
-// kubejs/server_scripts/01_progression/phase_2_allthemodium.js
+// kubejs/server_scripts/01_progression/02_phase_2_allthemodium.js
 
 ServerEvents.recipes(event => {
     // ========================================================================
@@ -154,7 +154,7 @@ ServerEvents.recipes(event => {
     })
 
     // ========================================================================
-    // 4. FLUX NETWORKS (Bezdrátová distribuce energie - BEZ BATERIÍ!)
+    // 4. FLUX NETWORKS & EXPLORER'S COMPASS
     // ========================================================================
     event.remove({ output: 'fluxnetworks:flux_plug' })
     event.shaped('fluxnetworks:flux_plug', [
@@ -175,4 +175,16 @@ ServerEvents.recipes(event => {
         C: 'fluxnetworks:flux_core',
         A: 'allthemodium:allthemodium_ingot'
     })
+
+    event.remove({ output: 'explorerscompass:explorerscompass' })
+    event.shaped('explorerscompass:explorerscompass', [
+        'CEC',
+        'ANA',
+        'CEC'
+    ], {
+        C: 'twilightforest:carminite',
+        E: 'minecraft:echo_shard',
+        A: 'allthemodium:allthemodium_nugget',
+        N: 'naturescompass:naturescompass'
+    }).id('kubejs:explorers_compass_gated')
 })

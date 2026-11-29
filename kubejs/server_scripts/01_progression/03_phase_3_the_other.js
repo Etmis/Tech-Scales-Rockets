@@ -1,4 +1,4 @@
-// kubejs/server_scripts/01_progression/phase_3_the_other.js
+// kubejs/server_scripts/01_progression/03_phase_3_the_other.js
 
 ServerEvents.recipes(event => {
     const otherDragonScales = [

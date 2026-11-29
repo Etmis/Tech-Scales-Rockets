@@ -1,4 +1,4 @@
-// kubejs/server_scripts/02_systems/heart_canisters_apothic.js
+// kubejs/server_scripts/02_systems/02_hearts_and_apotheosis.js
 
 ServerEvents.recipes(event => {
     // ========================================================================

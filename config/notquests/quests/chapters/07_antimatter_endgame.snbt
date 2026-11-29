@@ -497,6 +497,28 @@
 				},
 				{ id: "73988E9E9CE0D6ED", type: "xp_levels", xp_levels: 50 }
 			]
+		},
+		{
+			id: "p7_quantum_multipliers",
+			title: "&5&lAdvanced AE Finale: Data Entangler & Multi-Threader",
+			description: [
+				"&7Fuse &dPellets of Antimatter&7 and &4Witherite Ingots&7 (from The Harbinger) into the ultimate &5Advanced AE&7 Quantum Computer upgrades:",
+				"&8• &5Quantum Data Entangler: &74x Quantum Storage capacity across the multiblock!",
+				"&8• &5Quantum Computer Multi-Threader: &74x Accelerator co-processor threads!"
+			],
+			x: 18.5, y: -2.5,
+			size: 1.4,
+			shape: "octagon",
+			optional: true,
+			dependencies: ["B858B85E371FDBC4"],
+			tasks: [
+				{ id: "MP21T00000000001", type: "item", item: "advanced_ae:data_entangler", count: 1 },
+				{ id: "MP21T00000000002", type: "item", item: "advanced_ae:quantum_multi_threader", count: 1 }
+			],
+			rewards: [
+				{ id: "MP21R00000000001", type: "random", table_id: "tier_7_endgame" },
+				{ id: "MP21R00000000002", type: "xp_levels", xp_levels: 12 }
+			]
 		}
 	]
 }

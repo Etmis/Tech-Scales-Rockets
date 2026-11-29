@@ -728,6 +728,30 @@
 				{ id: "64D45B95B77AB8BC", type: "random", table_id: "tier_5_cataclysm" },
 				{ id: "4B82D73835A02803", type: "xp_levels", xp_levels: 10 }
 			]
+		},
+		{
+			id: "p5_cataclysm_gateway",
+			title: "&4Custom Arena: Cataclysmic Vanguard",
+			description: [
+				"&7Craft the pack-exclusive &4Cataclysmic Vanguard&7 Gate Pearl (&5Ostrum Plates + Calorite Plates + Ice Dragonsteel + Eye of Ender&7)!",
+				"",
+				"&7Survive 4 escalating waves of Koboletons, Royal Draugr, Deepling Brutes, and Ignited Berserkers to claim &3Coral Chunks&7, &aGreen & Blue Hearts&7, and &6Godforged Pearls&7!"
+			],
+			x: 0.0, y: 5.5,
+			optional: true,
+			dependencies: ["P5Q0000000000001"],
+			tasks: [
+				{
+					id: "MP17T00000000001",
+					type: "item",
+					item: { id: "gateways:gate_pearl", count: 1, components: { "gateways:gateway": "gateways:cataclysm_vanguard" } },
+					count: 1
+				}
+			],
+			rewards: [
+				{ id: "MP17R00000000001", type: "random", table_id: "tier_5_cataclysm" },
+				{ id: "MP17R00000000002", type: "xp_levels", xp_levels: 6 }
+			]
 		}
 	]
 }

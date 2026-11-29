@@ -1,0 +1,209 @@
+{
+  "type": "gateways:normal",
+  "size": "large",
+  "color": "#8B0000",
+  "waves": [
+    {
+      "max_wave_time": 1400,
+      "setup_time": 120,
+      "entities": [
+        {
+          "type": "gateways:standard",
+          "count": 5,
+          "entity": "cataclysm:koboleton"
+        },
+        {
+          "type": "gateways:standard",
+          "count": 4,
+          "entity": "cataclysm:draugr"
+        }
+      ],
+      "modifiers": [
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.max_health",
+          "operation": "add_multiplied_total",
+          "value": 0.50
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.attack_damage",
+          "operation": "add_multiplied_total",
+          "value": 0.30
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:entity_loot",
+          "entity": "cataclysm:koboleton",
+          "rolls": 10
+        }
+      ]
+    },
+    {
+      "max_wave_time": 1400,
+      "setup_time": 140,
+      "entities": [
+        {
+          "type": "gateways:standard",
+          "count": 4,
+          "entity": "cataclysm:deepling_brute"
+        },
+        {
+          "type": "gateways:standard",
+          "count": 3,
+          "entity": "cataclysm:deepling_warlock"
+        },
+        {
+          "type": "gateways:standard",
+          "count": 3,
+          "entity": "cataclysm:elite_draugr"
+        }
+      ],
+      "modifiers": [
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.max_health",
+          "operation": "add_multiplied_total",
+          "value": 0.75
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.attack_damage",
+          "operation": "add_multiplied_total",
+          "value": 0.40
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:entity_loot",
+          "entity": "cataclysm:deepling_brute",
+          "rolls": 10
+        }
+      ]
+    },
+    {
+      "max_wave_time": 1600,
+      "setup_time": 160,
+      "entities": [
+        {
+          "type": "gateways:standard",
+          "count": 4,
+          "entity": "cataclysm:ignited_berserker"
+        },
+        {
+          "type": "gateways:standard",
+          "count": 4,
+          "entity": "cataclysm:royal_draugr"
+        },
+        {
+          "type": "gateways:standard",
+          "count": 4,
+          "entity": "cataclysm:deepling_angler"
+        }
+      ],
+      "modifiers": [
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.max_health",
+          "operation": "add_multiplied_total",
+          "value": 1.00
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.attack_damage",
+          "operation": "add_multiplied_total",
+          "value": 0.50
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:entity_loot",
+          "entity": "cataclysm:royal_draugr",
+          "rolls": 10
+        }
+      ]
+    },
+    {
+      "max_wave_time": 1800,
+      "setup_time": 180,
+      "entities": [
+        {
+          "type": "gateways:standard",
+          "count": 5,
+          "entity": "cataclysm:ignited_berserker"
+        },
+        {
+          "type": "gateways:standard",
+          "count": 4,
+          "entity": "cataclysm:royal_draugr"
+        },
+        {
+          "type": "gateways:standard",
+          "count": 4,
+          "entity": "cataclysm:deepling_brute"
+        },
+        {
+          "type": "gateways:standard",
+          "count": 4,
+          "entity": "cataclysm:koboleton"
+        }
+      ],
+      "modifiers": [
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.max_health",
+          "operation": "add_multiplied_total",
+          "value": 1.30
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.attack_damage",
+          "operation": "add_multiplied_total",
+          "value": 0.65
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:entity_loot",
+          "entity": "cataclysm:ignited_berserker",
+          "rolls": 12
+        }
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "type": "gateways:stack",
+      "stack": {
+        "id": "cataclysm:coral_chunk",
+        "count": 8
+      }
+    },
+    {
+      "type": "gateways:stack",
+      "stack": {
+        "id": "bhc:green_heart",
+        "count": 4
+      }
+    },
+    {
+      "type": "gateways:stack",
+      "stack": {
+        "id": "bhc:blue_heart",
+        "count": 2
+      }
+    },
+    {
+      "type": "gateways:stack",
+      "stack": {
+        "id": "apotheosis:godforged_pearl",
+        "count": 2
+      }
+    },
+    {
+      "type": "gateways:experience",
+      "experience": 3000
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-// kubejs/server_scripts/01_progression/phase_0_1_twilight.js
+// kubejs/server_scripts/01_progression/00_phase_0_1_twilight.js
 
 ServerEvents.recipes(event => {
     // ========================================================================
@@ -117,6 +117,18 @@ ServerEvents.recipes(event => {
         L: 'twilightforest:naga_scale'
     })
 
+    // 4. Nature's Compass (Naga Scale + Osmium)
+    event.remove({ output: 'naturescompass:naturescompass' })
+    event.shaped('naturescompass:naturescompass', [
+        'SOS',
+        'OCO',
+        'SOS'
+    ], {
+        S: 'twilightforest:naga_scale',
+        O: 'mekanism:ingot_osmium',
+        C: 'minecraft:compass'
+    }).id('kubejs:natures_compass_gated')
+
     // ========================================================================
     // ČÁST 1B: HLUBOKÝ HVOZD (Minoshroom, Hydra, Phantoms, Ur-Ghast, Yeti, Snow Queen)
     // ========================================================================
@@ -221,15 +233,4 @@ ServerEvents.recipes(event => {
         S: 'apothic_enchanting:seashelf',
         I: 'mekanism:ingot_osmium'
     })
-})
-
-// ============================================================================
-// OPRAVA DROPŮ PRO MEEF STROGANOFF
-// ============================================================================
-EntityEvents.death('twilightforest:minotaur', event => {
-    let killer = event.source.player
-    let hasKnife = killer && killer.mainHandItem.hasTag('c:tools/knives')
-    if (hasKnife || Math.random() < 0.4) {
-        event.entity.block.popItem('twilightdelight:raw_tomahawk_smeak')
-    }
 })

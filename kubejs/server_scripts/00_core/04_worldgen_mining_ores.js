@@ -1,4 +1,4 @@
-// kubejs/server_scripts/02_systems/mining_dim_ores.js
+// kubejs/server_scripts/00_core/04_worldgen_mining_ores.js
 
 var miningDimOres = [
     // ========================================================================

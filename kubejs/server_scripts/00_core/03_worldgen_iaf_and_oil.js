@@ -1,4 +1,4 @@
-// kubejs/server_scripts/00_core/03_dragon_spawns.js
+// kubejs/server_scripts/00_core/03_worldgen_iaf_and_oil.js
 
 // ============================================================================
 // 1. PŘEPSÁNÍ VŠECH BIOME TAGŮ PRO ICE AND FIRE COMMUNITY EDITION (1.21.1)

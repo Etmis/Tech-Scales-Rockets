@@ -875,6 +875,69 @@
 				{ id: "CC62541C7F5B8F06", type: "random", table_id: "tier_4_cosmic" },
 				{ id: "5A2A1D063F13595F", type: "xp_levels", xp_levels: 5 }
 			]
+		},
+		{
+			id: "p4_adv_ae_reaction_chamber",
+			title: "&5Advanced AE: Reaction Chamber & Singularities",
+			description: [
+				"&7With &6Desh Plates&7, &aVibranium&7, and &bElite Control Circuits&7, build the &5Reaction Chamber&7!",
+				"",
+				"&7Synthesize &5Shattered Singularities&7, &5Quantum Alloy&7, and &5Quantum Processors&7—the foundation for Phase 6's Quantum Computer!"
+			],
+			x: 17.0, y: -5.0,
+			dependencies: ["p4_moon_desh"],
+			tasks: [
+				{ id: "MP14T00000000001", type: "item", item: "advanced_ae:reaction_chamber", count: 1 },
+				{ id: "MP14T00000000002", type: "item", item: "advanced_ae:shattered_singularity", count: 4 }
+			],
+			rewards: [
+				{ id: "MP14R00000000001", type: "item", item: "ae2:singularity", count: 4 },
+				{ id: "MP14R00000000002", type: "random", table_id: "ae2_logistics" },
+				{ id: "MP14R00000000003", type: "xp_levels", xp_levels: 5 }
+			]
+		},
+		{
+			id: "p4_mega_bulk_radioactive",
+			title: "&aMEGA Cells: Bulk & Radioactive Chemical Cells",
+			description: [
+				"&7Unlock two massive &eMEGA Cells&7 utilities using &6Desh&7 & &5Ostrum Plates&7:",
+				"&8• &bME Bulk Item Cell: &7Stores virtually infinite quantities of a single item (with optional Compression Card).",
+				"&8• &aME Radioactive Chemical Cell: &7Stores &bPolonium&7, &aPlutonium&7 & &cNuclear Waste&7 (Spent Nuclear Waste still requires Mekanism Barrels!)."
+			],
+			x: 17.0, y: 7.5,
+			optional: true,
+			dependencies: ["p4_fission_and_turbine", "p4_moon_desh"],
+			tasks: [
+				{ id: "MP15T00000000001", type: "item", item: "megacells:bulk_item_cell", count: 1 },
+				{ id: "MP15T00000000002", type: "item", item: "megacells:radioactive_chemical_cell", count: 1 }
+			],
+			rewards: [
+				{ id: "MP15R00000000001", type: "item", item: "megacells:compression_card", count: 1 },
+				{ id: "MP15R00000000002", type: "item", item: "mekanism:radioactive_waste_barrel", count: 2 },
+				{ id: "MP15R00000000003", type: "xp_levels", xp_levels: 5 }
+			]
+		},
+		{
+			id: "p4_compact_colossal",
+			title: "&4Compact Machines: Colossal Room (13x13x13)",
+			description: [
+				"&7Craft a &4Colossal Compact Machine&7 using &4Calorite Plates&7 from Venus—large enough to house a full Industrial Turbine, Fission setup, or 7x7x7 AE2 multiblock!"
+			],
+			x: 29.0, y: 2.5,
+			optional: true,
+			dependencies: ["4A32628C6A8ECFA7"],
+			tasks: [
+				{
+					id: "MP16T00000000001",
+					type: "item",
+					item: { id: "compactmachines:new_machine", count: 1, components: { "compactmachines:machine_color": "#423F42", "compactmachines:room_template": "compactmachines:colossal" } },
+					count: 1
+				}
+			],
+			rewards: [
+				{ id: "MP16R00000000001", type: "random", table_id: "tier_4_cosmic" },
+				{ id: "MP16R00000000002", type: "xp_levels", xp_levels: 6 }
+			]
 		}
 	]
 }

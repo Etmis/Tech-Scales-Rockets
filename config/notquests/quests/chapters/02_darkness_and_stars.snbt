@@ -809,6 +809,94 @@
 				{ id: "8C27296494992EE9", type: "random", table_id: "tier_2_allthemodium" },
 				{ id: "5601EB7382E3665E", type: "xp_levels", xp_levels: 5 }
 			]
+		},
+		{
+			id: "p2_adv_pattern_provider",
+			title: "&5Advanced AE: Sided Pattern Providers",
+			description: [
+				"&7With &9Starmetal&7 and &6Allthemodium Nuggets&7, unlock &5Advanced AE&7!",
+				"",
+				"&7Craft the &5Advanced Pattern Encoder&7 and &5Advanced Pattern Provider&7 to push ingredients directly into specific machine faces (top, side, extra slot) without extra pipes!"
+			],
+			x: 23.0, y: 7.0,
+			dependencies: ["4AA122CCB9B25B98"],
+			tasks: [
+				{ id: "MP07T00000000001", type: "item", item: "advanced_ae:adv_pattern_encoder", count: 1 },
+				{ id: "MP07T00000000002", type: "item", item: "advanced_ae:small_adv_pattern_provider", count: 1 }
+			],
+			rewards: [
+				{ id: "MP07R00000000001", type: "item", item: "advanced_ae:adv_pattern_provider_upgrade", count: 2 },
+				{ id: "MP07R00000000002", type: "random", table_id: "ae2_logistics" },
+				{ id: "MP07R00000000003", type: "xp_levels", xp_levels: 4 }
+			]
+		},
+		{
+			id: "p2_compact_normal_large",
+			title: "&eCompact Machines: Normal (7x7) & Large (9x9)",
+			description: [
+				"&7Use &9Starmetal&7 (&eNormal 7x7x7&7) and &6Allthemodium&7 (&8Large 9x9x9&7) to expand your pocket rooms for Mekanism ore lines or Induction Matrices!"
+			],
+			x: 24.5, y: -3.0,
+			optional: true,
+			dependencies: ["p2_mine_allthemodium"],
+			tasks: [
+				{
+					id: "MP08T00000000001",
+					type: "item",
+					item: { id: "compactmachines:new_machine", count: 1, components: { "compactmachines:machine_color": "#FBF236", "compactmachines:room_template": "compactmachines:normal" } },
+					count: 1
+				},
+				{
+					id: "MP08T00000000002",
+					type: "item",
+					item: { id: "compactmachines:new_machine", count: 1, components: { "compactmachines:machine_color": "#211B2E", "compactmachines:room_template": "compactmachines:large" } },
+					count: 1
+				}
+			],
+			rewards: [
+				{ id: "MP08R00000000001", type: "random", table_id: "tier_2_allthemodium" },
+				{ id: "MP08R00000000002", type: "xp_levels", xp_levels: 4 }
+			]
+		},
+		{
+			id: "p2_cut_paste_destruction",
+			title: "&6Cut-Paste & Destruction Gadgets",
+			description: [
+				"&7Craft the &6Cut-Paste Gadget&7 and &cDestruction Gadget&7 using &6Allthemodium Nuggets&7, &9Starmetal&7, and &3Echo Shards&7 to relocate or clear massive subterranean rooms!"
+			],
+			x: 24.5, y: -5.0,
+			optional: true,
+			dependencies: ["p2_mine_allthemodium"],
+			tasks: [
+				{ id: "MP09T00000000001", type: "item", item: "buildinggadgets2:gadget_cut_paste", count: 1 },
+				{ id: "MP09T00000000002", type: "item", item: "buildinggadgets2:gadget_destruction", count: 1 }
+			],
+			rewards: [
+				{ id: "MP09R00000000001", type: "item", item: "minecraft:echo_shard", count: 2 },
+				{ id: "MP09R00000000002", type: "xp_levels", xp_levels: 4 }
+			]
+		},
+		{
+			id: "p2_hellish_gateway",
+			title: "&cGated Arena: Hellish Fortress Gateway",
+			description: [
+				"&7Need more Wither Skeleton Skulls or Nether Fortress loot? Craft the gated &cHellish Fortress Gateway&7 (&cCarminite + Fiery Blood + Skull + Gold Blocks + Blaze Rods&7)!"
+			],
+			x: 6.0, y: -7.0,
+			optional: true,
+			dependencies: ["1FA781F8A01C007B"],
+			tasks: [
+				{
+					id: "MP10T00000000001",
+					type: "item",
+					item: { id: "gateways:gate_pearl", count: 1, components: { "gateways:gateway": "gateways:hellish_fortress" } },
+					count: 1
+				}
+			],
+			rewards: [
+				{ id: "MP10R00000000001", type: "item", item: "bhc:red_heart", count: 4 },
+				{ id: "MP10R00000000002", type: "xp_levels", xp_levels: 5 }
+			]
 		}
 	]
 }

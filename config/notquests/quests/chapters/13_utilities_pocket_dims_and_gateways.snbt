@@ -1,0 +1,398 @@
+{
+	id: "utilities_pocket_dims_gateways",
+	title: "&eGadgets, Pocket Rooms & Gateways",
+	icon: "compactmachines:personal_shrinking_device",
+	group: "group_systems",
+	order_index: 16,
+	quests: [
+		{
+			id: "upg_bg_building",
+			title: "&bBuilding Gadget (Phase 0/1A)",
+			description: [
+				"&7Construct massive factories, reactors, and orbital platforms in seconds with &bBuilding Gadgets 2&7!",
+				"",
+				"&6&lPack Recipe (Plastic & Steel):",
+				"&8• &7Mekanism Steel & Osmium + &fIF Plastic &7+ &eEnergy Tablet &7+ Lapis",
+				"",
+				"&eTip: &7Sneak + Right-Click a block to select the material, then build whole walls, stairs, or pillars in one click!"
+			],
+			x: 0.0, y: 0.0,
+			size: 1.35,
+			shape: "rsquare",
+			dependencies: ["p0_plastic"],
+			tasks: [ { id: "UPG01T0000000001", type: "item", item: "buildinggadgets2:gadget_building", count: 1 } ],
+			rewards: [
+				{ id: "UPG01R0000000001", type: "item", item: "industrialforegoing:plastic", count: 8 },
+				{ id: "UPG01R0000000002", type: "xp_levels", xp_levels: 2 }
+			]
+		},
+		{
+			id: "upg_bg_exchanging_template",
+			title: "&aExchanging Gadget & Template Manager (Phase 1A)",
+			description: [
+				"&7After defeating &aThe Naga&7, craft the &aExchanging Gadget&7 and &eTemplate Manager&7!",
+				"",
+				"&8• &aExchanging Gadget: &7Swaps existing blocks in-world (great for upgrading floor materials—protected ores & boss altars are safely blacklisted!).",
+				"&8• &eTemplate Manager: &7Saves and shares building blueprints onto Paper or Copy-Paste Gadgets."
+			],
+			x: 3.0, y: 0.0,
+			dependencies: ["upg_bg_building", "p1a_slay_naga"],
+			tasks: [
+				{ id: "UPG02T0000000001", type: "item", item: "buildinggadgets2:gadget_exchanging", count: 1 },
+				{ id: "UPG02T0000000002", type: "item", item: "buildinggadgets2:template_manager", count: 1 }
+			],
+			rewards: [
+				{ id: "UPG02R0000000001", type: "item", item: "minecraft:paper", count: 16 },
+				{ id: "UPG02R0000000002", type: "xp_levels", xp_levels: 3 }
+			]
+		},
+		{
+			id: "upg_bg_copy_paste",
+			title: "&2Copy-Paste Gadget (Phase 1B)",
+			description: [
+				"&7Using &cCarminite&7 and &eBasic Control Circuits&7, unlock the &2Copy-Paste Gadget&7!",
+				"",
+				"&7Select two corners of any machine wing or decorative room, copy the entire layout, and paste it instantly wherever you have the blocks in inventory!"
+			],
+			x: 6.0, y: 0.0,
+			dependencies: ["upg_bg_exchanging_template", "p1b_intro"],
+			tasks: [ { id: "UPG03T0000000001", type: "item", item: "buildinggadgets2:gadget_copy_paste", count: 1 } ],
+			rewards: [
+				{ id: "UPG03R0000000001", type: "random", table_id: "tier_1_twilight" },
+				{ id: "UPG03R0000000002", type: "xp_levels", xp_levels: 3 }
+			]
+		},
+		{
+			id: "upg_bg_cut_paste",
+			title: "&6Cut-Paste Gadget (Phase 2)",
+			description: [
+				"&7Harnessing &9Starmetal&7, &6Allthemodium Nuggets&7, and &cAdvanced Control Circuits&7, craft the &6Cut-Paste Gadget&7!",
+				"",
+				"&7Relocate entire structures or machine setups cleanly without rebuilding them from scratch."
+			],
+			x: 9.0, y: 0.0,
+			dependencies: ["upg_bg_copy_paste", "p2_mine_allthemodium"],
+			tasks: [ { id: "UPG04T0000000001", type: "item", item: "buildinggadgets2:gadget_cut_paste", count: 1 } ],
+			rewards: [
+				{ id: "UPG04R0000000001", type: "random", table_id: "tier_2_allthemodium" },
+				{ id: "UPG04R0000000002", type: "xp_levels", xp_levels: 4 }
+			]
+		},
+		{
+			id: "upg_bg_destruction",
+			title: "&cDestruction Gadget (Phase 2 – Optional)",
+			description: [
+				"&7Need to clear out a massive cavern for an underground Fission Reactor or AE2 Core? Craft the &cDestruction Gadget&7 with &3Echo Shards&7 and &6Allthemodium&7!",
+				"",
+				"&cWarning: &7Cleared blocks are permanently voided (protected ores and Cataclysm boss altars are immune)."
+			],
+			x: 12.0, y: 0.0,
+			optional: true,
+			dependencies: ["upg_bg_cut_paste"],
+			tasks: [ { id: "UPG05T0000000001", type: "item", item: "buildinggadgets2:gadget_destruction", count: 1 } ],
+			rewards: [
+				{ id: "UPG05R0000000001", type: "item", item: "minecraft:echo_shard", count: 2 },
+				{ id: "UPG05R0000000002", type: "xp_levels", xp_levels: 4 }
+			]
+		},
+		{
+			id: "upg_cm_core",
+			title: "&3Compact Machines: Shrinking Tech (Phase 1B)",
+			description: [
+				"&7Keep your main base lag-free and tidy by housing entire automation lines inside single-block pocket dimensions!",
+				"",
+				"&6&lPhase 1B Core Components:",
+				"&8• &8Compact Machine Walls: &7Polished Deepslate + Steel + IF Plastic",
+				"&8• &cShrinking & Enlarging Modules: &7Osmium + Carminite + Pistons + AE2 Cores",
+				"&8• &3Personal Shrinking Device: &7Requires a &bTeleportation Core&7 (Minoshroom) to enter and exit your Compact Machines!"
+			],
+			x: 0.0, y: 3.5,
+			size: 1.4,
+			shape: "gear",
+			dependencies: ["p1b_teleportation_core"],
+			tasks: [
+				{ id: "UPG06T0000000001", type: "item", item: "compactmachines:wall", count: 16 },
+				{ id: "UPG06T0000000002", type: "item", item: "compactmachines:shrinking_module", count: 1 },
+				{ id: "UPG06T0000000003", type: "item", item: "compactmachines:enlarging_module", count: 1 },
+				{ id: "UPG06T0000000004", type: "item", item: "compactmachines:personal_shrinking_device", count: 1 }
+			],
+			rewards: [
+				{ id: "UPG06R0000000001", type: "item", item: "compactmachines:wall", count: 32 },
+				{ id: "UPG06R0000000002", type: "xp_levels", xp_levels: 4 }
+			]
+		},
+		{
+			id: "upg_cm_tiny_small",
+			title: "&7Tiny (3x3x3) & Small (5x5x5) Pocket Rooms (Phase 1B)",
+			description: [
+				"&7Craft your first pocket cubes using &bOsmium&7 (&6Tiny 3x3x3&7) and &8Knightmetal&7 (&7Small 5x5x5&7)!",
+				"",
+				"&7Great for hiding noisy Bio-Generators, Ethylene loops, or Mob Slaughter Factories inside a single block."
+			],
+			x: 3.0, y: 3.5,
+			dependencies: ["upg_cm_core"],
+			tasks: [
+				{
+					id: "UPG07T0000000001",
+					type: "item",
+					item: { id: "compactmachines:new_machine", count: 1, components: { "compactmachines:machine_color": "#C95B13", "compactmachines:room_template": "compactmachines:tiny" } },
+					count: 1
+				},
+				{
+					id: "UPG07T0000000002",
+					type: "item",
+					item: { id: "compactmachines:new_machine", count: 1, components: { "compactmachines:machine_color": "#D4D2D2", "compactmachines:room_template": "compactmachines:small" } },
+					count: 1
+				}
+			],
+			rewards: [
+				{ id: "UPG07R0000000001", type: "random", table_id: "tier_1_twilight" },
+				{ id: "UPG07R0000000002", type: "xp_levels", xp_levels: 3 }
+			]
+		},
+		{
+			id: "upg_cm_normal_large",
+			title: "&eNormal (7x7x7) & Large (9x9x9) Pocket Rooms (Phase 2)",
+			description: [
+				"&7Using &9Starmetal&7 (&eNormal 7x7x7&7) and &6Allthemodium&7 (&8Large 9x9x9&7), expand your pocket rooms enough to hold Mekanism Ore Processing lines or Induction Matrices!"
+			],
+			x: 6.0, y: 3.5,
+			dependencies: ["upg_cm_tiny_small", "p2_mine_allthemodium"],
+			tasks: [
+				{
+					id: "UPG08T0000000001",
+					type: "item",
+					item: { id: "compactmachines:new_machine", count: 1, components: { "compactmachines:machine_color": "#FBF236", "compactmachines:room_template": "compactmachines:normal" } },
+					count: 1
+				},
+				{
+					id: "UPG08T0000000002",
+					type: "item",
+					item: { id: "compactmachines:new_machine", count: 1, components: { "compactmachines:machine_color": "#211B2E", "compactmachines:room_template": "compactmachines:large" } },
+					count: 1
+				}
+			],
+			rewards: [
+				{ id: "UPG08R0000000001", type: "random", table_id: "tier_2_allthemodium" },
+				{ id: "UPG08R0000000002", type: "xp_levels", xp_levels: 4 }
+			]
+		},
+		{
+			id: "upg_cm_farming_giant",
+			title: "&aFarming (21x11x21) & Giant (11x11x11) Rooms (Phase 3)",
+			description: [
+				"&7In Phase 3, unlock the grass-floored &aFarming Compact Machine&7 (catalysed by an &aIF Hydroponic Bed&7) for Delight crops & trees, plus the &bGiant (11x11x11)&7 room crafted with &aVibranium&7!"
+			],
+			x: 9.0, y: 3.5,
+			dependencies: ["upg_cm_normal_large", "p3_mine_vibranium"],
+			tasks: [
+				{
+					id: "UPG09T0000000001",
+					type: "item",
+					item: { id: "compactmachines:new_machine", count: 1, components: { "compactmachines:machine_color": "#00FF00", "compactmachines:room_template": "compactmachines:farming" } },
+					count: 1
+				},
+				{
+					id: "UPG09T0000000002",
+					type: "item",
+					item: { id: "compactmachines:new_machine", count: 1, components: { "compactmachines:machine_color": "#43D6CD", "compactmachines:room_template": "compactmachines:giant" } },
+					count: 1
+				}
+			],
+			rewards: [
+				{ id: "UPG09R0000000001", type: "random", table_id: "tier_3_draconic" },
+				{ id: "UPG09R0000000002", type: "xp_levels", xp_levels: 5 }
+			]
+		},
+		{
+			id: "upg_cm_colossal",
+			title: "&4Colossal (13x13x13) Compact Machine (Phase 4)",
+			description: [
+				"&7Craft the &4Colossal Compact Machine&7 using &4Calorite Plates&7 from Venus—roomy enough for an entire 7x7x7 ME Assembler Matrix, Quantum Computer, or Mekanism Turbine!"
+			],
+			x: 12.0, y: 3.5,
+			dependencies: ["upg_cm_farming_giant", "4A32628C6A8ECFA7"],
+			tasks: [
+				{
+					id: "UPG10T0000000001",
+					type: "item",
+					item: { id: "compactmachines:new_machine", count: 1, components: { "compactmachines:machine_color": "#423F42", "compactmachines:room_template": "compactmachines:colossal" } },
+					count: 1
+				}
+			],
+			rewards: [
+				{ id: "UPG10R0000000001", type: "random", table_id: "tier_4_cosmic" },
+				{ id: "UPG10R0000000002", type: "xp_levels", xp_levels: 6 }
+			]
+		},
+		{
+			id: "upg_cm_soaryn",
+			title: "&5&lSoaryn (45x45x45) Megabase in a Block (Phase 6)",
+			description: [
+				"&7Infuse your pocket technology with &dUnobtainium&7 to forge the legendary &5Soaryn Compact Machine (45x45x45)&7—an entire pocket megabase compressed into one block!"
+			],
+			x: 15.0, y: 3.5,
+			size: 1.45,
+			shape: "octagon",
+			dependencies: ["upg_cm_colossal", "p6_unobtainium_fusion"],
+			tasks: [
+				{
+					id: "UPG11T0000000001",
+					type: "item",
+					item: { id: "compactmachines:new_machine", count: 1, components: { "compactmachines:machine_color": "#7B2FBE", "compactmachines:room_template": "compactmachines:soaryn" } },
+					count: 1
+				}
+			],
+			rewards: [
+				{ id: "UPG11R0000000001", type: "random", table_id: "tier_5_cataclysm" },
+				{ id: "UPG11R0000000002", type: "xp_levels", xp_levels: 8 }
+			]
+		},
+		{
+			id: "upg_gw_overworld",
+			title: "&aGateways To Eternity: Overworldian Nights (Phase 0/1)",
+			description: [
+				"&7Craft a &aGate Pearl (Overworldian Nights)&7 and right-click an open patch of ground to summon a dimensional combat arena!",
+				"",
+				"&7Defeat all waves within the timer to earn tons of mob drops, XP, and Dungeon Loot!"
+			],
+			x: 0.0, y: 7.0,
+			size: 1.35,
+			shape: "rsquare",
+			dependencies: ["p0_iron_age"],
+			tasks: [
+				{
+					id: "UPG12T0000000001",
+					type: "item",
+					item: { id: "gateways:gate_pearl", count: 1, components: { "gateways:gateway": "gateways:overworldian_nights" } },
+					count: 1
+				}
+			],
+			rewards: [
+				{ id: "UPG12R0000000001", type: "item", item: "minecraft:ender_pearl", count: 4 },
+				{ id: "UPG12R0000000002", type: "xp_levels", xp_levels: 3 }
+			]
+		},
+		{
+			id: "upg_gw_twilight",
+			title: "&2Custom Trial: Twilight Labyrinth Trial (Phase 1B)",
+			description: [
+				"&7Craft the pack-exclusive &2Twilight Labyrinth Trial&7 Gate Pearl (&aNaga Scales + Carminite + Steel + Eye of Ender&7)!",
+				"",
+				"&7Fight waves of Redcaps, Skeleton Druids, Minotaurs, and Carminite Golems—clearing all 4 waves awards &cRaw Tomahawk Smeaks&7 (for Meef Stroganoff!), &cCarminite&7, and &cRed Hearts&7!"
+			],
+			x: 3.0, y: 7.0,
+			dependencies: ["upg_gw_overworld", "p1b_intro"],
+			tasks: [
+				{
+					id: "UPG13T0000000001",
+					type: "item",
+					item: { id: "gateways:gate_pearl", count: 1, components: { "gateways:gateway": "gateways:twilight_gauntlet" } },
+					count: 1
+				}
+			],
+			rewards: [
+				{ id: "UPG13R0000000001", type: "random", table_id: "tier_1_twilight" },
+				{ id: "UPG13R0000000002", type: "xp_levels", xp_levels: 4 }
+			]
+		},
+		{
+			id: "upg_gw_nether_end",
+			title: "&6Basic Pearls: Blaze & Enderman Gateways (Phase 2)",
+			description: [
+				"&7Need Blaze Rods or Ender Pearls in bulk? Open the &6Blaze Gateway&7 and &5Enderman Gateway&7!"
+			],
+			x: 3.0, y: 9.5,
+			dependencies: ["upg_gw_overworld", "p2_intro"],
+			tasks: [
+				{
+					id: "UPG14T0000000001",
+					type: "item",
+					item: { id: "gateways:gate_pearl", count: 1, components: { "gateways:gateway": "gateways:basic/blaze" } },
+					count: 1
+				},
+				{
+					id: "UPG14T0000000002",
+					type: "item",
+					item: { id: "gateways:gate_pearl", count: 1, components: { "gateways:gateway": "gateways:basic/enderman" } },
+					count: 1
+				}
+			],
+			rewards: [
+				{ id: "UPG14R0000000001", type: "random", table_id: "tier_2_allthemodium" },
+				{ id: "UPG14R0000000002", type: "xp_levels", xp_levels: 4 }
+			]
+		},
+		{
+			id: "upg_gw_hellish",
+			title: "&cGateway of the Hellish Fortress (Gated Phase 1B/2)",
+			description: [
+				"&7Craft the gated &cHellish Fortress Gateway&7 (&cCarminite + Fiery Blood + Wither Skeleton Skull + Gold Blocks + Blaze Rods&7)!",
+				"",
+				"&7Survive 4 waves of Piglin Brutes, Blazes, and Wither Skeletons for Nether Fortress loot and a &8Wither Skeleton Spawner&7!"
+			],
+			x: 6.0, y: 7.0,
+			dependencies: ["upg_gw_twilight", "upg_gw_nether_end"],
+			tasks: [
+				{
+					id: "UPG15T0000000001",
+					type: "item",
+					item: { id: "gateways:gate_pearl", count: 1, components: { "gateways:gateway": "gateways:hellish_fortress" } },
+					count: 1
+				}
+			],
+			rewards: [
+				{ id: "UPG15R0000000001", type: "item", item: "bhc:red_heart", count: 4 },
+				{ id: "UPG15R0000000002", type: "xp_levels", xp_levels: 5 }
+			]
+		},
+		{
+			id: "upg_gw_other",
+			title: "&6Custom Trial: The Other Onslaught (Phase 3)",
+			description: [
+				"&7Craft &6The Other Onslaught&7 Gate Pearl (&6Allthemodium + Dragon Bones + Ancient Stone + Eye of Ender&7)!",
+				"",
+				"&7Defeat reinforced waves of Wither Skeletons, Blazes, Piglin Brutes, and Evokers to earn &fDragon Bones&7, &8Wither Skulls&7, &eYellow Hearts&7, and &dApotheosis Gem Dust&7!"
+			],
+			x: 9.0, y: 7.0,
+			dependencies: ["upg_gw_hellish", "p3_mine_vibranium"],
+			tasks: [
+				{
+					id: "UPG16T0000000001",
+					type: "item",
+					item: { id: "gateways:gate_pearl", count: 1, components: { "gateways:gateway": "gateways:other_onslaught" } },
+					count: 1
+				}
+			],
+			rewards: [
+				{ id: "UPG16R0000000001", type: "random", table_id: "tier_3_draconic" },
+				{ id: "UPG16R0000000002", type: "xp_levels", xp_levels: 6 }
+			]
+		},
+		{
+			id: "upg_gw_cataclysm",
+			title: "&4&lCustom Trial: Cataclysmic Vanguard (Phase 5)",
+			description: [
+				"&7Craft the ultimate combat gauntlet—the &4Cataclysmic Vanguard&7 Gate Pearl (&5Ostrum Plates + Calorite Plates + Ice Dragonsteel + Eye of Ender&7)!",
+				"",
+				"&7Test your Vibranium Armor against 4 escalating waves of Koboletons, Royal Draugr, Deepling Brutes & Warlocks, and Ignited Berserkers to claim &3Coral Chunks&7, &aGreen & Blue Hearts&7, and &6Godforged Pearls&7!"
+			],
+			x: 12.0, y: 7.0,
+			size: 1.45,
+			shape: "octagon",
+			dependencies: ["upg_gw_other", "p5_intro"],
+			tasks: [
+				{
+					id: "UPG17T0000000001",
+					type: "item",
+					item: { id: "gateways:gate_pearl", count: 1, components: { "gateways:gateway": "gateways:cataclysm_vanguard" } },
+					count: 1
+				}
+			],
+			rewards: [
+				{ id: "UPG17R0000000001", type: "random", table_id: "tier_5_cataclysm" },
+				{ id: "UPG17R0000000002", type: "xp_levels", xp_levels: 8 }
+			]
+		}
+	]
+}

@@ -1,4 +1,4 @@
-// kubejs/server_scripts/00_core/01_removals_and_cleanup.js
+// kubejs/server_scripts/00_core/01_recipe_removals.js
 
 ServerEvents.recipes(event => {
     // 0. ZÁKAZ ALLOY PAXELU A VYŘAZENÝCH BATOHOVÝCH UPGRADŮ (Infinity / Omega)
@@ -107,14 +107,95 @@ ServerEvents.recipes(event => {
     event.remove({ id: /^ad_astra_giselle_addon:.*(book|module|breathing|fire_proof|acid_rain|gravity_normalizing).*/ })
 
     // ========================================================================
-    // 7. ŽELEZNÁ OPONA PRO UNOBTAINIUM (Zákaz tavení, drcení a 2x-5x linek)
+    // 7. ŽELEZNÁ OPONA PRO UNOBTAINIUM (Zákaz tavení, drcení, IF washing a 2x-5x linek)
     // ========================================================================
     event.remove({ output: 'allthemodium:unobtainium_ingot', type: 'minecraft:smelting' })
     event.remove({ output: 'allthemodium:unobtainium_ingot', type: 'minecraft:blasting' })
-    event.remove({ output: 'allthemodium:unobtainium_dust' })
+
+    const protectedUnobtainiumInputs = [
+        'allthemodium:raw_unobtainium',
+        'allthemodium:raw_unobtainium_block',
+        'allthemodium:unobtainium_ore',
+        'allthemodium:unobtainium_slate_ore'
+    ]
+    protectedUnobtainiumInputs.forEach(item => {
+        event.remove({ type: 'mekanism:purifying', input: item })
+        event.remove({ type: 'mekanism:injecting', input: item })
+        event.remove({ type: 'mekanism:dissolution', input: item })
+        event.remove({ type: 'mekanism:enriching', input: item })
+        event.remove({ type: 'mekanism:crushing', input: item })
+        event.remove({ type: 'minecraft:smelting', input: item })
+        event.remove({ type: 'minecraft:blasting', input: item })
+        event.remove({ type: 'industrialforegoing:washing_factory', input: item })
+        event.remove({ type: 'industrialforegoing:dissolution_chamber', input: item })
+    })
+
+    const bannedUnobtainiumIntermediates = [
+        'allthemodium:unobtainium_clump',
+        'allthemodium:unobtainium_shard',
+        'allthemodium:dirty_unobtainium_dust',
+        'allthemodium:unobtainium_crystal',
+        'allthemodium:unobtainium_dust'
+    ]
+    bannedUnobtainiumIntermediates.forEach(intermediate => {
+        event.remove({ output: intermediate })
+    })
+
     event.remove({ id: /allthemodium:.*unobtainium.*from_dust/ })
+    event.remove({ id: /allthemodium:.*unobtainium.*(purif|inject|dissol|enrich|crush|smelt|blast|clump|shard|crystal|slurry|washing)/ })
     event.remove({ id: /mekanism:processing\/unobtainium\/.*/ })
     event.remove({ id: /allthemodium:mek_processing\/unobtainium\/.*/ })
-    event.remove({ input: 'allthemodium:raw_unobtainium', type: 'industrialforegoing:dissolution_chamber' })
-    event.remove({ input: 'allthemodium:unobtainium_ore', type: 'industrialforegoing:dissolution_chamber' })
+    event.remove({ id: /industrialforegoing:.*unobtainium.*/ })
+
+    // ========================================================================
+    // 8. ADVANCED AE (Zákaz Quantum Armor a všech 24 Quantum Armor Upgrade karet
+    //    - ochrana Posvátné linie zbrojí, Gastronomie a Fáze 7 Creative Flight!)
+    // ========================================================================
+    const advAeArmorRemovals = [
+        'advanced_ae:quantum_helmet',
+        'advanced_ae:quantum_chestplate',
+        'advanced_ae:quantum_leggings',
+        'advanced_ae:quantum_boots',
+        'advanced_ae:quantum_alloy_plate',
+        'advanced_ae:quantum_upgrade_base',
+        'advanced_ae:attack_speed_card',
+        'advanced_ae:auto_feeding_card',
+        'advanced_ae:auto_stock_card',
+        'advanced_ae:camo_card',
+        'advanced_ae:evasion_card',
+        'advanced_ae:flight_card',
+        'advanced_ae:flight_drift_card',
+        'advanced_ae:hp_buffer_card',
+        'advanced_ae:jump_height_card',
+        'advanced_ae:lava_immunity_card',
+        'advanced_ae:luck_card',
+        'advanced_ae:magnet_card',
+        'advanced_ae:night_vision_card',
+        'advanced_ae:pick_craft_card',
+        'advanced_ae:portable_workbench_card',
+        'advanced_ae:reach_card',
+        'advanced_ae:recharging_card',
+        'advanced_ae:regeneration_card',
+        'advanced_ae:sprint_speed_card',
+        'advanced_ae:step_assist_card',
+        'advanced_ae:strength_card',
+        'advanced_ae:swim_speed_card',
+        'advanced_ae:walk_speed_card',
+        'advanced_ae:water_breathing_card'
+    ]
+    advAeArmorRemovals.forEach(item => event.remove({ output: item }))
+
+    // ========================================================================
+    // 9. OPRAVA VAROVÁNÍ Z LOGU (Rozbité recepty z módů s prázdnými ingrediencemi)
+    // ========================================================================
+    const brokenModRecipes = [
+        'allthemodium:unobtainium_dust_from_ore_crushing',
+        'allthemodium:vibranium_dust_from_ore_crushing',
+        'allthemodium:allthemodium_dust_from_ore_crushing',
+        'allthemodium:ancient_chiseled_stone_bricks_from_crushing',
+        'allthemodium:ancient_cracked_stone_bricks_from_crushing',
+        'storagedrawers:personal_key_cofh',
+        'apotheosis:book'
+    ]
+    brokenModRecipes.forEach(recipeId => event.remove({ id: recipeId }))
 })

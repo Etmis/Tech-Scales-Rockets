@@ -1,4 +1,4 @@
-// kubejs/server_scripts/01_progression/phase_7_endgame.js
+// kubejs/server_scripts/01_progression/07_phase_7_endgame.js
 
 ServerEvents.recipes(event => {
     // ========================================================================
@@ -183,4 +183,39 @@ ServerEvents.recipes(event => {
         W: 'cataclysm:witherite_ingot',
         I: 'industrialforegoing:machine_frame_supreme'
     })
+
+    // ========================================================================
+    // 4. INDUSTRIAL FOREGOING: ORE LASER DRILL RUDY (Fáze 7 Božská & Vesmírná těžba)
+    // ========================================================================
+    const addLaserOre = (idName, outputItem, catalystLens, minDepth, maxDepth, weight) => {
+        event.custom({
+            type: 'industrialforegoing:laser_drill_ore',
+            output: {
+                item: outputItem,
+                count: 1
+            },
+            catalyst: {
+                item: catalystLens
+            },
+            rarity: [
+                {
+                    biome_filter: { whitelist: [], blacklist: [] },
+                    dimension_filter: { whitelist: [], blacklist: [] },
+                    depth_min: minDepth,
+                    depth_max: maxDepth,
+                    weight: weight
+                }
+            ]
+        }).id(`kubejs:laser_drill/${idName}`)
+    }
+
+    // Božské kovy (Allthemodium = Žlutá čočka, Vibranium = Zelená/Lime, Unobtainium = Magenta)
+    addLaserOre('raw_allthemodium', 'allthemodium:raw_allthemodium', 'industrialforegoing:yellow_laser_lens', -64, 256, 8)
+    addLaserOre('raw_vibranium', 'allthemodium:raw_vibranium', 'industrialforegoing:lime_laser_lens', -64, 256, 6)
+    addLaserOre('raw_unobtainium', 'allthemodium:raw_unobtainium', 'industrialforegoing:magenta_laser_lens', -64, 256, 4)
+
+    // Vesmírné kovy (Desh = Oranžová, Ostrum = Fialová, Calorite = Červená)
+    addLaserOre('raw_desh', 'ad_astra:raw_desh', 'industrialforegoing:orange_laser_lens', -64, 256, 12)
+    addLaserOre('raw_ostrum', 'ad_astra:raw_ostrum', 'industrialforegoing:purple_laser_lens', -64, 256, 10)
+    addLaserOre('raw_calorite', 'ad_astra:raw_calorite', 'industrialforegoing:red_laser_lens', -64, 256, 8)
 })

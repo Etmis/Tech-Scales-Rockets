@@ -1,4 +1,4 @@
-// kubejs/client_scripts/jei_hide_items.js
+// kubejs/client_scripts/01_jei_hide_and_tooltips.js
 
 RecipeViewerEvents.removeEntries('item', event => {
     const hiddenItems = [
@@ -66,7 +66,39 @@ RecipeViewerEvents.removeEntries('item', event => {
         // 5. Flux Networks (Zákaz Flux Storage baterií)
         'fluxnetworks:basic_flux_storage',
         'fluxnetworks:herculean_flux_storage',
-        'fluxnetworks:gargantuan_flux_storage'
+        'fluxnetworks:gargantuan_flux_storage',
+
+        // 6. Advanced AE (Zákaz Quantum Armor a všech 24 Quantum Armor Upgrade karet)
+        'advanced_ae:quantum_helmet',
+        'advanced_ae:quantum_chestplate',
+        'advanced_ae:quantum_leggings',
+        'advanced_ae:quantum_boots',
+        'advanced_ae:quantum_alloy_plate',
+        'advanced_ae:quantum_upgrade_base',
+        'advanced_ae:attack_speed_card',
+        'advanced_ae:auto_feeding_card',
+        'advanced_ae:auto_stock_card',
+        'advanced_ae:camo_card',
+        'advanced_ae:evasion_card',
+        'advanced_ae:flight_card',
+        'advanced_ae:flight_drift_card',
+        'advanced_ae:hp_buffer_card',
+        'advanced_ae:jump_height_card',
+        'advanced_ae:lava_immunity_card',
+        'advanced_ae:luck_card',
+        'advanced_ae:magnet_card',
+        'advanced_ae:night_vision_card',
+        'advanced_ae:pick_craft_card',
+        'advanced_ae:portable_workbench_card',
+        'advanced_ae:reach_card',
+        'advanced_ae:recharging_card',
+        'advanced_ae:regeneration_card',
+        'advanced_ae:sprint_speed_card',
+        'advanced_ae:step_assist_card',
+        'advanced_ae:strength_card',
+        'advanced_ae:swim_speed_card',
+        'advanced_ae:walk_speed_card',
+        'advanced_ae:water_breathing_card'
     ]
 
     hiddenItems.forEach(item => event.remove(item))

@@ -52,6 +52,10 @@
     "painting": true,
     "chiseled_bookshelf": true
   },
+  "compactmachines": {
+    "show_owner": false,
+    "bound_machine": true
+  },
   "tempad": {
     "chronon": true,
     "rudimentary": true,

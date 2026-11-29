@@ -130,6 +130,8 @@ ServerEvents.tags('block', event => {
     event.add('c:relocation_not_supported', bossAltars)
     event.add('mekanism:cardboard_blacklist', protectedOres)
     event.add('mekanism:cardboard_blacklist', bossAltars)
+    event.add('buildinggadgets2:deny', protectedOres)
+    event.add('buildinggadgets2:deny', bossAltars)
 })
 
 // ============================================================================

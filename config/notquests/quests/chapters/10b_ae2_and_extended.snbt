@@ -1,21 +1,21 @@
 {
 	id: "ae2_and_extended",
-	title: "&dAE2 & ExtendedAE",
+	title: "&dAE2, Extended, MEGA & AdvancedAE",
 	icon: "extendedae:assembler_matrix_frame",
 	group: "group_systems",
 	order_index: 12,
 	quests: [
 		{
 			id: "ae2_001_welcome",
-			title: "&d&l1. Welcome to Digital Logistics (AE2 & ExtendedAE)",
+			title: "&d&l1. Welcome to Digital Logistics (AE2, Extended, MEGA & AdvancedAE)",
 			description: [
-				"&7Welcome to the complete, 104-quest masterclass for &bApplied Energistics 2&7, &dExtendedAE&7, &9Applied Mekanistics&7, &6Applied Delight&7, and &aApplied Experienced&7!",
+				"&7Welcome to the complete masterclass for &bApplied Energistics 2&7, &dExtendedAE&7, &eMEGA Cells&7, &5Advanced AE&7, &9Applied Mekanistics 2&7, &6Applied Delight&7, &aApplied Experienced&7, and &bAE2 Crafting Optimizer&7!",
 				"",
 				"&6&lAE2 Progression in Tech, Scales & Rockets:",
 				"&8• &ePhase 0 (Ad-Hoc Era): &7The &dME Controller&7 is locked! However, as soon as you craft &fIF Plastic&7, you unlock &dFluix Glass Cables&7 for an &b8-Channel Ad-Hoc Network&7.",
 				"&8• &ePhase 1B (Controller Era): &7Defeating the Hydra, Alpha Yeti, and Snow Queen unlocks the &dME Controller&7 (32 channels per face!), P2P Tunnels, &aExperience Cell Housings&7, and full Autocrafting.",
-				"&8• &ePhase 2 & 3 (Quantum Era): &7Starmetal, Allthemodium, and Vibranium unlock &9Chemical Cell Housings&7, the &6ME Cooking Pot&7, &dQuantum Bridges&7, and &5Infinite Wireless Terminals&7.",
-				"&8• &ePhase 6 (ExtendedAE Era): &7Unobtainium, Ignitium, and Calorite unlock &dExtended Molecular Assemblers&7 and the &dME Assembler Matrix&7!",
+				"&8• &ePhase 2 & 3 (Quantum & MEGA Era): &7Starmetal, Allthemodium, and Vibranium unlock &9Chemical Cell Housings&7, the &6ME Cooking Pot&7, &5Advanced Pattern Providers&7, &eMEGA Cells (1M–16M)&7, &dQuantum Bridges&7, and &5Infinite Wireless Terminals&7.",
+				"&8• &ePhase 4–7 (ExtendedAE & Quantum Computer Era): &7Desh, Calorite, Unobtainium, and Antimatter unlock &eBulk & Radioactive Cells&7, the &5Reaction Chamber&7, &dExtended Molecular Assemblers&7, the &dME Assembler Matrix&7, and the &5Advanced AE Quantum Computer&7!",
 				"",
 				"&bPro Tip: &7Hold &eG&7 over any AE2 item in JEI to open the interactive &bGuideME&7 manual!"
 			],
@@ -2079,6 +2079,271 @@
 				{ id: "A9DC5C3CD7D2FEF0", type: "random", table_id: "tier_7_endgame" },
 				{ id: "16F401FBFE8B0BCB", type: "toast", title: "104 AE2 Quests Mastered!", description: "You are a true Grand Architect of AE2 & ExtendedAE!" },
 				{ id: "B404442AB9FF2244", type: "xp_levels", xp_levels: 25 }
+			]
+		},
+		{
+			id: "ae2_105_mega_sky_alloys",
+			title: "&e105. MEGA Alloys: Sky Steel, Bronze & Osmium",
+			description: [
+				"&7Begin your &eMEGA Cells&7 progression by tossing &bCharged Certus Quartz&7, &8Sky Stone&7, and &fIron / Copper / Osmium Ingots&7 into &cLava&7!",
+				"",
+				"&7This in-world transformation produces &7Sky Steel&7 (for Item Cell Housings & Accumulation Prints), &6Sky Bronze&7 (for Fluid Cell Housings), and &bSky Osmium&7 (for Chemical Cell Housings)!"
+			],
+			x: 0.0, y: 33.5,
+			dependencies: ["ae2_030_256k_cells"],
+			tasks: [
+				{ id: "AE2M105T00000001", type: "item", item: "megacells:sky_steel_ingot", count: 4 },
+				{ id: "AE2M105T00000002", type: "item", item: "megacells:sky_bronze_ingot", count: 4 },
+				{ id: "AE2M105T00000003", type: "item", item: "megacells:sky_osmium_ingot", count: 4 }
+			],
+			rewards: [
+				{ id: "AE2M105R00000001", type: "item", item: "ae2:sky_stone_block", count: 16 },
+				{ id: "AE2M105R00000002", type: "xp_levels", xp_levels: 3 }
+			]
+		},
+		{
+			id: "ae2_106_accumulation_press",
+			title: "&e106. Accumulation Press & Processor (Phase 3)",
+			description: [
+				"&7In Phase 3, unlock MEGA-scale storage by crafting the &eInscriber Accumulation Press&7!",
+				"",
+				"&6&lPack Recipe (Phase 3):",
+				"&8• &aVibranium Ingots &7+ &9Starmetal Ingot &7+ &7Sky Steel Ingot",
+				"&8• &dAE2 Singularity &7+ &bCalculation & Engineering Processors",
+				"",
+				"&7Stamp &7Sky Steel Ingots&7 with this press and assemble them with Fluix Dust and Printed Silicon into &eAccumulation Processors&7!"
+			],
+			x: 3.0, y: 33.5,
+			size: 1.35,
+			shape: "rsquare",
+			dependencies: ["ae2_105_mega_sky_alloys", "p3_mine_vibranium"],
+			tasks: [
+				{ id: "AE2M106T00000001", type: "item", item: "megacells:accumulation_processor_press", count: 1 },
+				{ id: "AE2M106T00000002", type: "item", item: "megacells:accumulation_processor", count: 4 }
+			],
+			rewards: [
+				{ id: "AE2M106R00000001", type: "item", item: "megacells:sky_steel_ingot", count: 8 },
+				{ id: "AE2M106R00000002", type: "random", table_id: "ae2_logistics" },
+				{ id: "AE2M106R00000003", type: "xp_levels", xp_levels: 4 }
+			]
+		},
+		{
+			id: "ae2_107_mega_storage_1m_16m",
+			title: "&e107. MEGA Storage (1M–16M), Crafting Unit & Energy Cell",
+			description: [
+				"&7Use &eAccumulation Processors&7 to scale past 256k into &e1M, 4M, and 16M MEGA Storage Cells&7!",
+				"",
+				"&8• &eMEGA Crafting Unit: &7Base block for 1M–256M Crafting Storages & MEGA Co-Processors (4 threads per block!).",
+				"&8• &eMEGA Energy Cell: &7Stores a massive 12.8M AE power buffer."
+			],
+			x: 6.0, y: 33.5,
+			dependencies: ["ae2_106_accumulation_press"],
+			tasks: [
+				{ id: "AE2M107T00000001", type: "item", item: "megacells:item_storage_cell_1m", count: 1 },
+				{ id: "AE2M107T00000002", type: "item", item: "megacells:mega_crafting_unit", count: 1 },
+				{ id: "AE2M107T00000003", type: "item", item: "megacells:mega_energy_cell", count: 1 }
+			],
+			rewards: [
+				{ id: "AE2M107R00000001", type: "item", item: "megacells:accumulation_processor", count: 4 },
+				{ id: "AE2M107R00000002", type: "xp_levels", xp_levels: 5 }
+			]
+		},
+		{
+			id: "ae2_108_bulk_cell_compression",
+			title: "&b108. Infinite Single-Item Bulk Cell & Compression (Phase 4)",
+			description: [
+				"&7With &6Desh Plates&7 from the Moon, unlock the &bME Bulk Item Storage Cell&7 (&fmegacells:bulk_item_cell&7)!",
+				"",
+				"&7Partition a Bulk Cell to a single item (like Cobblestone, Iron, or Nether Quartz) in a Cell Workbench—it stores an &avirtually unlimited quantity&7 of that item, and with a &eCompression Card&7 + &bDecompression Module&7 automatically exposes Nuggets, Ingots, and Blocks simultaneously!"
+			],
+			x: 9.0, y: 33.5,
+			size: 1.35,
+			shape: "hexagon",
+			dependencies: ["ae2_107_mega_storage_1m_16m", "p4_moon_desh"],
+			tasks: [
+				{ id: "AE2M108T00000001", type: "item", item: "megacells:bulk_item_cell", count: 1 },
+				{ id: "AE2M108T00000002", type: "item", item: "megacells:compression_card", count: 1 },
+				{ id: "AE2M108T00000003", type: "item", item: "megacells:decompression_module", count: 1 }
+			],
+			rewards: [
+				{ id: "AE2M108R00000001", type: "item", item: "megacells:mega_item_cell_housing", count: 2 },
+				{ id: "AE2M108R00000002", type: "xp_levels", xp_levels: 5 }
+			]
+		},
+		{
+			id: "ae2_109_radioactive_cell",
+			title: "&a109. MEGA Radioactive Chemical Cell (Phase 4)",
+			description: [
+				"&7Using &6Desh Plates&7, &5Ostrum Plates&7, and a &aRadioactive Waste Barrel&7, craft the &aME Radioactive Chemical Storage Cell&7!",
+				"",
+				"&ePack Balance Rule:",
+				"&7You can safely store &bPolonium&7, &aPlutonium&7, &cNuclear Waste&7, and &dAntimatter&7 inside your AE2 network, while &4Spent Nuclear Waste&7 remains disallowed in ME cells so Mekanism's Radioactive Waste Barrels stay essential!"
+			],
+			x: 12.0, y: 33.5,
+			dependencies: ["ae2_107_mega_storage_1m_16m", "p4_fission_and_turbine"],
+			tasks: [ { id: "AE2M109T00000001", type: "item", item: "megacells:radioactive_chemical_cell", count: 1 } ],
+			rewards: [
+				{ id: "AE2M109R00000001", type: "item", item: "mekanism:radioactive_waste_barrel", count: 2 },
+				{ id: "AE2M109R00000002", type: "xp_levels", xp_levels: 5 }
+			]
+		},
+		{
+			id: "ae2_110_mega_64m_256m",
+			title: "&d110. Ascended Density: 64M & 256M MEGA Cells (Phase 6)",
+			description: [
+				"&7Fuse &dUnobtainium Ingots&7 and &4Calorite Plates&7 with 16M Components to forge &d64M & 256M MEGA Storage Components&7—the largest item, fluid, and chemical disks in existence!"
+			],
+			x: 15.0, y: 33.5,
+			dependencies: ["ae2_108_bulk_cell_compression", "p6_unobtainium_fusion"],
+			tasks: [
+				{ id: "AE2M110T00000001", type: "item", item: "megacells:cell_component_64m", count: 1 },
+				{ id: "AE2M110T00000002", type: "item", item: "megacells:item_storage_cell_64m", count: 1 }
+			],
+			rewards: [
+				{ id: "AE2M110R00000001", type: "random", table_id: "tier_5_cataclysm" },
+				{ id: "AE2M110R00000002", type: "xp_levels", xp_levels: 6 }
+			]
+		},
+		{
+			id: "ae2_111_adv_pattern_provider",
+			title: "&5111. Advanced AE: Sided Pattern Providers (Phase 2)",
+			description: [
+				"&7Mekanism machines and Dissolution Chambers often require inputs on specific faces (top vs. side vs. extra)! With &5Advanced AE&7, that headache ends:",
+				"",
+				"&8• &5Advanced Pattern Encoder: &7Lets you assign exact directional sides (Up, Down, North, etc.) to every ingredient inside an Advanced Processing Pattern!",
+				"&8• &5Advanced Pattern Provider: &7Unlocked in Phase 2 using &6Allthemodium Nuggets&7 and &9Starmetal&7—routes ingredients straight to each configured face in one block!"
+			],
+			x: 0.0, y: 36.5,
+			size: 1.35,
+			shape: "rsquare",
+			dependencies: ["ae2_036_me_controller", "p2_mine_allthemodium"],
+			tasks: [
+				{ id: "AE2M111T00000001", type: "item", item: "advanced_ae:adv_pattern_encoder", count: 1 },
+				{ id: "AE2M111T00000002", type: "item", item: "advanced_ae:small_adv_pattern_provider", count: 1 }
+			],
+			rewards: [
+				{ id: "AE2M111R00000001", type: "item", item: "advanced_ae:adv_pattern_provider_upgrade", count: 2 },
+				{ id: "AE2M111R00000002", type: "xp_levels", xp_levels: 4 }
+			]
+		},
+		{
+			id: "ae2_112_reaction_chamber",
+			title: "&5112. The Reaction Chamber & Shattered Singularities (Phase 4)",
+			description: [
+				"&7With &6Desh Plates&7, &aVibranium&7, and &bElite Control Circuits&7, build the &5Reaction Chamber&7!",
+				"",
+				"&7Pump in Lava, AE2 Singularities, Ender Dust, and Sky Dust to synthesize &5Shattered Singularities&7—plus bulk-process Fluix, Certus, Entro, and Sky ingots 64 at a time!"
+			],
+			x: 3.0, y: 36.5,
+			dependencies: ["ae2_111_adv_pattern_provider", "p4_moon_desh"],
+			tasks: [
+				{ id: "AE2M112T00000001", type: "item", item: "advanced_ae:reaction_chamber", count: 1 },
+				{ id: "AE2M112T00000002", type: "item", item: "advanced_ae:shattered_singularity", count: 4 }
+			],
+			rewards: [
+				{ id: "AE2M112R00000001", type: "item", item: "ae2:singularity", count: 4 },
+				{ id: "AE2M112R00000002", type: "xp_levels", xp_levels: 5 }
+			]
+		},
+		{
+			id: "ae2_113_quantum_alloy_processor",
+			title: "&5113. Quantum Infusion, Quantum Alloy & Processors",
+			description: [
+				"&7Press Shattered Singularities in an Inscriber into &5Quantum Infused Dust&7, mix with Water in the Reaction Chamber to make &bQuantum Infusion&7 fluid, and fuse Copper + Singularities into &5Quantum Alloy&7!",
+				"",
+				"&7Stamp &5Quantum Alloy&7 with the &5Quantum Press&7 to produce &5Quantum Processors&7."
+			],
+			x: 6.0, y: 36.5,
+			dependencies: ["ae2_112_reaction_chamber"],
+			tasks: [
+				{ id: "AE2M113T00000001", type: "item", item: "advanced_ae:quantum_alloy", count: 4 },
+				{ id: "AE2M113T00000002", type: "item", item: "advanced_ae:quantum_processor", count: 4 }
+			],
+			rewards: [
+				{ id: "AE2M113R00000001", type: "item", item: "advanced_ae:quantum_processor_press", count: 1 },
+				{ id: "AE2M113R00000002", type: "xp_levels", xp_levels: 5 }
+			]
+		},
+		{
+			id: "ae2_114_quantum_computer_core",
+			title: "&5&l114. The Quantum Computer Multiblock (Phase 6)",
+			description: [
+				"&7Build the ultimate crafting brain: a hollow cube (up to 7x7x7) framed with &5Quantum Computer Structural Glass&7 containing:",
+				"&8• &51x Quantum Computer Core &7(crafted with Unobtainium, Ignitium & Void Core!)",
+				"&8• &bQuantum Computer Accelerators &7(8 co-processor threads each)",
+				"&8• &d128M / 256M Quantum Computer Storage",
+				"",
+				"&7Unlike standard AE2 CPUs, a Quantum Computer executes &amany independent autocrafting jobs in parallel&7 inside one multiblock—boosted further by &bAE2 Crafting Optimizer&7!"
+			],
+			x: 9.0, y: 36.5,
+			size: 1.5,
+			shape: "gear",
+			dependencies: ["ae2_113_quantum_alloy_processor", "p6_unobtainium_fusion"],
+			tasks: [
+				{ id: "AE2M114T00000001", type: "item", item: "advanced_ae:quantum_structure", count: 12 },
+				{ id: "AE2M114T00000002", type: "item", item: "advanced_ae:quantum_core", count: 1 },
+				{ id: "AE2M114T00000003", type: "item", item: "advanced_ae:quantum_accelerator", count: 2 },
+				{ id: "AE2M114T00000004", type: "item", item: "advanced_ae:quantum_storage_128", count: 1 }
+			],
+			rewards: [
+				{ id: "AE2M114R00000001", type: "item", item: "advanced_ae:quantum_structure", count: 16 },
+				{ id: "AE2M114R00000002", type: "random", table_id: "tier_5_cataclysm" },
+				{ id: "AE2M114R00000003", type: "xp_levels", xp_levels: 8 }
+			]
+		},
+		{
+			id: "ae2_115_quantum_crafter",
+			title: "&5115. Passive Automation: The Quantum Crafter (Phase 6)",
+			description: [
+				"&7Craft the &5Quantum Crafter&7 (gated behind &bCursium&7 and Quantum components) to maintain constant passive stock levels of circuits, alloys, and intermediates automatically without clogging your Crafting CPUs!"
+			],
+			x: 12.0, y: 36.5,
+			dependencies: ["ae2_114_quantum_computer_core"],
+			tasks: [ { id: "AE2M115T00000001", type: "item", item: "advanced_ae:quantum_crafter", count: 1 } ],
+			rewards: [
+				{ id: "AE2M115R00000001", type: "item", item: "advanced_ae:quantum_crafter_terminal", count: 1 },
+				{ id: "AE2M115R00000002", type: "xp_levels", xp_levels: 6 }
+			]
+		},
+		{
+			id: "ae2_116_quantum_multipliers",
+			title: "&4116. Endgame Multipliers: Data Entangler & Multi-Threader (Phase 7)",
+			description: [
+				"&7After defeating &4The Harbinger&7, fuse &dAntimatter&7 and &4Witherite Ingots&7 into the two god-tier Quantum Computer upgrades:",
+				"&8• &5Quantum Data Entangler: &7Multiplies all Quantum Storage in the multiblock by &a4x&7!",
+				"&8• &5Quantum Computer Multi-Threader: &7Multiplies all Accelerator co-processor threads by &a4x&7!"
+			],
+			x: 15.0, y: 36.5,
+			size: 1.45,
+			shape: "octagon",
+			dependencies: ["ae2_114_quantum_computer_core", "B858B85E371FDBC4"],
+			tasks: [
+				{ id: "AE2M116T00000001", type: "item", item: "advanced_ae:data_entangler", count: 1 },
+				{ id: "AE2M116T00000002", type: "item", item: "advanced_ae:quantum_multi_threader", count: 1 }
+			],
+			rewards: [
+				{ id: "AE2M116R00000001", type: "random", table_id: "tier_7_endgame" },
+				{ id: "AE2M116R00000002", type: "xp_levels", xp_levels: 12 }
+			]
+		},
+		{
+			id: "ae2_117_throughput_monitor",
+			title: "&b117. Logistics QoL: Throughput Monitor & Stock Export Bus",
+			description: [
+				"&7Keep tabs on your factory with two handy &5Advanced AE&7 tools:",
+				"&8• &bME Throughput Monitor: &7Displays exact items/sec or items/min flowing in and out of your network!",
+				"&8• &bME Stock Export Bus: &7Exports up to an exact configured amount into an inventory and automatically stops!"
+			],
+			x: 0.0, y: 39.0,
+			optional: true,
+			dependencies: ["ae2_111_adv_pattern_provider"],
+			tasks: [
+				{ id: "AE2M117T00000001", type: "item", item: "advanced_ae:throughput_monitor", count: 1 },
+				{ id: "AE2M117T00000002", type: "item", item: "advanced_ae:stock_export_bus_part", count: 1 }
+			],
+			rewards: [
+				{ id: "AE2M117R00000001", type: "item", item: "advanced_ae:throughput_monitor_configurator", count: 1 },
+				{ id: "AE2M117R00000002", type: "xp_levels", xp_levels: 3 }
 			]
 		}
 	]
