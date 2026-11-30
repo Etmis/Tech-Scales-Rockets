@@ -115,8 +115,7 @@ ServerEvents.recipes(event => {
     const protectedUnobtainiumInputs = [
         'allthemodium:raw_unobtainium',
         'allthemodium:raw_unobtainium_block',
-        'allthemodium:unobtainium_ore',
-        'allthemodium:unobtainium_slate_ore'
+        'allthemodium:unobtainium_ore'
     ]
     protectedUnobtainiumInputs.forEach(item => {
         event.remove({ type: 'mekanism:purifying', input: item })

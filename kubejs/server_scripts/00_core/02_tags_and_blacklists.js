@@ -51,21 +51,18 @@ ServerEvents.tags('entity_type', event => {
 // ============================================================================
 ServerEvents.tags('item', event => {
     const unobtainiumOres = [
-        'allthemodium:unobtainium_ore',
-        'allthemodium:unobtainium_slate_ore'
+        'allthemodium:unobtainium_ore'
     ]
     const unobtainiumRaws = [
         'allthemodium:raw_unobtainium',
         'allthemodium:raw_unobtainium_block'
     ]
 
-    // Odebrání obecných i specifických tagů, podle kterých IF Washing Factory
+    // Odebrání obecných tagů, podle kterých IF Washing Factory
     // a Mekanism Purification / Injection / Dissolution komory berou vstupy!
+    // (Listové tagy c:ores/unobtainium atd. ponechány kvůli vanilla receptům blok <-> raw)
     event.remove('c:ores', unobtainiumOres)
-    event.remove('c:ores/unobtainium', unobtainiumOres)
     event.remove('c:raw_materials', unobtainiumRaws)
-    event.remove('c:raw_materials/unobtainium', unobtainiumRaws)
-    event.remove('c:storage_blocks/raw_unobtainium', 'allthemodium:raw_unobtainium_block')
     event.remove('c:storage_blocks', 'allthemodium:raw_unobtainium_block')
 
     // Gastronomické tagy pro napojení Cocktails Delight, Roll Delight a Twilight Delight
@@ -95,7 +92,6 @@ ServerEvents.tags('block', event => {
         'allthemodium:vibranium_ore',
         'allthemodium:other_vibranium_ore',
         'allthemodium:unobtainium_ore',
-        'allthemodium:unobtainium_slate_ore',
         'ad_astra:moon_desh_ore',
         'ad_astra:deepslate_desh_ore',
         'ad_astra:mars_ostrum_ore',
