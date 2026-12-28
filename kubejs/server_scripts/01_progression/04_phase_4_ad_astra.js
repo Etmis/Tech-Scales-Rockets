@@ -60,6 +60,10 @@ ServerEvents.recipes(event => {
             amount: 1000,
             fluid: 'mekanism:ethene'
         },
+        output: {
+            count: 3,
+            id: 'minecraft:glass_bottle'
+        },
         outputFluid: {
             amount: 1000,
             id: 'ad_astra:fuel'
@@ -80,6 +84,10 @@ ServerEvents.recipes(event => {
         inputFluid: {
             amount: 1000,
             fluid: 'astralsorcery:liquid_starlight'
+        },
+        output: {
+            count: 1,
+            id: 'minecraft:ice'
         },
         outputFluid: {
             amount: 1000,
