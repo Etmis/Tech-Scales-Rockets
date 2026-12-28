@@ -554,7 +554,7 @@
 				"",
 				"&7Pair it with &9Starmetal Ingots&7 and an Enchanting Table to build the &eSimple Reforging Table&7, and craft &dSigils of Rebirth&7 to roll up to &9Rare&7 affixes onto your Sacred Gear!"
 			],
-			x: 16.0, y: 7.0,
+			x: 14.0, y: 1.5,
 			shape: "pentagon",
 			dependencies: ["p2_mine_allthemodium", "BD02867A0B1AE7FE"],
 			tasks: [
@@ -653,7 +653,7 @@
 				"&8• &3Gas-Burning Generator: &7Combine Water, Hydrogen, and Bio-Fuel inside a &ePressurized Reaction Chamber (PRC)&7 to make &bEthylene&7 (and save Liquid Ethylene for Phase 4 Rocket Fuel!). Burn Ethylene in Gas-Burning Generators for thousands of FE/t!",
 				"&8• &aMekanism Induction Matrix: &7Because all Flux Storage batteries from Flux Networks are &cdeleted&7, the multiblock &aInduction Matrix&7 (scaling from Basic all the way to Infinite in Mekanism: Extras!) is your sole high-capacity energy bank!"
 			],
-			x: 20.0, y: -3.0,
+			x: 18.5, y: -3.0,
 			size: 1.4,
 			shape: "rsquare",
 			dependencies: ["p2_mine_allthemodium"],
@@ -677,7 +677,7 @@
 				"",
 				"&7Don't void your Substrate—in Phase 4 & 6, infusing Substrate with Liquid Ethylene and Oxygen creates &fHDPE Pellets & Sheets&7!"
 			],
-			x: 20.0, y: -5.0,
+			x: 20.5, y: -5.0,
 			dependencies: ["p2_gas_gen_and_induction"],
 			tasks: [ { id: "P2T0000000000030", type: "item", item: "mekanism:substrate", count: 8 } ],
 			rewards: [
@@ -693,7 +693,7 @@
 				"",
 				"&7Upgrade your internal cells and providers from Basic to &cAdvanced Induction Cells & Providers&7 as your power grid grows."
 			],
-			x: 22.0, y: -3.0,
+			x: 18.5, y: -5.0,
 			dependencies: ["p2_gas_gen_and_induction"],
 			tasks: [
 				{ id: "P2T0000000000031", type: "item", item: "mekanism:induction_casing", count: 26 },
@@ -837,19 +837,27 @@
 				"&7Use &9Starmetal&7 (&eNormal 7x7x7&7) and &6Allthemodium&7 (&8Large 9x9x9&7) to expand your pocket rooms for Mekanism ore lines or Induction Matrices!"
 			],
 			x: 24.5, y: -3.0,
-			optional: true,
 			dependencies: ["p2_mine_allthemodium"],
+			optional: true,
 			tasks: [
 				{
 					id: "MP08T00000000001",
 					type: "item",
-					item: { id: "compactmachines:new_machine", count: 1, components: { "compactmachines:machine_color": "#FBF236", "compactmachines:room_template": "compactmachines:normal" } },
+					item: {
+						id: "compactmachines:new_machine",
+						count: 1,
+						components: { "compactmachines:machine_color": "#FBF236", "compactmachines:room_template": "compactmachines:normal" }
+					},
 					count: 1
 				},
 				{
 					id: "MP08T00000000002",
 					type: "item",
-					item: { id: "compactmachines:new_machine", count: 1, components: { "compactmachines:machine_color": "#211B2E", "compactmachines:room_template": "compactmachines:large" } },
+					item: {
+						id: "compactmachines:new_machine",
+						count: 1,
+						components: { "compactmachines:machine_color": "#211B2E", "compactmachines:room_template": "compactmachines:large" }
+					},
 					count: 1
 				}
 			],
@@ -865,8 +873,8 @@
 				"&7Craft the &6Cut-Paste Gadget&7 and &cDestruction Gadget&7 using &6Allthemodium Nuggets&7, &9Starmetal&7, and &3Echo Shards&7 to relocate or clear massive subterranean rooms!"
 			],
 			x: 24.5, y: -5.0,
-			optional: true,
 			dependencies: ["p2_mine_allthemodium"],
+			optional: true,
 			tasks: [
 				{ id: "MP09T00000000001", type: "item", item: "buildinggadgets2:gadget_cut_paste", count: 1 },
 				{ id: "MP09T00000000002", type: "item", item: "buildinggadgets2:gadget_destruction", count: 1 }
@@ -883,8 +891,8 @@
 				"&7Need more Wither Skeleton Skulls or Nether Fortress loot? Craft the gated &cHellish Fortress Gateway&7 (&cCarminite + Fiery Blood + Skull + Gold Blocks + Blaze Rods&7)!"
 			],
 			x: 6.0, y: -7.0,
-			optional: true,
 			dependencies: ["1FA781F8A01C007B"],
+			optional: true,
 			tasks: [
 				{
 					id: "MP10T00000000001",

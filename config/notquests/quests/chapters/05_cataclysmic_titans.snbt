@@ -676,7 +676,7 @@
 				"",
 				"&7Press &6Ctrl + T&7 to activate &dSummit World Tier&7 (unlocked by Ancient Metal + Ignitium) and start rolling &5Epic&7 & &6Mythic&7 affixes—you will also upgrade this table into the &dAugmenting Table&7 in Phase 7!"
 			],
-			x: 22.5, y: -2.5,
+			x: 22.5, y: 0.0,
 			size: 1.35,
 			shape: "pentagon",
 			dependencies: ["010D00D471244C85", "98FFD0879A82B5CB", "E3956EB4D4A29D24", "22F3EA5B698AA0FF"],
@@ -695,7 +695,7 @@
 				"",
 				"&7Everything is ready for the great alchemical convergence in Phase 6."
 			],
-			x: 22.5, y: 0.0,
+			x: 24.5, y: 0.0,
 			dependencies: ["010D00D471244C85", "98FFD0879A82B5CB", "E3956EB4D4A29D24", "22F3EA5B698AA0FF"],
 			tasks: [ { id: "P5T0000000000026", type: "item", item: "allthemodium:raw_unobtainium", count: 3 } ],
 			rewards: [
@@ -713,7 +713,7 @@
 				"&8• &7Fuse the spoils of the Titans into &dCataclysmic Flux&7 and smelt &dRaw Unobtainium&7 in a &a1:3 ratio&7 inside the &eMekanism Combiner&7!",
 				"&8• &7Ascend to &dUnobtainium Armor&7, &6Pinnacle World Tier&7, &6Full Mythic Reforging&7, &9Blue Heart Canisters (50 Hearts)&7, &dExtendedAE&7, &6Fusion Power&7, and &c13-to-15 Slot Mekanism: Extras Factories&7!"
 			],
-			x: 25.0, y: 0.0,
+			x: 26.5, y: 0.0,
 			size: 1.85,
 			shape: "gear",
 			dependencies: ["010D00D471244C85", "98FFD0879A82B5CB", "E3956EB4D4A29D24", "22F3EA5B698AA0FF", "P5Q0000000000022"],
@@ -738,8 +738,8 @@
 				"&7Survive 4 escalating waves of Koboletons, Royal Draugr, Deepling Brutes, and Ignited Berserkers to claim &3Coral Chunks&7, &aGreen & Blue Hearts&7, and &6Godforged Pearls&7!"
 			],
 			x: 0.0, y: 5.5,
-			optional: true,
 			dependencies: ["P5Q0000000000001"],
+			optional: true,
 			tasks: [
 				{
 					id: "MP17T00000000001",
